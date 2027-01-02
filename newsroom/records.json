@@ -24065,6 +24065,18 @@
   "slot": "2027-01-06T17:00:00Z",
   "state": "scheduled"
  },
+ "2027-01-02-all-passengers-buckle-up-demo-steam-peak": {
+  "forms": {
+   "reel": {
+    "slot": "2027-01-02T08:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2027-01-02T08:30:00Z",
+  "since": "2027-01-02T07:41:50Z",
+  "slot": "2027-01-02T08:30:00Z",
+  "state": "scheduled"
+ },
  "2027-01-02-annas-quest-free-gog-until-january-2": {
   "commission": "quick",
   "forms": {
@@ -24132,7 +24144,8 @@
    },
    "reel": {
     "slot": "2027-01-02T02:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-02T04:45:00+04:00",
@@ -24140,7 +24153,7 @@
     "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2027-01-02T02:15:00Z with no proof of publish (was: scheduled)",
+  "note": "reel live 2027-01-02T02:15:00Z (was: overdue)",
   "published": [
    {
     "kind": "quick",
@@ -24151,13 +24164,19 @@
     "kind": "story",
     "published_at": "2027-01-02T00:45:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T02:15:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2027-01-02T00:45:00Z",
   "quick_at": "2027-01-02T00:45:00Z",
-  "since": "2027-01-02T04:22:26Z",
+  "reel_at": "2027-01-02T02:15:00Z",
+  "since": "2027-01-02T02:15:00Z",
   "slot": "2027-01-02T02:15:00Z",
-  "state": "overdue",
+  "state": "published",
   "story_at": "2027-01-02T00:45:00Z"
  },
  "2027-01-02-crimson-desert-steam-top-revenue-2026-gamesensor-r2": {
@@ -24217,17 +24236,32 @@
   "forms": {
    "reel": {
     "slot": "2027-01-02T07:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2027-01-02T07:00:00Z",
-  "since": "2027-01-02T06:38:36Z",
+  "note": "reel live 2027-01-02T07:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T07:00:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-02T07:34:10Z"
+   }
+  ],
+  "published_at": "2027-01-02T07:00:00Z",
+  "reel_at": "2027-01-02T07:00:00Z",
+  "since": "2027-01-02T07:00:00Z",
   "slot": "2027-01-02T07:00:00Z",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2027-01-02T07:34:10Z"
  },
  "2027-01-02-lego-star-wars-skywalker-saga-switch-2-box-rumor": {
   "commission": "reel",
@@ -24392,12 +24426,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2027-01-02T06:38:49Z"
+    "published_at": "2027-01-02T07:34:10Z"
    }
   ],
   "published_at": "2027-01-02T05:25:00Z",
   "quick_at": "2027-01-02T05:25:00Z",
-  "reel_at": "2027-01-02T06:38:49Z",
+  "reel_at": "2027-01-02T07:34:10Z",
   "since": "2027-01-02T06:32:14Z",
   "slot": "2027-01-02T06:30:00Z",
   "state": "published",
