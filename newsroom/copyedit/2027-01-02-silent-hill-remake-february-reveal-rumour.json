@@ -1,6 +1,6 @@
 {
  "story": "2027-01-02-silent-hill-remake-february-reveal-rumour",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2027-01-02T15:11:35Z",
@@ -17,7 +17,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T15:12:13Z",
+   "by": "helper-sonnet-ce2",
+   "hash_read": "ae3ab87c51f6230bf15cdd896fd09b962c76090d2f75bfe8c8bf478079359bf3",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "interview"
+ "event": "interview",
+ "approval": {
+  "id": "ce-ae3ab87c51f6",
+  "hash": "ae3ab87c51f6230bf15cdd896fd09b962c76090d2f75bfe8c8bf478079359bf3",
+  "at": "2027-01-02T15:12:13Z",
+  "by": "helper-sonnet-ce2",
+  "round": 2
+ }
 }
