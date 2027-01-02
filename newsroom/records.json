@@ -24370,7 +24370,7 @@
    },
    "reel": {
     "slot": "2027-01-02T06:30:00Z",
-    "state": "scheduled"
+    "state": "published"
    },
    "story": {
     "slot": "2027-01-02T09:25:00+04:00",
@@ -24378,7 +24378,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2027-01-02T05:25:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2027-01-02T06:32:14Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -24389,13 +24389,18 @@
     "kind": "story",
     "published_at": "2027-01-02T05:25:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T06:38:49Z"
    }
   ],
   "published_at": "2027-01-02T05:25:00Z",
   "quick_at": "2027-01-02T05:25:00Z",
-  "since": "2027-01-02T05:25:00Z",
+  "reel_at": "2027-01-02T06:38:49Z",
+  "since": "2027-01-02T06:32:14Z",
   "slot": "2027-01-02T06:30:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2027-01-02T05:25:00Z"
  },
  "2027-01-02-walking-dead-definitive-series-australia-modified-rating": {
