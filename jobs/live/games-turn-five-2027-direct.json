@@ -25,11 +25,11 @@
  "game_footage": false,
  "opener": {
   "auto": true,
-  "cover_footage": true,
+  "cover_fixed": true,
   "cover_at": [
    [
     "y5-cover-er.jpg",
-    0.0
+    0
    ]
   ]
  },
@@ -90,24 +90,8 @@
    "exact_game_ok": true
   },
   {
-   "file": "y5-ra-6.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/ss_7e366c948ed3847f33693cebd23aaaf6458cbf46.1920x1080.jpg?t=1727184011",
-   "credit": "صورة رسمية من صفحة اللعبة على Steam",
-   "shows": "Raft",
-   "game": "Raft",
-   "exact_game_ok": true
-  },
-  {
    "file": "y5-st-3.jpg",
    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_3fdd04a5418293864bf82d33c75f833121e63804.1920x1080.jpg?t=1785424330",
-   "credit": "صورة رسمية من صفحة اللعبة على Steam",
-   "shows": "Stray",
-   "game": "Stray",
-   "exact_game_ok": true
-  },
-  {
-   "file": "y5-st-1.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_e8f0cbd5efdba352e89c4cfcee3fe991a1e1be8a.1920x1080.jpg?t=1785424330",
    "credit": "صورة رسمية من صفحة اللعبة على Steam",
    "shows": "Stray",
    "game": "Stray",
@@ -118,49 +102,37 @@
   [
    "y5-er-0.jpg",
    null,
-   2.4,
+   2.5,
    null
   ],
   [
    "y5-er-7.jpg",
    null,
-   2.4,
+   2.5,
    null
   ],
   [
    "y5-tu-0.jpg",
    null,
-   2.4,
+   3.5,
    null
   ],
   [
    "y5-tu-3.jpg",
    null,
-   2.4,
+   3.5,
    null
   ],
   [
    "y5-ra-0.jpg",
    null,
-   2.4,
-   null
-  ],
-  [
-   "y5-ra-6.jpg",
-   null,
-   2.4,
+   3.5,
    null
   ],
   [
    "y5-st-3.jpg",
    null,
-   2.4,
-   null
-  ],
-  [
-   "y5-st-1.jpg",
-   null,
-   2.4,
+   3.5,
    null
   ]
  ],
@@ -191,7 +163,7 @@
   ],
   [
    4,
-   5,
+   4,
    [
     [
      "ثم صدرت النسخة الكاملة\nمن Raft في يونيو،",
@@ -202,8 +174,8 @@
    ]
   ],
   [
-   6,
-   7,
+   5,
+   5,
    [
     [
      "وتلتها Stray\nفي يوليو.",
@@ -217,7 +189,7 @@
  "credits": [
   [
    0,
-   8,
+   6,
    "المصدر: متجر Steam · الصور: Steam",
    {
     "size": 40,
@@ -269,5 +241,15 @@
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: each picture viewed"
  },
- "out": "cards/2027-01/games-turn-five-2027-direct-reel.mp4"
+ "out": "cards/2027-01/games-turn-five-2027-direct-reel.mp4",
+ "cover_at": [
+  [
+   "y5-cover-er.jpg",
+   0
+  ]
+ ],
+ "rerender": {
+  "reason": "wrong_subject",
+  "note": "cover was swapped for a Raft screenshot and a Raft still sat under the TUNIC line; cover fixed and shot lengths matched to the text blocks"
+ }
 }
