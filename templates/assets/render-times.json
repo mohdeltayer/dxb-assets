@@ -482671,5 +482671,191 @@
   "sound": "bed:rec_numbers (a numbers report over short stretches of a trailer: our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "pokemon-champions-new-year-ampharos-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2027-01-02T01:31Z",
+  "stages": {
+   "checks": 3.6,
+   "montage": 12.3,
+   "text": 29.4,
+   "audio": 0.4,
+   "outro": 9.6
+  },
+  "total": 55.3,
+  "lane": "selfhosted",
+  "queued_at": "2027-01-02T01:31Z",
+  "finished_at": "2027-01-02T01:31Z",
+  "render_min": 0.92,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "pc-clean2.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 4.03,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "pc-clean2.mp4",
+    "start": 1.8,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 4.03,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "pc-clean2.mp4",
+    "start": 4.6,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 4.03,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "pc-clean2.mp4",
+    "start": 6.6,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 4.03,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "ampharos-916.jpg",
+    "still": true,
+    "zoom": 1.0
+   },
+   {
+    "shot": 5,
+    "file": "ampharos-916.jpg",
+    "still": true,
+    "zoom": 1.0
+   },
+   {
+    "shot": 6,
+    "file": "ampharos-916.jpg",
+    "still": true,
+    "zoom": 1.0
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 1.0,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: ampharos-916.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: ampharos-916.jpg",
+  "cover_rule4": "hook-first checks: no subject read",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.04,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 21.467,
+   "result": "fixed",
+   "what": "body -19.0 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 39.6,
+   "still_share": 0.463,
+   "longest_still": 4.5,
+   "cuts_per_10s": 7.01,
+   "held_under_text": 0.005,
+   "secs": 21.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 5.0,
+   "shots": 185.6,
+   "checks": 38.8,
+   "render": 105.7,
+   "after": 20.1
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "c",
+     "why": "blocked (end slate): the official still ampharos-916.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "c",
+     "why": "blocked (end slate): the official still ampharos-916.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "c",
+     "why": "blocked (end slate): the official still ampharos-916.jpg with slow motion"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "3.8 s of 4.6 s: shot 1 lengthened by 0.94 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 356,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 983,
+  "peak_mem_mb": 2140,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 73227,
+  "peak_disk_mb": 74075,
+  "min_disk_free_mb": 172032,
+  "setup_min": 0.1,
+  "story": "pokemon-champions-new-year-ampharos-direct",
+  "job_sha": "81b6d62a3e74e62532d80516c7c8b915997654fc",
+  "dispatches": 1,
+  "sound": "bed:rec_calm (a gift notice over cut gameplay clips: our bed)",
+  "footage": true
  }
 ]

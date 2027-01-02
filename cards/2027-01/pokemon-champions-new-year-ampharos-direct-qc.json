@@ -1,0 +1,120 @@
+{
+ "name": "pokemon-champions-new-year-ampharos-direct",
+ "out": "cards/2027-01/pokemon-champions-new-year-ampharos-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2027-01-02-pokemon-champions-new-year-ampharos-gift"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "credits: footage shots 5, 6 have no on-screen credit; add \"credits\": [[first, last, \"المصدر: ...\"]] covering every clip that is not ours"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "source smear",
+   "detail": "blocky smear in the source: pc-clean2.mp4 6.20 to 6.50 s (peak 18.3)"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 39.6 (still_share 0.463, longest still 4.5 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "c",
+   "why": "blocked (end slate): the official still ampharos-916.jpg with slow motion"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "c",
+   "why": "blocked (end slate): the official still ampharos-916.jpg with slow motion"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "c",
+   "why": "blocked (end slate): the official still ampharos-916.jpg with slow motion"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.8 s of 4.6 s: shot 1 lengthened by 0.94 s"
+  }
+ ],
+ "job_to_pass_min": 7.1,
+ "at": "2027-01-02T01:33:08Z",
+ "findings": [],
+ "notes": [
+  "length 18.9 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 39.6, \"still_share\": 0.463, \"longest_still\": 4.5, \"cuts_per_10s\": 7.01, \"held_under_text\": 0.005, \"secs\": 21.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "81b6d62a3e74e62532d80516c7c8b915997654fc",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 1.0,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.67,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/pokemon-champions-new-year-ampharos-direct-look-1.jpg",
+  "cards/2027-01/pokemon-champions-new-year-ampharos-direct-look-2.jpg",
+  "cards/2027-01/pokemon-champions-new-year-ampharos-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (a gift notice over cut gameplay clips: our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/pokemon-champions-new-year-ampharos-direct.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.1,
+  "fetch": 0.08,
+  "shots": 3.09,
+  "checks": 0.71,
+  "render": 1.7,
+  "after": 0.34,
+  "job": 5.93
+ }
+}
