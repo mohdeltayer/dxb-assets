@@ -1,7 +1,7 @@
 {
  "name": "games-turn-fifteen-2027-direct",
  "story": "2027-01-02-games-turning-fifteen-in-2027",
- "out": "cards/2027-01/games-turn-fifteen-2027-direct-reel-v1.mp4",
+ "out": "cards/2027-01/games-turn-fifteen-2027-direct-reel-v2.mp4",
  "kind_news": "list",
  "template": "list",
  "skin": "house",
@@ -29,14 +29,14 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "y15-cover-tl.jpg",
+    "y15-cover-tl2.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "y15-cover-tl.jpg",
+   "y15-cover-tl2.jpg",
    0
   ]
  ],
@@ -46,10 +46,10 @@
  },
  "footage": [
   {
-   "file": "y15-cover-tl.jpg",
-   "repo": "live/2027-01-02/y15-cover-tl.jpg",
+   "file": "y15-cover-tl2.jpg",
+   "repo": "live/2027-01-02/y15-cover-tl2.jpg",
    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-   "shows": "Torchlight II official library art, logo and heroes whole",
+   "shows": "Torchlight II official library hero art, the four heroes",
    "game": "Torchlight II",
    "exact_game_ok": true,
    "kind": "keyart",
@@ -124,71 +124,59 @@
   [
    "y15-bl-3.jpg",
    null,
-   3.0,
+   2.5,
    null
   ],
   [
    "y15-bl-7.jpg",
    null,
-   3.0,
+   2.5,
    null
   ],
   [
    "y15-tl-1.jpg",
    null,
-   3.0,
+   2.5,
    null
   ],
   [
    "y15-tl-5.jpg",
    null,
-   3.0,
+   2.5,
    null
   ],
   [
    "y15-dh-0.jpg",
    null,
-   3.0,
+   2.5,
    null
   ],
   [
    "y15-dh-4.jpg",
    null,
-   3.0,
+   2.5,
    null
   ],
   [
    "y15-xc-6.jpg",
    null,
-   3.0,
+   2.5,
    null
   ],
   [
    "y15-xc-0.jpg",
    null,
-   3.0,
+   2.5,
    null
   ]
  ],
  "lines": [
   [
    0,
-   1,
-   [
-    [
-     "صدرت لعبة Borderlands 2\nفي سبتمبر 2012،",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   2,
    3,
    [
     [
-     "وصدرت Torchlight II\nفي الشهر نفسه.",
+     "صدرت لعبة Borderlands 2\nومعها Torchlight II في سبتمبر 2012.",
      {
       "size": 40
      }
@@ -197,22 +185,10 @@
   ],
   [
    4,
-   5,
-   [
-    [
-     "ثم صدرت لعبة Dishonored\nفي أكتوبر،",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   6,
    7,
    [
     [
-     "ومعها XCOM: Enemy Unknown\nفي الشهر نفسه.",
+     "وفي أكتوبر صدرت Dishonored\nومعها XCOM: Enemy Unknown.",
      {
       "size": 40
      }
@@ -232,7 +208,7 @@
   ]
  ],
  "headline": "ألعاب تكمل\nعامها الخامس عشر في 2027",
- "spoken": "صدرت لعبة Borderlands 2 في سبتمبر 2012، وصدرت Torchlight II في الشهر نفسه. ثم صدرت لعبة Dishonored في أكتوبر، ومعها XCOM: Enemy Unknown في الشهر نفسه.",
+ "spoken": "صدرت لعبة Borderlands 2 ومعها Torchlight II في سبتمبر 2012. وفي أكتوبر صدرت Dishonored ومعها XCOM: Enemy Unknown.",
  "opener_hook": "خمسة عشر عامًا\nفي 2027",
  "hook_short": "خمسة عشر عامًا\nفي 2027",
  "game": "ألعاب 2012",
@@ -261,7 +237,7 @@
  ],
  "decision_log": {
   "new": "2027 is the fifteenth year of four 2012 games",
-  "cover": "(d) official Steam library art of Torchlight II, logo and heroes whole, on an extended ground",
+  "cover": "(d) official Steam library hero of Torchlight II, the four heroes, on a dark ground",
   "music": "our bed",
   "items": "by release month"
  },
@@ -275,5 +251,9 @@
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: each picture viewed"
  },
- "ground_still": "y15-cover-tl.jpg"
+ "ground_still": "y15-cover-tl2.jpg",
+ "rerender": {
+  "reason": "wrong_subject",
+  "note": "cover crop cut the Torchlight logo and two lines sat over the other games pictures; cover without logo, one sentence per month"
+ }
 }
