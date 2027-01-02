@@ -48,13 +48,13 @@
  "shots": [
   [
    "tb-launch.mp4",
-   1.2,
-   2.6,
+   1.92,
+   1.88,
    0.0
   ],
   [
    "tb-launch.mp4",
-   4.3,
+   4.55,
    2.6,
    0.0
   ],
@@ -68,17 +68,17 @@
    "tb-launch.mp4",
    43.2,
    2.8,
+   0.36
+  ],
+  [
+   "tb-launch.mp4",
+   31.3,
+   1.7,
    0.0
   ],
   [
    "tb-launch.mp4",
-   30.2,
-   2.8,
-   0.0
-  ],
-  [
-   "tb-launch.mp4",
-   70.2,
+   72.7,
    2.8,
    0.0
   ]
@@ -89,7 +89,7 @@
    1,
    [
     [
-     "لعبة إدارة هادئة من استوديو\nneoludic games، صدرت على\nSteam يوم 7 أغسطس 2025.",
+     "لعبة إدارة هادئة من استوديو neoludic games،\nصدرت على Steam يوم 7 أغسطس 2025.",
      {
       "size": 40
      }
@@ -98,22 +98,10 @@
   ],
   [
    2,
-   3,
-   [
-    [
-     "تفتحون فيها مكتبة صغيرة\nعلى البحر، وتختارون كتبها،\nوتزيّنونها بأغراض تجمعونها.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    5,
    [
     [
-     "وترشّحون الكتب المناسبة\nلأهل البلدة، وتتعرّفون عليهم،\nوتكتشفون أسرارها.",
+     "تفتحون فيها مكتبة صغيرة على البحر، وتختارون كتبها،\nوتزيّنونها بأغراض تجمعونها. وترشّحون الكتب المناسبة\nلأهل البلدة، وتتعرّفون عليهم، وتكتشفون أسرارها.",
      {
       "size": 40
      }
@@ -194,5 +182,68 @@
   "sound": "our bed",
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: frame strip viewed"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2027-01-02T10:45:56Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2027-01-02T10:45:57Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2027-01-02T10:45:57Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2027-01-02T10:45:56Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2027-01-02T10:45:57Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2027-01-02T10:45:57Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "tb-launch.mp4",
+    "kind": "video",
+    "date": "2029-04-26",
+    "how": "dated url"
+   },
+   {
+    "file": "tiny-bookshop-capsule.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
  }
 }
