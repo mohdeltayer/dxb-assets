@@ -1,6 +1,6 @@
 {
  "story": "2027-01-01-riyadh-arab-regional-championship-finals-january",
- "state": "approved",
+ "state": "held",
  "rounds": [
   {
    "at": "2027-01-01T16:13:04Z",
@@ -93,14 +93,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-02T03:46:39Z",
+   "by": "a36b8e14aa3a8e24d",
+   "hash_read": "87e3196443af311e905a17807e9288cf1eeffb5b9de058053c18f17202351bb8",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "الرياض تستضيف\nنهائيات VALORANT",
+     "why": "The block names only VALORANT finals, so a viewer would take it for the game's main or global finals. The source is the finals of a regional amateur event, the Arabian Regional Championship 2026, covering both VALORANT and League of Legends. The writer should make clear it is the Arab regional championship."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "نهائيات VALORANT\nفي الرياض",
+     "why": "The block names only VALORANT finals, so a viewer would take it for the game's main or global finals. The source is the finals of a regional amateur event, the Arabian Regional Championship 2026, covering both VALORANT and League of Legends. The writer should make clear it is the Arab regional championship."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "نهائيات VALORANT\nفي الرياض",
+     "why": "The block names only VALORANT finals, so a viewer would take it for the game's main or global finals. The source is the finals of a regional amateur event, the Arabian Regional Championship 2026, covering both VALORANT and League of Legends. The writer should make clear it is the Arab regional championship."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "نهائيات VALORANT\nفي الرياض",
+     "why": "The block names only VALORANT finals, so a viewer would take it for the game's main or global finals. The source is the finals of a regional amateur event, the Arabian Regional Championship 2026, covering both VALORANT and League of Legends. The writer should make clear it is the Arab regional championship."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "نهائيات VALORANT\nفي الرياض",
+     "why": "The block names only VALORANT finals, so a viewer would take it for the game's main or global finals. The source is the finals of a regional amateur event, the Arabian Regional Championship 2026, covering both VALORANT and League of Legends. The writer should make clear it is the Arab regional championship."
+    }
+   ],
+   "result": "held"
   }
  ],
  "event": "other",
- "approval": {
-  "id": "ce-1293a9445bc6",
-  "hash": "1293a9445bc61f27ed457a1c208f03f7b8df18efde7b9b058a3f49a363bb51d9",
-  "at": "2027-01-02T03:37:55Z",
-  "by": "a26bf4e0eeffdffd1",
-  "round": 6
+ "held": {
+  "at": "2027-01-02T03:46:39Z",
+  "reason": "meaning: الرياض تستضيف\nنهائيات VALORANT (The block names only VALORANT finals, so a viewer would take it for the game's main or global finals. The source is the finals of a regional amateur event, the Arabian Regional Championship 2026, covering both VALORANT and League of Legends. The writer should make clear it is the Arab regional championship.); meaning: نهائيات VALORANT\nفي الرياض (The block names only VALORANT finals, so a viewer would take it for the game's main or global finals. The source is the finals of a regional amateur event, the Arabian Regional Championship 2026, covering both VALORANT and League of Legends. The writer should make clear it is the Arab regional championship.); meaning: نهائيات VALORANT\nفي الرياض (The block names only VALORANT finals, so a viewer would take it for the game's main or global finals. The source is the finals of a regional amateur event, the Ara"
  }
 }
