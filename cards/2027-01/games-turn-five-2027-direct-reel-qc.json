@@ -17,21 +17,28 @@
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 49.5 (still_share 0.883, longest still 2.3 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 53.7 (still_share 0.879, longest still 3.3 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
- "ladder": [],
- "job_to_pass_min": 3.3,
- "at": "2027-01-02T08:33:55Z",
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "3.2 s of 3.4 s: shot 4 lengthened by 0.25 s"
+  }
+ ],
+ "job_to_pass_min": 2.9,
+ "at": "2027-01-02T08:39:03Z",
  "findings": [],
  "notes": [
-  "length 18.9 s before the end card (target 12 to 20 s)",
+  "length 19.1 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 49.5, \"still_share\": 0.883, \"longest_still\": 2.3, \"cuts_per_10s\": 3.27, \"held_under_text\": 0.009, \"secs\": 21.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 53.7, \"still_share\": 0.879, \"longest_still\": 3.3, \"cuts_per_10s\": 2.79, \"held_under_text\": 0.023, \"secs\": 21.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [],
- "job_sha": "163e66d4a546dd96c24357c934e37837537438bd",
- "dispatches": 2,
+ "job_sha": "b780b0231272848ed793bbba17a94e2ed3fa215b",
+ "dispatches": 3,
  "source_summary": {
   "min_height": null,
   "max_zoom": 1.78,
@@ -62,9 +69,8 @@
   "fetch": 0.03,
   "shots": 0.01,
   "checks": 0.07,
-  "render": 1.57,
-  "after": 0.14,
-  "upload": 0.07,
-  "job": 1.83
+  "render": 1.52,
+  "after": 0.15,
+  "job": 1.78
  }
 }
