@@ -172,7 +172,7 @@
    2,
    [
     [
-     "تمتد احتفالات لعبة القتال بالسيوف من Ubisoft\nمن 21 يناير حتى 18 فبراير 2027.",
+     "احتفالات لعبة القتال من Ubisoft:\nمن 21 يناير حتى 18 فبراير.",
      {
       "size": 40
      }
@@ -184,7 +184,7 @@
    7,
    [
     [
-     "ويعود في مهرجان Throwback Festival عدد\nمن أحداث اللعبة السابقة. ويُتاح اللعب\nبكل الأبطال مجانًا من 11 إلى 18 فبراير.",
+     "وفي مهرجان Throwback Festival\nتعود أحداث سابقة من اللعبة.",
      {
       "size": 40
      }
@@ -192,7 +192,7 @@
    ]
   ]
  ],
- "spoken": "تمتد احتفالات لعبة القتال بالسيوف من Ubisoft من 21 يناير حتى 18 فبراير 2027. ويعود في مهرجان Throwback Festival عدد من أحداث اللعبة السابقة. ويُتاح اللعب بكل الأبطال مجانًا من 11 إلى 18 فبراير.",
+ "spoken": "احتفالات لعبة القتال من Ubisoft: من 21 يناير حتى 18 فبراير. وفي مهرجان Throwback Festival تعود أحداث سابقة من اللعبة. ويُتاح اللعب بكل الأبطال مجانًا من 11 إلى 18 فبراير.",
  "credits": [
   [
    0,
@@ -207,7 +207,7 @@
  "hook": "احتفالات For Honor\nمن 21 يناير",
  "opener_hook": "احتفالات For Honor\nمن 21 يناير",
  "hook_first": {
-  "block": "عشر سنوات For Honor",
+  "block": "عشر سنوات من For Honor",
   "line": "احتفالات من 21 يناير"
  },
  "decision_log": {
@@ -242,7 +242,7 @@
   "Steam store page: launch art of 2017"
  ],
  "bed_reason": "the trailer is cut into pieces",
- "out": "cards/2027-01/for-honor-10th-anniversary-jan-21-direct-reel-v1.mp4",
+ "out": "cards/2027-01/for-honor-10th-anniversary-jan-21-direct-reel-v2.mp4",
  "blocked_add": [
   [
    "fh-y10s4.mp4",
@@ -262,43 +262,6 @@
    76,
    "blood speck and end card"
   ]
- ],
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2027-01-02T13:39:12Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2027-01-02T13:39:15Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2027-01-02T13:39:15Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2027-01-02T13:39:12Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2027-01-02T13:39:15Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2027-01-02T13:39:15Z",
-   "station": "assets"
-  }
  ],
  "jingle": "rec_hard_rock",
  "sound": "rec_hard_rock",
@@ -327,5 +290,9 @@
   "latest_release": "2017-02-13",
   "actions": [],
   "secs": 0.2
+ },
+ "rerender": {
+  "reason": "two sentences were split across screens",
+  "note": "shorter lines"
  }
 }

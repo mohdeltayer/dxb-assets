@@ -486946,5 +486946,237 @@
   "sound": "bed:rec_hard_rock (the trailer is cut into pieces)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "for-honor-10th-anniversary-jan-21-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2027-01-02T13:58Z",
+  "stages": {
+   "checks": 3.4,
+   "montage": 17.2,
+   "text": 17.4,
+   "audio": 0.5,
+   "outro": 10.4
+  },
+  "total": 48.9,
+  "lane": "selfhosted",
+  "queued_at": "2027-01-02T13:57Z",
+  "finished_at": "2027-01-02T13:58Z",
+  "render_min": 0.82,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "fh-y10s4.mp4",
+    "start": 30.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "fh-y10s4.mp4",
+    "start": 14.45,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "fh-y10s4.mp4",
+    "start": 37.45,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "fh-y10s4.mp4",
+    "start": 23.22,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "fh-y10s4.mp4",
+    "start": 44.15,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "fh-y10s4.mp4",
+    "start": 53.15,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "fh-y10s4.mp4",
+    "start": 56.55,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "fh-y10s4.mp4",
+    "start": 12.45,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: for-honor-10th-art.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: for-honor-10th-art.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.08,
+   "input_tp": -5.25,
+   "gain_db": 4.25,
+   "target": -14.0,
+   "card_untouched_from": 16.467,
+   "result": "fixed",
+   "what": "body -19.1 LUFS, -5.2 dBTP: one gain of +4.25 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 9.5,
+   "still_share": 0.073,
+   "longest_still": 1.1,
+   "cuts_per_10s": 7.32,
+   "held_under_text": 0.11,
+   "secs": 16.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 9.4,
+   "shots": 34.7,
+   "checks": 120.4,
+   "render": 158.5,
+   "after": 42.7
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "fh-y10s4.mp4 at 23.22 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: FOR ight [text] [text]; source text: NIVERSARY NIVERSARY [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: FOR pos ASS [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: LEGACY LEGACY [text]; source text: LEGACY PASS LEGACY PASS"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: HERO TRIAL HERO TRIAL; source text: MEGA HERO TRIAL MEGA; source text: UNLOCK ALL HEROES UNLOCK"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: source text: UNLOCK ALL HER OES; source text: UNLOCK ALL OCK ALL; source text: [text]"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 366,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1051,
+  "peak_mem_mb": 2509,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 75976,
+  "peak_disk_mb": 77129,
+  "min_disk_free_mb": 168977,
+  "setup_min": 0.1,
+  "story": "for-honor-10th-anniversary-jan-21-direct",
+  "job_sha": "742b1b874f9d5ec1bb4af7a2f4c38690f1aa2ccd",
+  "dispatches": 2,
+  "sound": "bed:rec_hard_rock (the trailer is cut into pieces)",
+  "footage": true
  }
 ]
