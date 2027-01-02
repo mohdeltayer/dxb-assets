@@ -482014,5 +482014,226 @@
   "sound": "bed:rec_numbers (a numbers report over short stretches of a trailer: our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "annas-quest-free-gog-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2027-01-02T00:45Z",
+  "stages": {
+   "checks": 5.9,
+   "montage": 14.7,
+   "text": 29.2,
+   "audio": 0.4,
+   "outro": 10.0
+  },
+  "total": 60.2,
+  "lane": "selfhosted",
+  "queued_at": "2027-01-02T00:44Z",
+  "finished_at": "2027-01-02T00:45Z",
+  "render_min": 1.0,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "annas-clip2.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 818,
+    "fps": 25.0,
+    "mbps": 2.29,
+    "rows": 818,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "annas-clip2.mp4",
+    "start": 1.4,
+    "width": 1920,
+    "height": 818,
+    "fps": 25.0,
+    "mbps": 2.29,
+    "rows": 818,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "annas-clip2.mp4",
+    "start": 4.0,
+    "width": 1920,
+    "height": 818,
+    "fps": 25.0,
+    "mbps": 2.29,
+    "rows": 818,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "annas-clip2.mp4",
+    "start": 5.7,
+    "width": 1920,
+    "height": 818,
+    "fps": 25.0,
+    "mbps": 2.29,
+    "rows": 818,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "annas-clip2.mp4",
+    "start": 6.82,
+    "width": 1920,
+    "height": 818,
+    "fps": 25.0,
+    "mbps": 2.29,
+    "rows": 818,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "annas-clip2.mp4",
+    "start": 8.6,
+    "width": 1920,
+    "height": 818,
+    "fps": 25.0,
+    "mbps": 2.29,
+    "rows": 818,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": true
+   },
+   {
+    "shot": 6,
+    "file": "annas-clip2.mp4",
+    "start": 9.54,
+    "width": 1920,
+    "height": 818,
+    "fps": 25.0,
+    "mbps": 2.29,
+    "rows": 818,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 818,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.35,
+   "lowbit_shots": 7
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: annas-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: annas-cover.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face, the head is cut at the top, printed text (22.1% of the tile), a face in the shade of the text, the text covers printed text",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "perhaps a face, the head is cut at the top, printed text (22.1% of the tile), a face in the shade of the text, the text covers printed text",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.12,
+   "input_tp": -6.03,
+   "gain_db": 5.03,
+   "target": -14.0,
+   "card_untouched_from": 23.267,
+   "result": "fixed",
+   "what": "body -19.1 LUFS, -6.0 dBTP: one gain of +5.03 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 39.8,
+   "still_share": 0.539,
+   "longest_still": 2.0,
+   "cuts_per_10s": 1.29,
+   "held_under_text": 0.0,
+   "secs": 23.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 2.6,
+   "shots": 18.5,
+   "checks": 40.9,
+   "render": 134.1,
+   "after": 27.6
+  },
+  "softgate": {
+   "warnings": 9,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.9); soft or blurred (3.0)"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.2); soft or blurred (3.5)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.8)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.8)"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "3.2 s of 4.6 s: shot 1 lengthened by 1.54 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "3.1 s of 7.3 s: shot 4 lengthened by 4.24 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "3.5 s of 3.8 s: shot 6 lengthened by 0.34 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 224,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 990,
+  "peak_mem_mb": 2081,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 73084,
+  "peak_disk_mb": 73905,
+  "min_disk_free_mb": 172201,
+  "setup_min": 0.1,
+  "story": "annas-quest-free-gog-direct",
+  "job_sha": "afdfb61035bb1d69cef7114d27fd0297f3fe846c",
+  "dispatches": 2,
+  "sound": "bed:rec_light (a free-game notice over cut gameplay clips: our bed)",
+  "footage": true
  }
 ]
