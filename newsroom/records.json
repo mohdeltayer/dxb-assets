@@ -23768,8 +23768,10 @@
  },
  "2027-01-01-snake-up-steam-january-5": {
   "commission": "quick",
-  "since": "2027-01-01T14:10:50Z",
-  "state": "building"
+  "note": "dropped: bundle item expired before its theme held 3 (was: building)",
+  "reason": "bundle item expired before its theme held 3",
+  "since": "2027-01-02T04:10:25Z",
+  "state": "dropped"
  },
  "2027-01-01-sonic-mania-3d-pitch-whitehead-interview": {
   "commission": "reel",
@@ -23952,8 +23954,10 @@
  },
  "2027-01-01-the-evil-in-our-bed-out-now": {
   "commission": "quick",
-  "since": "2027-01-01T14:10:50Z",
-  "state": "building"
+  "note": "dropped: bundle item expired before its theme held 3 (was: building)",
+  "reason": "bundle item expired before its theme held 3",
+  "since": "2027-01-02T04:10:25Z",
+  "state": "dropped"
  },
  "2027-01-01-the-house-wants-more-saudi-coop-horror": {
   "commission": "reel",
@@ -24023,8 +24027,10 @@
  },
  "2027-01-01-unsound-love-demo": {
   "commission": "quick",
-  "since": "2027-01-01T15:11:10Z",
-  "state": "building"
+  "note": "dropped: bundle item expired before its theme held 3 (was: building)",
+  "reason": "bundle item expired before its theme held 3",
+  "since": "2027-01-02T04:10:25Z",
+  "state": "dropped"
  },
  "2027-01-01-witchbrook-guide": {
   "forms": {
@@ -24157,17 +24163,27 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T07:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-02T04:45:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2027-01-02T04:45:00Z",
-  "since": "2027-01-02T02:55:19Z",
+  "note": "quick live 2027-01-02T03:20:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-02T03:20:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T03:20:00Z",
+  "quick_at": "2027-01-02T03:20:00Z",
+  "since": "2027-01-02T03:20:00Z",
   "slot": "2027-01-02T04:45:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-02-lego-star-wars-skywalker-saga-switch-2-box-rumor": {
   "commission": "reel",
