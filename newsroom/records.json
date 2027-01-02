@@ -19468,13 +19468,23 @@
   "forms": {
    "reel": {
     "slot": "2027-01-02T08:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-02T08:00:00Z",
-  "since": "2026-12-28T07:49:26Z",
+  "note": "reel live 2027-01-02T08:07:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T08:07:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T08:07:00Z",
+  "reel_at": "2027-01-02T08:07:00Z",
+  "since": "2027-01-02T08:07:00Z",
   "slot": "2027-01-02T08:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-28-wind-courier-release-jan-20": {
   "commission": "quick",
@@ -24069,13 +24079,22 @@
   "forms": {
    "reel": {
     "slot": "2027-01-02T08:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-02T08:30:00Z",
-  "since": "2027-01-02T07:41:50Z",
+  "note": "reel live 2027-01-02T08:31:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T08:46:31Z"
+   }
+  ],
+  "published_at": "2027-01-02T08:46:31Z",
+  "reel_at": "2027-01-02T08:46:31Z",
+  "since": "2027-01-02T08:31:00Z",
   "slot": "2027-01-02T08:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-02-annas-quest-free-gog-until-january-2": {
   "commission": "quick",
@@ -24230,6 +24249,18 @@
   "since": "2027-01-02T03:20:00Z",
   "slot": "2027-01-02T04:45:00Z",
   "state": "published"
+ },
+ "2027-01-02-games-turning-five-in-2027": {
+  "forms": {
+   "reel": {
+    "slot": "2027-01-02T20:00:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2027-01-02T20:00:00Z",
+  "since": "2027-01-02T08:45:53Z",
+  "slot": "2027-01-02T20:00:00Z",
+  "state": "scheduled"
  },
  "2027-01-02-genshin-matrix-cutscene": {
   "commission": "reel",
