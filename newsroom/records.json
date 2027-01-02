@@ -24108,9 +24108,13 @@
     "slot": "2027-01-02T16:50:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2027-01-02T14:00:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick live 2027-01-02T12:50:14Z; Reel owed (was: scheduled)",
+  "note": "reel scheduled for 2027-01-02T14:00:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -24120,9 +24124,9 @@
   ],
   "published_at": "2027-01-02T12:50:14Z",
   "quick_at": "2027-01-02T12:50:14Z",
-  "since": "2027-01-02T12:50:14Z",
-  "slot": "2027-01-02T16:50:00+04:00",
-  "state": "quick_out"
+  "since": "2027-01-02T13:39:27Z",
+  "slot": "2027-01-02T14:00:00Z",
+  "state": "scheduled"
  },
  "2027-01-02-annas-quest-free-gog-until-january-2": {
   "commission": "quick",
@@ -24591,7 +24595,8 @@
    },
    "reel": {
     "slot": "2027-01-02T13:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-02T15:28:00+04:00",
@@ -24599,7 +24604,7 @@
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-02T13:30:00Z (was: quick_out)",
+  "note": "reel live 2027-01-02T13:32:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
@@ -24610,13 +24615,18 @@
     "kind": "story",
     "published_at": "2027-01-02T11:28:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T13:39:28Z"
    }
   ],
   "published_at": "2027-01-02T11:28:00Z",
   "quick_at": "2027-01-02T11:28:00Z",
-  "since": "2027-01-02T12:35:40Z",
+  "reel_at": "2027-01-02T13:39:28Z",
+  "since": "2027-01-02T13:32:00Z",
   "slot": "2027-01-02T13:30:00Z",
-  "state": "scheduled",
+  "state": "published",
   "story_at": "2027-01-02T11:28:00Z"
  },
  "2027-01-02-tiny-bookshop-guide": {
