@@ -483312,5 +483312,188 @@
   "sound": "bed:rec_calm (an interview quote over short stretches of the trailer: our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "lego-star-wars-switch-2-box-rumour-direct-reel.mp4",
+  "profile": "standard",
+  "at": "2027-01-02T02:45Z",
+  "stages": {
+   "checks": 6.0,
+   "montage": 22.1,
+   "text": 38.2,
+   "audio": 0.6,
+   "outro": 16.2
+  },
+  "total": 83.2,
+  "lane": "selfhosted",
+  "queued_at": "2027-01-02T02:44Z",
+  "finished_at": "2027-01-02T02:45Z",
+  "render_min": 1.39,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "lsw-clean.mp4",
+    "start": 0.1,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.64,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "lsw-clean.mp4",
+    "start": 2.45,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.64,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "lsw-clean.mp4",
+    "start": 4.8,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.64,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "lsw-clean.mp4",
+    "start": 7.15,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.64,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "lsw-clean.mp4",
+    "start": 9.5,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.64,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "lsw-clean.mp4",
+    "start": 9.82,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.64,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 6
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: lsw-obiwan-916.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: lsw-obiwan-916.jpg",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.75,
+   "input_tp": -6.02,
+   "gain_db": 4.75,
+   "target": -14.0,
+   "card_untouched_from": 26.133,
+   "result": "fixed",
+   "what": "body -18.8 LUFS, -6.0 dBTP: one gain of +4.75 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 12.1,
+   "still_share": 0.1,
+   "longest_still": 1.8,
+   "cuts_per_10s": 8.46,
+   "held_under_text": 0.008,
+   "secs": 26.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 4.7,
+   "shots": 185.0,
+   "checks": 32.5,
+   "render": 165.9,
+   "after": 32.0
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "3.8 s of 5.0 s: shot 1 lengthened by 1.3 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "7.7 s of 9.9 s: shot 5 lengthened by 2.28 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 421,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 887,
+  "peak_mem_mb": 2176,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 73350,
+  "peak_disk_mb": 74930,
+  "min_disk_free_mb": 171176,
+  "setup_min": 0.12,
+  "story": "lego-star-wars-switch-2-box-rumour-direct",
+  "job_sha": "a8f934cf6dce97a27a5a2bbddba71b81ffd13637",
+  "dispatches": 1,
+  "sound": "bed:rec_low (a rumour over short stretches of a trailer: our bed)",
+  "footage": true,
+  "upload_secs": 4.0
  }
 ]
