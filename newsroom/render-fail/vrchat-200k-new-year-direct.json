@@ -1,0 +1,14 @@
+{
+ "job": "vrchat-200k-new-year-direct",
+ "at": "2027-01-02T05:58:16Z",
+ "run": "53256669397",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "KeyError: 'out'"
+  }
+ ],
+ "quick_only": false,
+ "reason": "KeyError: 'out'"
+}
