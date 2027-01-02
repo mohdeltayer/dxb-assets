@@ -24176,13 +24176,22 @@
   "forms": {
    "reel": {
     "slot": "2027-01-02T00:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-02T00:15:00Z",
-  "since": "2027-01-01T23:52:54Z",
+  "note": "reel live 2027-01-02T00:15:59Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T00:59:49Z"
+   }
+  ],
+  "published_at": "2027-01-02T00:59:49Z",
+  "reel_at": "2027-01-02T00:59:49Z",
+  "since": "2027-01-02T00:15:59Z",
   "slot": "2027-01-02T00:15:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-02-walking-dead-definitive-series-australia-modified-rating": {
   "commission": "reel",
