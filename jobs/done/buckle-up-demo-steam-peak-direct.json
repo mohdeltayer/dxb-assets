@@ -50,11 +50,11 @@
    "exact_game_ok": true
   },
   {
-   "file": "buckle-up-cover.jpg",
-   "repo": "live/2027-01-02/buckle-up-cover.jpg",
+   "file": "buckle-up-cover-tall.jpg",
+   "repo": "live/2027-01-02/buckle-up-cover-tall.jpg",
    "kind": "keyart",
    "subject": true,
-   "note": "the game's Steam library capsule (developer's key art), whole",
+   "note": "the game's Steam library capsule (developer's key art), whole, set lower on its own sky",
    "game": "ALL PASSENGERS BUCKLE UP",
    "exact_game_ok": true
   }
@@ -134,7 +134,7 @@
    1,
    [
     [
-     "وبلغت ذروة التجربة المجانية 241,926 لاعبًا\nفي وقت واحد خلال يوم.",
+     "وبلغت ذروتها خلال يوم 241,926 لاعبًا متزامنًا.",
      {
       "size": 40
      }
@@ -170,14 +170,14 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "buckle-up-cover.jpg",
+    "buckle-up-cover-tall.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "buckle-up-cover.jpg",
+   "buckle-up-cover-tall.jpg",
    0
   ]
  ],
@@ -215,8 +215,8 @@
   "names match names-ar": "yes: Latin name",
   "picture matches the lines": "yes: airline co-op, plane on fire, baggage"
  },
- "out": "cards/2027-01/buckle-up-demo-steam-peak-direct-reel-v1.mp4",
- "spoken": "وبلغت ذروة التجربة المجانية 241,926 لاعبًا في وقت واحد خلال يوم، بحسب Steam. ويدير اللاعبون فيها شركة طيران رخيصة، والطائرة تشتعل من حولهم. وتصدر اللعبة الكاملة يوم 12 يناير، بدعم اللعب التعاوني حتى 6 لاعبين.",
+ "out": "cards/2027-01/buckle-up-demo-steam-peak-direct-reel-v2.mp4",
+ "spoken": "وبلغت ذروتها خلال يوم 241,926 لاعبًا متزامنًا، بحسب Steam. ويدير اللاعبون فيها شركة طيران رخيصة، والطائرة تشتعل من حولهم. وتصدر اللعبة الكاملة يوم 12 يناير، بدعم اللعب التعاوني حتى 6 لاعبين.",
  "text_fit": {
   "fitted": true,
   "result": "fixed"
@@ -224,8 +224,8 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2027-01-02T07:24:01Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: source «Steam» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: sou"
+   "at": "2027-01-02T07:34:42Z",
+   "what": "lines 1-2: reading time: source «Steam» moved to the credit line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-2: source «Steam»: already in the credit"
   },
   "sound": {
    "result": "pass",
@@ -254,6 +254,12 @@
    "result": "pass",
    "at": "2027-01-02T07:24:03Z",
    "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2027-01-02T07:34:42Z",
+   "what": "lines 1-2: reading time: source «Steam» moved to the credit line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-2: source «Steam»: already in the credit",
+   "station": "text_fit"
   }
  ],
  "jingle": "rec_numbers",
