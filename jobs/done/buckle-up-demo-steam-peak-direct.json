@@ -96,8 +96,8 @@
   ],
   [
    "apbu.mp4",
-   7.0,
-   2.6,
+   8.29,
+   1.31,
    [
     [
      0.0,
@@ -108,7 +108,7 @@
   [
    "apbu.mp4",
    12.0,
-   2.6,
+   1.34,
    [
     [
      0.0,
@@ -134,7 +134,7 @@
    1,
    [
     [
-     "وبلغت ذروة التجربة المجانية 241,926 لاعبًا\nفي وقت واحد خلال يوم، بحسب Steam.",
+     "وبلغت ذروة التجربة المجانية 241,926 لاعبًا\nفي وقت واحد خلال يوم.",
      {
       "size": 40
      }
@@ -143,22 +143,10 @@
   ],
   [
    2,
-   3,
-   [
-    [
-     "ويدير اللاعبون فيها شركة طيران رخيصة،\nوالطائرة تشتعل من حولهم.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    5,
    [
     [
-     "وتصدر اللعبة الكاملة يوم 12 يناير،\nبدعم اللعب التعاوني حتى 6 لاعبين.",
+     "ويدير اللاعبون فيها شركة طيران رخيصة،\nوالطائرة تشتعل من حولهم. وتصدر اللعبة الكاملة\nيوم 12 يناير، بدعم اللعب التعاوني حتى 6 لاعبين.",
      {
       "size": 40
      }
@@ -228,5 +216,73 @@
   "picture matches the lines": "yes: airline co-op, plane on fire, baggage"
  },
  "out": "cards/2027-01/buckle-up-demo-steam-peak-direct-reel-v1.mp4",
- "spoken": "وبلغت ذروة التجربة المجانية 241,926 لاعبًا في وقت واحد خلال يوم، بحسب Steam. ويدير اللاعبون فيها شركة طيران رخيصة، والطائرة تشتعل من حولهم. وتصدر اللعبة الكاملة يوم 12 يناير، بدعم اللعب التعاوني حتى 6 لاعبين."
+ "spoken": "وبلغت ذروة التجربة المجانية 241,926 لاعبًا في وقت واحد خلال يوم، بحسب Steam. ويدير اللاعبون فيها شركة طيران رخيصة، والطائرة تشتعل من حولهم. وتصدر اللعبة الكاملة يوم 12 يناير، بدعم اللعب التعاوني حتى 6 لاعبين.",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2027-01-02T07:24:01Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: source «Steam» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: sou"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2027-01-02T07:24:03Z",
+   "what": "F1 numbers Reel on our bed"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2027-01-02T07:24:03Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2027-01-02T07:24:01Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: source «Steam» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: sou",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2027-01-02T07:24:03Z",
+   "what": "F1 numbers Reel on our bed",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2027-01-02T07:24:03Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "rec_numbers",
+ "sound": "rec_numbers",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "pass",
+   "what": "numbers Reel on our bed"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "apbu.mp4",
+    "kind": "video",
+    "date": "2026-11-17",
+    "how": "dated url"
+   },
+   {
+    "file": "buckle-up-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
