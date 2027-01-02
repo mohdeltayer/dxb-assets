@@ -1,6 +1,6 @@
 {
  "story": "2027-01-02-genshin-matrix-cutscene",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2027-01-02T05:51:40Z",
@@ -39,6 +39,43 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T06:24:44Z",
+   "by": "fv-helper-p2reel-0615",
+   "file": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v3.mp4",
+   "sha": "8a95f9f7320753074e452f3c1cf63ba99c291ab56eb4e37aaad65bd06d0f055c",
+   "cap_hash": "f96e550e471c439ca47072c00cafe747bbe2b87a2fce3831b1fa9168783ac3ec",
+   "believes": [
+    "HoYoverse officially released a new cutscene for Genshin Impact",
+    "The cover and captions tie it to something called Matrix, described as the Heavenly Principles' final defense system, now activated (within the story)"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "جديد من Genshin Impact",
+     "why": "The second cover line is thin grey over a busy picture; it is readable but much weaker than the headline."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "المصدر: هويوفيرس (HoYoverse)",
+     "why": "The source line, on every video frame, is small and faint against the blurred background, though still legible."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-8a95f9f732-f96e55",
+  "sha": "8a95f9f7320753074e452f3c1cf63ba99c291ab56eb4e37aaad65bd06d0f055c",
+  "cap_hash": "f96e550e471c439ca47072c00cafe747bbe2b87a2fce3831b1fa9168783ac3ec",
+  "file": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v3.mp4",
+  "at": "2027-01-02T06:24:44Z",
+  "by": "fv-helper-p2reel-0615"
+ }
 }
