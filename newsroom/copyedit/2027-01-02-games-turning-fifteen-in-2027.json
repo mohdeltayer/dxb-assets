@@ -19,14 +19,70 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-02T09:35:36Z",
+   "by": "sonnet-reader-y15c",
+   "hash_read": "13f80aa47c080837d4c94a84b118ba687c1417147b06d6791467850cd9b1a89d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "خمسة عشر عامًا\nفي 2027",
+     "why": "The block read with hook_first_line («أربع ألعاب من 2012») names no game, so a viewer cannot tell which games the story is about."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T09:36:18Z",
+   "by": "sonnet-reader-y15d",
+   "hash_read": "d9a9f4ae32a9ddf4dbcc36a99347aa0d41b10117754bb3536cac4cca09c00255",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "hook_first_line",
+     "from": "منها Borderlands 2 وDishonored",
+     "to": "لـBorderlands 2 وDishonored"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-02T09:36:50Z",
+   "by": "sonnet-reader-y15e",
+   "hash_read": "340a6b190f354d66bdb21c680506b107e9767bade68e1e64ac3cc01faf2a4b1b",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_line",
+     "text": "للعبتي Borderlands 2 وDishonored",
+     "why": "too long for one line (about 38, limit 36): use a shorter fact, or leave the line out"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T09:37:26Z",
+   "by": "sonnet-reader-y15f",
+   "hash_read": "40e24c1714f8340cf2f07cf535a7099f05a0af75602717062bbf4d2fe9479cbd",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-230f0b8d8705",
-  "hash": "230f0b8d87054b81cb8050fc99dba4b42a395f6bbf0f5bbd93da0dc412d42ee1",
-  "at": "2027-01-02T09:29:15Z",
-  "by": "sonnet-reader-y15b",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-40e24c1714f8",
+  "hash": "40e24c1714f8340cf2f07cf535a7099f05a0af75602717062bbf4d2fe9479cbd",
+  "at": "2027-01-02T09:37:26Z",
+  "by": "sonnet-reader-y15f",
+  "round": 6
+ }
 }
