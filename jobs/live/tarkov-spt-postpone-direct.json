@@ -122,10 +122,10 @@
  "lines": [
   [
    0,
-   2,
+   1,
    [
     [
-     "بعد إعلان فريق SPT إغلاق مشروعه، كتب\nNikita Buyanov، رئيس الاستوديو: سنؤجّل الإجراءات.",
+     "بعد إعلان فريق SPT إغلاق مشروعه،\nكتب Nikita Buyanov،",
      {
       "size": 40
      }
@@ -133,11 +133,11 @@
    ]
   ],
   [
-   3,
+   2,
    5,
    [
     [
-     "ووعد بأن يصل دعم التعديلات رسميًا إلى\nاللعبة، من دون تحديد موعد.",
+     "رئيس الاستوديو: سنؤجّل الإجراءات. ووعد بأن يصل\nدعم التعديلات رسميًا إلى اللعبة، من دون تحديد موعد.",
      {
       "size": 40
      }
@@ -208,5 +208,24 @@
   "threads": "تقرير: تقول Battlestate Games، مطوّرة Escape from Tarkov، إنها تؤجّل إجراءاتها ضد فريق SPT، بحسب Insider Gaming. وكان الفريق، صاحب تعديل غير رسمي صنعه المعجبون للعبة، قد أعلن إغلاق مشروعه بعد إنذار قانوني من الاستوديو.\n\nوكتب Nikita Buyanov، رئيس الاستوديو، أن دعم التعديلات سيصل رسميًا إلى اللعبة عندما يحين الوقت، من دون تحديد موعد.\n\nولم يتضح بعد ما إذا كان الفريق سيتراجع عن قرار الإغلاق.\n\nالمصدر: Insider Gaming",
   "reel_x": "تقرير: مطوّر Escape from Tarkov يؤجّل إجراءاته ضد تعديل المعجبين SPT، ويعد بدعم رسمي للتعديلات لاحقًا دون موعد، بحسب Insider Gaming.",
   "reel_threads": "تقرير: هل يبقى تعديل SPT؟ مطوّرة Escape from Tarkov تقول إنها ستؤجّل إجراءاتها ضده، ورئيس الاستوديو يعد بدعم رسمي للتعديلات لاحقًا دون تحديد موعد، بحسب Insider Gaming.\n\nالمصدر: Insider Gaming"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2027-01-02T14:21:31Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2027-01-02T14:21:31Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
