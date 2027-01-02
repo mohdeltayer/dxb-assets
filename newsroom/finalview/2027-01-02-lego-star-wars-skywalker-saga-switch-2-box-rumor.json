@@ -1,0 +1,71 @@
+{
+ "story": "2027-01-02-lego-star-wars-skywalker-saga-switch-2-box-rumor",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-02T02:50:31Z",
+   "by": "a8dda57ae1693fecd",
+   "file": "cards/2027-01/lego-star-wars-switch-2-box-rumour-direct-reel.mp4",
+   "sha": "e107819509c9bed77ada4c39956afed1188691cdfe6759b422350effeb653a8c",
+   "cap_hash": "2bb53838d4b8fc823b0c2635df3b8e3504faacc2e60902fd9f3505b2b09b0963",
+   "believes": [
+    "It is a rumour that LEGO Star Wars (The Skywalker Saga) may be coming to Switch 2",
+    "Display cases for a Switch 2 version were said to have appeared in GameStop stores, according to Nintendo Everything",
+    "Warner Bros. Games has not confirmed it and there is no date",
+    "The game, developed by TT Games, has been on the first Switch since 2022",
+    "The footage is from the currently available version, not the rumoured one"
+   ],
+   "faults": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبة LEGO Star Wars قد تصل إلى Switch 2",
+     "why": "The subtitle «The Skywalker Saga» appears on neither the cover nor any sampled frame, so a viewer could not tell from the screen which LEGO Star Wars game is meant. Both captions give the full title and the footage matches it.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T02:52:34Z",
+   "by": "abc572614c825d647",
+   "file": "cards/2027-01/lego-star-wars-switch-2-box-rumour-direct-reel.mp4",
+   "sha": "e107819509c9bed77ada4c39956afed1188691cdfe6759b422350effeb653a8c",
+   "cap_hash": "2bb53838d4b8fc823b0c2635df3b8e3504faacc2e60902fd9f3505b2b09b0963",
+   "believes": [
+    "There is an unconfirmed rumour that LEGO Star Wars may come to Switch 2",
+    "Display cases for a Switch 2 version were reportedly seen in GameStop stores, according to Nintendo Everything",
+    "Warner Bros. Games has not confirmed it and there is no date",
+    "The game, developed by TT Games, has been on the original Switch since 2022, and the footage shows the currently available version"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبة LEGO Star Wars قد تصل إلى Switch 2",
+     "why": "The cover and on-screen text never give the full title 'The Skywalker Saga', so a viewer could think of another LEGO Star Wars game. Both captions give the full title and the footage appears to be from that game."
+    },
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "ولم تؤكد Warner Bros. Games الخبر (also in the x and threads captions)",
+     "why": "The source does not mention any Warner Bros. Games statement or lack of one. It is consistent with the source calling this a rumour and does not overstate certainty."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-e107819509-2bb538",
+  "sha": "e107819509c9bed77ada4c39956afed1188691cdfe6759b422350effeb653a8c",
+  "cap_hash": "2bb53838d4b8fc823b0c2635df3b8e3504faacc2e60902fd9f3505b2b09b0963",
+  "file": "cards/2027-01/lego-star-wars-switch-2-box-rumour-direct-reel.mp4",
+  "at": "2027-01-02T02:52:34Z",
+  "by": "abc572614c825d647"
+ }
+}
