@@ -24309,13 +24309,31 @@
   "forms": {
    "reel": {
     "slot": "2027-01-02T12:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2027-01-02T12:00:00Z (was: building)",
-  "since": "2027-01-02T11:38:16Z",
+  "note": "reel live 2027-01-02T12:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T12:00:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-02T12:35:40Z"
+   }
+  ],
+  "published_at": "2027-01-02T12:00:00Z",
+  "reel_at": "2027-01-02T12:00:00Z",
+  "since": "2027-01-02T12:00:00Z",
   "slot": "2027-01-02T12:00:00Z",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2027-01-02T12:35:40Z"
  },
  "2027-01-02-genshin-matrix-cutscene": {
   "commission": "reel",
@@ -24506,13 +24524,17 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "slot": "2027-01-02T13:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2027-01-02T15:28:00+04:00",
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "quick live 2027-01-02T11:28:00Z; Reel owed (was: scheduled)",
+  "note": "reel scheduled for 2027-01-02T13:30:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -24527,9 +24549,9 @@
   ],
   "published_at": "2027-01-02T11:28:00Z",
   "quick_at": "2027-01-02T11:28:00Z",
-  "since": "2027-01-02T11:28:00Z",
-  "slot": "2027-01-02T15:28:00+04:00",
-  "state": "quick_out",
+  "since": "2027-01-02T12:35:40Z",
+  "slot": "2027-01-02T13:30:00Z",
+  "state": "scheduled",
   "story_at": "2027-01-02T11:28:00Z"
  },
  "2027-01-02-tiny-bookshop-guide": {
