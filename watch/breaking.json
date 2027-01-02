@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2027-01-02T07:52:12Z",
- "seq": 2423,
+ "generated_at": "2027-01-02T08:52:11Z",
+ "seq": 2424,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -64,56 +64,18 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2404
-  },
-  {
-   "id": 61399,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "New Year's Wishes from your Splatoon Raiders Friends!",
-   "url": "https://www.youtube.com/shorts/A9hZ9DytSzc",
-   "published": "2027-01-01T08:01Z",
-   "first_seen": "2027-01-01T08:30:11Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/A9hZ9DytSzc/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2396
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2027-01-02T07:50:11Z",
+  "last_poll_at": "2027-01-02T08:50:11Z",
   "sources_enabled": 112,
-  "sources_ok": 86,
-  "sources_failing": 24,
+  "sources_ok": 108,
+  "sources_failing": 3,
   "failed": [
-   "Activision (YouTube) (HTTP 503, 2x)",
-   "Bethesda (YouTube) (HTTP 503, 4x)",
-   "Blizzard (YouTube) (HTTP 503, 4x)",
-   "Bungie (YouTube) (HTTP 503, 4x)",
-   "CD PROJEKT RED (YouTube) (HTTP 503, 4x)",
-   "Call of Duty (YouTube) (HTTP 503, 4x)",
-   "Capcom USA (YouTube) (HTTP 503, 4x)",
    "EA SPORTS FC (YouTube) (HTTP 503, 3x)",
-   "Electronic Arts (YouTube) (HTTP 503, 6x)",
-   "Fortnite (YouTube) (HTTP 503, 4x)",
-   "Konami (YouTube) (HTTP 503, 4x)",
-   "Marvel Entertainment (YouTube) (HTTP 503, 6x)",
-   "Nintendo of America (YouTube) (HTTP 503, 6x)",
-   "PlayStation (YouTube) (HTTP 503, 4x)",
-   "PlayStation MENA (YouTube) (HTTP 503, 3x)",
-   "PlayStation Middle East (YouTube) (HTTP 503, 4x)",
    "Pokemon (YouTube) (HTTP 503, 3x)",
-   "Riot Games (YouTube) (HTTP 503, 4x)",
-   "Rockstar Games (YouTube) (HTTP 503, 6x)",
-   "SEGA (YouTube) (HTTP 503, 3x)",
-   "Square Enix (YouTube) (HTTP 503, 4x)",
-   "Steam (YouTube) (HTTP 503, 3x)",
-   "Ubisoft (YouTube) (HTTP 503, 4x)",
-   "Xbox (YouTube) (HTTP 503, 3x)"
+   "Steam (YouTube) (HTTP 503, 3x)"
   ]
  }
 }
