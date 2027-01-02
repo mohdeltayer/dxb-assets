@@ -211,7 +211,15 @@ def agree(segs, other):
     for a, b, t in segs:
         two = norm(' '.join(w for x, y, w in other if a - 0.3 <= (x + y) / 2 <= b + 0.3))
         out.append((a, b, t, 'clear' if difflib.SequenceMatcher(None, norm(t), two).ratio() >= 0.8 else 'UNCLEAR'))
-    return out
+    cur = []                                    # what only the second reading heard is shown too, never dropped in silence
+    for w in [w for w in other if not any(a - 0.3 <= (w[0] + w[1]) / 2 <= b + 0.3 for a, b, _ in segs)] + [None]:
+        if cur and (w is None or w[0] - cur[-1][1] > 0.6 or w[1] - cur[0][0] > 5.5):
+            if len(cur) > 1:
+                out.append((cur[0][0], cur[-1][1], ' '.join(x[2].strip() for x in cur), 'UNCLEAR'))
+            cur = []
+        if w:
+            cur.append(w)
+    return sorted(out)
 
 
 def draft(path, start, secs):

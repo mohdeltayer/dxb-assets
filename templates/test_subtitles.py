@@ -82,6 +82,8 @@ class Subtitles(unittest.TestCase):
         got = S.agree([(0, 2, 'may the curtain never fall'), (3, 5, 'who do you carry')],
                       [(0.1, 0.5, 'may'), (0.5, 1, 'the curtain'), (1, 2, 'never fall'), (3, 5, 'hooded caddy')])
         self.assertEqual([g[3] for g in got], ['clear', 'UNCLEAR'])
+        got = S.agree([(0, 1, 'hello there')], [(0, 1, 'hello there'), (4, 4.5, 'only'), (4.5, 5, 'here')])
+        self.assertEqual(got[1], (4, 5, 'only here', 'UNCLEAR'))
 
 
 if __name__ == '__main__':
