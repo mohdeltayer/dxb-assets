@@ -68,14 +68,50 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-02T06:37:58Z",
+   "by": "fv-helper2-p2reel-0615",
+   "file": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v4.mp4",
+   "sha": "7c066636b93718033fefb0b927e9781b7a80753d000a468153f7c37635db1b06",
+   "cap_hash": "f96e550e471c439ca47072c00cafe747bbe2b87a2fce3831b1fa9168783ac3ec",
+   "believes": [
+    "HoYoverse has officially released a new cutscene for Genshin Impact.",
+    "The cutscene is about the Matrix, which the captions explain is the Heavenly Principles' final defense system and has been activated."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "مشهد Matrix / جديد من Genshin Impact",
+     "why": "The long title is cut down to 'Matrix', which for a moment could suggest a Matrix film tie-in. The line under it names Genshin Impact, so the meaning is recovered."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "جديد من Genshin Impact",
+     "why": "The grey text is faint next to the headline box, though still readable."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "المصدر: هويوفيرس (HoYoverse)",
+     "why": "The source line is small and thin on all video frames and is easy to miss on a phone, though legible."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "fv-8a95f9f732-f96e55",
-  "sha": "8a95f9f7320753074e452f3c1cf63ba99c291ab56eb4e37aaad65bd06d0f055c",
+  "id": "fv-7c066636b9-f96e55",
+  "sha": "7c066636b93718033fefb0b927e9781b7a80753d000a468153f7c37635db1b06",
   "cap_hash": "f96e550e471c439ca47072c00cafe747bbe2b87a2fce3831b1fa9168783ac3ec",
-  "file": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v3.mp4",
-  "at": "2027-01-02T06:24:44Z",
-  "by": "fv-helper-p2reel-0615"
+  "file": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v4.mp4",
+  "at": "2027-01-02T06:37:58Z",
+  "by": "fv-helper2-p2reel-0615"
  }
 }
