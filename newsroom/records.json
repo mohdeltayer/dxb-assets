@@ -24043,17 +24043,34 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T03:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-02T03:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2027-01-02T03:35:00+04:00",
-  "since": "2027-01-01T23:20:11Z",
+  "note": "quick live 2027-01-01T23:35:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T23:35:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T23:35:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T23:35:00Z",
+  "quick_at": "2027-01-01T23:35:00Z",
+  "since": "2027-01-01T23:35:00Z",
   "slot": "2027-01-02T03:35:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2027-01-01T23:35:00Z"
  },
  "2027-01-02-crimson-desert-guide-r2": {
   "forms": {
@@ -24067,22 +24084,44 @@
   "slot": "2027-01-08T17:00:00Z",
   "state": "scheduled"
  },
+ "2027-01-02-crimson-desert-steam-top-revenue-2026-gamesensor": {
+  "commission": "reel",
+  "since": "2027-01-02T00:10:09Z",
+  "state": "building"
+ },
  "2027-01-02-pokemon-champions-new-year-ampharos-gift": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2027-01-02T03:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-02T03:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2027-01-02T03:55:00+04:00",
-  "since": "2027-01-01T23:20:11Z",
+  "note": "quick live 2027-01-01T23:55:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T23:55:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T23:55:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T23:55:00Z",
+  "quick_at": "2027-01-01T23:55:00Z",
+  "since": "2027-01-01T23:55:00Z",
   "slot": "2027-01-02T03:55:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2027-01-01T23:55:00Z"
  },
  "2027-01-02-spt-tushonka-sites-close-january-14-bsg-notice": {
   "commission": "quick",
