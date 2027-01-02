@@ -24106,13 +24106,23 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T16:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2027-01-02T16:50:00+04:00 (was: building)",
-  "since": "2027-01-02T12:18:20Z",
+  "note": "quick live 2027-01-02T12:50:14Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-02T12:50:14Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T12:50:14Z",
+  "quick_at": "2027-01-02T12:50:14Z",
+  "since": "2027-01-02T12:50:14Z",
   "slot": "2027-01-02T16:50:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2027-01-02-annas-quest-free-gog-until-january-2": {
   "commission": "quick",
@@ -24367,6 +24377,11 @@
   "state": "published",
   "story_at": "2027-01-02T07:34:10Z"
  },
+ "2027-01-02-kick-the-stone-release-date-february-3": {
+  "commission": "quick",
+  "since": "2027-01-02T12:52:52Z",
+  "state": "building"
+ },
  "2027-01-02-lego-star-wars-skywalker-saga-switch-2-box-rumor": {
   "commission": "reel",
   "forms": {
@@ -24402,8 +24417,16 @@
  },
  "2027-01-02-mario-3d-not-before-june-2027-rumour": {
   "commission": "quick",
-  "since": "2027-01-02T12:11:05Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2027-01-02T17:15:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2027-01-02T17:15:00+04:00 (was: building)",
+  "since": "2027-01-02T12:46:09Z",
+  "slot": "2027-01-02T17:15:00+04:00",
+  "state": "scheduled"
  },
  "2027-01-02-pokemon-champions-new-year-ampharos-gift": {
   "commission": "quick",
@@ -24508,13 +24531,23 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T16:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2027-01-02T16:30:00+04:00 (was: building)",
-  "since": "2027-01-02T12:18:20Z",
+  "note": "quick live 2027-01-02T12:30:33Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-02T12:30:33Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T12:30:33Z",
+  "quick_at": "2027-01-02T12:30:33Z",
+  "since": "2027-01-02T12:30:33Z",
   "slot": "2027-01-02T16:30:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2027-01-02-tides-of-annihilation-release-date-reveal-january": {
   "commission": "reel",
