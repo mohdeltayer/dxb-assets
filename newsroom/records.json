@@ -24124,12 +24124,13 @@
    },
    {
     "kind": "reel",
-    "published_at": "2027-01-02T14:43:28Z"
+    "published_at": "2027-01-02T14:00:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2027-01-02T12:50:14Z",
   "quick_at": "2027-01-02T12:50:14Z",
-  "reel_at": "2027-01-02T14:43:28Z",
+  "reel_at": "2027-01-02T14:00:00Z",
   "since": "2027-01-02T14:00:00Z",
   "slot": "2027-01-02T14:00:00Z",
   "state": "published"
@@ -24335,9 +24336,13 @@
     "slot": "2027-01-02T17:40:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2027-01-02T15:50:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick live 2027-01-02T13:40:00Z; Reel owed (was: scheduled)",
+  "note": "reel scheduled for 2027-01-02T15:50:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -24347,9 +24352,9 @@
   ],
   "published_at": "2027-01-02T13:40:00Z",
   "quick_at": "2027-01-02T13:40:00Z",
-  "since": "2027-01-02T13:40:00Z",
-  "slot": "2027-01-02T17:40:00+04:00",
-  "state": "quick_out"
+  "since": "2027-01-02T15:30:01Z",
+  "slot": "2027-01-02T15:50:00Z",
+  "state": "scheduled"
  },
  "2027-01-02-games-turning-fifteen-in-2027": {
   "note": "dropped: Reel not made: the server's list layout put lines over another game's picture in four renders (evergreen, no quick post)",
@@ -24696,22 +24701,28 @@
    },
    "reel": {
     "slot": "2027-01-02T15:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2027-01-02T14:25:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2027-01-02T15:00:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2027-01-02T14:25:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T15:30:17Z"
    }
   ],
   "published_at": "2027-01-02T14:25:00Z",
   "quick_at": "2027-01-02T14:25:00Z",
-  "since": "2027-01-02T14:25:00Z",
+  "reel_at": "2027-01-02T15:30:17Z",
+  "since": "2027-01-02T15:00:00Z",
   "slot": "2027-01-02T15:00:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2027-01-02-tides-of-annihilation-release-date-reveal-january": {
   "commission": "reel",
