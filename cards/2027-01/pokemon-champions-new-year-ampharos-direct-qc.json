@@ -1,6 +1,6 @@
 {
  "name": "pokemon-champions-new-year-ampharos-direct",
- "out": "cards/2027-01/pokemon-champions-new-year-ampharos-direct-reel-v1.mp4",
+ "out": "cards/2027-01/pokemon-champions-new-year-ampharos-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -21,43 +21,63 @@
   },
   {
    "stage": "build gate",
-   "detail": "credits: footage shots 5, 6 have no on-screen credit; add \"credits\": [[first, last, \"المصدر: ...\"]] covering every clip that is not ours"
-  },
-  {
-   "stage": "build gate",
    "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
   },
   {
    "stage": "source smear",
-   "detail": "blocky smear in the source: pc-clean2.mp4 6.20 to 6.50 s (peak 18.3)"
+   "detail": "blocky smear in the source: pc-clean3.mp4 6.20 to 6.50 s (peak 18.8)"
   },
   {
-   "stage": "shot scan",
-   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+   "stage": "shot gate",
+   "detail": "shot 4 (pc-clean3.mp4 8.20 s): crosses the trailer's scene cut at 9.04 s (shot 8.20 to 12.50 s; up to the cut it holds 0.80 s); no clean start of 4.30 s within 12 s: pick another stretch or shorten the shot shot_timing",
+   "shot": 4
   },
   {
-   "stage": "lifeless",
-   "detail": "lifeless score 39.6 (still_share 0.463, longest still 4.5 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "stage": "shot gate",
+   "detail": "shot 4 (pc-clean3.mp4 8.20 s): the subject is cut by the 9:16 edge from the first frame (21% of it inside the window); reframe it (focus) or pick a shot with the subject centred, or waive with drift_ok after looking subject_cut",
+   "shot": 4
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.7 s at 14.3 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   }
  ],
  "ladder": [
   {
    "kind": "picture",
    "slot": 4,
-   "step": "c",
-   "why": "blocked (end slate): the official still ampharos-916.jpg with slow motion"
+   "step": "a",
+   "why": "cut: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "drift: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "moved to pc-clean3.mp4 at 16.92 s (source text: ese ase)"
   },
   {
    "kind": "picture",
    "slot": 5,
-   "step": "c",
-   "why": "blocked (end slate): the official still ampharos-916.jpg with slow motion"
+   "step": "frames",
+   "why": "moved to pc-clean3.mp4 at 13.82 s (source text: [text]; source text: [text] [text] [text])"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "moved to pc-clean3.mp4 at 20.34 s (source text: [text] [text])"
   },
   {
    "kind": "picture",
    "slot": 6,
    "step": "c",
-   "why": "blocked (end slate): the official still ampharos-916.jpg with slow motion"
+   "why": "blocked (end slate): the official still ampharos-whole.jpg with slow motion"
   },
   {
    "kind": "text",
@@ -69,23 +89,191 @@
    "kind": "text",
    "slot": "line 1",
    "step": "a",
-   "why": "3.8 s of 4.6 s: shot 1 lengthened by 0.94 s"
+   "why": "1.5 s of 4.6 s: shot 1 lengthened by 3.28 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "2.2 s of 4.9 s: shot 6 lengthened by 2.8 s"
   }
  ],
- "job_to_pass_min": 7.1,
- "at": "2027-01-02T01:33:08Z",
+ "job_to_pass_min": 8.0,
+ "at": "2027-01-02T01:45:08Z",
  "findings": [],
  "notes": [
-  "length 18.9 s before the end card (target 12 to 20 s)",
+  "length 19.1 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.7 s at 14.3 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 39.6, \"still_share\": 0.463, \"longest_still\": 4.5, \"cuts_per_10s\": 7.01, \"held_under_text\": 0.005, \"secs\": 21.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 28.9, \"still_share\": 0.27, \"longest_still\": 4.0, \"cuts_per_10s\": 8.84, \"held_under_text\": 0.009, \"secs\": 21.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [],
- "job_sha": "81b6d62a3e74e62532d80516c7c8b915997654fc",
- "dispatches": 2,
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.03 s, the clean part before the scene cut at 1.07 s",
+   "before": [
+    "pc-clean3.mp4",
+    0.0,
+    1.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "pc-clean3.mp4",
+    0.0,
+    1.03,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 0",
+   "rule": "fill",
+   "what": "0.77 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 1",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.23 s, the clean part before the scene cut at 3.07 s",
+   "before": [
+    "pc-clean3.mp4",
+    1.8,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "pc-clean3.mp4",
+    1.8,
+    1.23,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "fill",
+   "what": "1.57 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 2",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.40 s, the clean part before the scene cut at 6.04 s",
+   "before": [
+    "pc-clean3.mp4",
+    4.6,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "pc-clean3.mp4",
+    4.6,
+    1.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 2",
+   "rule": "fill",
+   "what": "0.60 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 6",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.88 s, the clean part before the scene cut at 16.82 s",
+   "before": [
+    "pc-clean3.mp4",
+    14.9,
+    3.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "pc-clean3.mp4",
+    14.9,
+    1.88,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 6",
+   "rule": "fill",
+   "what": "1.32 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 5",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.00 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "pc-clean3.mp4",
+    12.5,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "pc-clean3.mp4",
+    12.5,
+    1.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "fill",
+   "what": "1.40 s shorter in all: no neighbouring shot stays clean with the time"
+  }
+ ],
+ "job_sha": "2036c2d046de2c4d2989d822dbe1ec93a279c27b",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 720,
-  "max_zoom": 1.0,
+  "max_zoom": 2.23,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
   "max_fill_zoom": 2.67,
   "lowbit_shots": 0
@@ -108,14 +296,293 @@
  },
  "job_path": "jobs/done/pokemon-champions-new-year-ampharos-direct.json",
  "stage_minutes": {
-  "queue": 0.02,
+  "queue": 0.03,
   "setup": 0.1,
   "fetch": 0.08,
-  "shots": 3.09,
-  "checks": 0.71,
-  "render": 1.7,
-  "after": 0.34,
-  "upload": 0.05,
-  "job": 5.93
+  "shots": 1.52,
+  "checks": 2.58,
+  "render": 1.92,
+  "after": 0.44,
+  "job": 6.55
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "theme": "stylized",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "game_footage": false,
+  "name": "pokemon-champions-new-year-ampharos-direct",
+  "story": "2027-01-02-pokemon-champions-new-year-ampharos-gift",
+  "game": "Pokémon Champions",
+  "game_short": "Pokémon Champions",
+  "game_key": "pokemon champions",
+  "genre": [
+   "strategy"
+  ],
+  "label": "متوفر الآن",
+  "chip": "متوفر الآن",
+  "certainty": "reported",
+  "kind_news": "news",
+  "headline": "هدية Ampharos مجانًا\nفي Pokémon Champions",
+  "source": "المصدر: Serebii",
+  "date": "2027-01-02",
+  "spoken": "تحصلون على Ampharos وحجر Ampharosite، ومعهما 2027 نقطة VP. يكفي تسجيل الدخول قبل 5:59 صباح الخميس 14 يناير بتوقيت دبي. وتُستلم من صندوق البريد داخل اللعبة، على Switch أو على الهاتف.",
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: Serebii · اللقطات: Nintendo",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "ampharos-whole.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "ampharos-whole.jpg",
+    0
+   ]
+  ],
+  "hook": "هدية Ampharos مجانًا\nفي Pokémon Champions",
+  "opener_hook": "هدية Ampharos مجانًا\nفي Pokémon Champions",
+  "hook_short": "هدية Ampharos مجانًا\nفي Pokémon Champions",
+  "hook_first": {
+   "block": "هدية Ampharos مجانًا\nفي Pokémon Champions",
+   "line": "قبل 14 يناير"
+  },
+  "bed_reason": "a gift notice over cut gameplay clips: our bed",
+  "decision_log": {
+   "new": "a free New Year Ampharos gift in Pokémon Champions, until 14 January",
+   "cover": "(c) The Pokémon Company's official Ampharos artwork (pokemon.com), whole, on a dark 9:16 ground",
+   "job": "direct job"
+  },
+  "game_aliases": [
+   "Pokémon Champions"
+  ],
+  "footage": [
+   {
+    "file": "pc-clean3.mp4",
+    "repo": "live/2027-01-02/pc-clean3.mp4",
+    "seconds": 28.6,
+    "start": 0,
+    "own_trailer": true,
+    "game": "Pokémon Champions",
+    "exact_game_ok": true,
+    "note": "clean stretches of the official video on the game's Nintendo store page, logos, ratings and HUD captions cut out"
+   },
+   {
+    "file": "ampharos-whole.jpg",
+    "repo": "live/2027-01-02/ampharos-whole.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "game": "Pokémon Champions",
+    "exact_game_ok": true,
+    "note": "official Ampharos artwork from pokemon.com, whole"
+   }
+  ],
+  "shots": [
+   [
+    "pc-clean3.mp4",
+    0.0,
+    1.03,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "pc-clean3.mp4",
+    1.8,
+    1.23,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "pc-clean3.mp4",
+    4.6,
+    1.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "pc-clean3.mp4",
+    6.6,
+    1.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "pc-clean3.mp4",
+    8.2,
+    4.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "pc-clean3.mp4",
+    12.5,
+    1.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "pc-clean3.mp4",
+    14.9,
+    1.88,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "تحصلون على Ampharos وحجر Ampharosite،\nومعهما 2027 نقطة VP.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    4,
+    [
+     [
+      "يكفي تسجيل الدخول قبل 5:59\nصباح الخميس 14 يناير بتوقيت دبي.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "وتُستلم من صندوق البريد داخل اللعبة،\nعلى Switch أو على الهاتف.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "out": "cards/2027-01/pokemon-champions-new-year-ampharos-direct-reel-v2.mp4",
+  "texts": {
+   "instagram": "هدية رأس السنة في Pokémon Champions: Ampharos مجانًا\n\nمتوفر الآن: بحسب موقع Serebii، يحصل من يسجّل الدخول إلى Pokémon Champions على Ampharos وحجر Ampharosite و2027 نقطة VP.\n\nآخر موعد قبل الساعة 5:59 صباح الخميس 14 يناير 2027 بتوقيت دبي، وتُستلم الهدية من صندوق البريد داخل اللعبة، على Switch أو على الهاتف.\n\nالمصدر: Serebii وGoNintendo\n\n#ألعاب #أخبار_الألعاب #PokemonChampions #Pokemon",
+   "x": "متوفر الآن: هدية رأس السنة في Pokémon Champions هي Ampharos وحجر Ampharosite و2027 نقطة VP لمن يسجّل الدخول قبل 5:59 صباح 14 يناير بتوقيت دبي، بحسب Serebii.",
+   "threads": "متوفر الآن: هدية رأس السنة في Pokémon Champions هي Ampharos وحجر Ampharosite و2027 نقطة VP لمن يسجّل الدخول قبل 5:59 صباح 14 يناير بتوقيت دبي، بحسب Serebii.\n\nالمصدر: Serebii وGoNintendo",
+   "reel_x": "متوفر الآن: هدية رأس السنة في Pokémon Champions هي Ampharos وحجر Ampharosite و2027 نقطة VP لمن يسجّل الدخول قبل 5:59 صباح 14 يناير بتوقيت دبي، بحسب Serebii.",
+   "reel_threads": "متوفر الآن: هدية رأس السنة في Pokémon Champions هي Ampharos وحجر Ampharosite و2027 نقطة VP لمن يسجّل الدخول قبل 5:59 صباح 14 يناير بتوقيت دبي، بحسب Serebii.\n\nالمصدر: Serebii وGoNintendo"
+  },
+  "rerender": {
+   "reason": "cover cropped the character's head; last three shots replaced by stills",
+   "note": "whole art cover; clip padded so the end-slate rule does not block the shots"
+  },
+  "cover_whole_art": true,
+  "jingle": "rec_calm",
+  "sound": "rec_calm",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2027-01-02T01:38:28Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2027-01-02T01:38:28Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2027-01-02T01:38:28Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2027-01-02T01:38:28Z",
+    "station": "assets"
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "pc-clean3.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "ampharos-whole.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.0
+  }
  }
 }
