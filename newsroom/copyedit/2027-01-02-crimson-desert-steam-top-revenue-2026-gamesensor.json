@@ -1,6 +1,6 @@
 {
  "story": "2027-01-02-crimson-desert-steam-top-revenue-2026-gamesensor",
- "state": "approved",
+ "state": "held",
  "rounds": [
   {
    "at": "2027-01-02T00:12:59Z",
@@ -108,14 +108,45 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-02T00:43:55Z",
+   "by": "fresh-sonnet-cd4",
+   "hash_read": "5e5944dcefb36d9215c69ca74146bc3e6cfeb1855b341ce2910991c69e19e25c",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "تتصدر\nإيرادات Steam 2026",
+     "why": "As worded, this says Crimson Desert leads Steam's revenue for the year 2026, which takes in every game on the store, older ones included. The source ranks only games released in 2026: 'the top-selling Steam game released in 2026 by revenue'. The text never says these are the new games of 2026. The writer should make that limit explicit, as hook_first_block and post_reel_x do."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "إيرادات Steam 2026\nتتصدرها Crimson Desert",
+     "why": "As worded, this says Crimson Desert leads Steam's revenue for the year 2026, which takes in every game on the store, older ones included. The source ranks only games released in 2026: 'the top-selling Steam game released in 2026 by revenue'. The text never says these are the new games of 2026. The writer should make that limit explicit, as hook_first_block and post_reel_x do."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "إيرادات Steam 2026\nتتصدرها Crimson Desert",
+     "why": "As worded, this says Crimson Desert leads Steam's revenue for the year 2026, which takes in every game on the store, older ones included. The source ranks only games released in 2026: 'the top-selling Steam game released in 2026 by revenue'. The text never says these are the new games of 2026. The writer should make that limit explicit, as hook_first_block and post_reel_x do."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "إيرادات Steam 2026\nتتصدرها Crimson Desert",
+     "why": "As worded, this says Crimson Desert leads Steam's revenue for the year 2026, which takes in every game on the store, older ones included. The source ranks only games released in 2026: 'the top-selling Steam game released in 2026 by revenue'. The text never says these are the new games of 2026. The writer should make that limit explicit, as hook_first_block and post_reel_x do."
+    }
+   ],
+   "result": "held"
   }
  ],
  "event": "other",
- "approval": {
-  "id": "ce-e1f0f5201190",
-  "hash": "e1f0f520119055cd2794742105b1159c1ad724cebfb7045b9d4140329045f88f",
-  "at": "2027-01-02T00:27:19Z",
-  "by": "fresh-sonnet-cd3",
-  "round": 5
+ "held": {
+  "at": "2027-01-02T00:43:55Z",
+  "reason": "meaning: تتصدر\nإيرادات Steam 2026 (As worded, this says Crimson Desert leads Steam's revenue for the year 2026, which takes in every game on the store, older ones included. The source ranks only games released in 2026: 'the top-selling Steam game released in 2026 by revenue'. The text never says these are the new games of 2026. The writer should make that limit explicit, as hook_first_block and post_reel_x do.); meaning: إيرادات Steam 2026\nتتصدرها Crimson Desert (As worded, this says Crimson Desert leads Steam's revenue for the year 2026, which takes in every game on the store, older ones included. The source ranks only games released in 2026: 'the top-selling Steam game released in 2026 by revenue'. The text never says these are the new games of 2026. The writer should make that limit explicit, as hook_first_block and post_reel_x do.); meaning: إيرادات Steam 2026\nتتصدرها Crimson Desert "
  }
 }
