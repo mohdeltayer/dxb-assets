@@ -1,0 +1,44 @@
+{
+ "story": "2027-01-02-genshin-matrix-cutscene",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2027-01-02T05:51:40Z",
+   "by": "a7a682a49eb46ea2f",
+   "file": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v2.mp4",
+   "sha": "ff56014803d6cfea7cb0e3afe5558db1e976a8bd514c277a19d52fab375c6b5b",
+   "cap_hash": "f96e550e471c439ca47072c00cafe747bbe2b87a2fce3831b1fa9168783ac3ec",
+   "believes": [
+    "HoYoverse officially released a new cinematic cutscene for Genshin Impact.",
+    "Per the captions, the cutscene is titled Matrix of Eternally Transcendent Algorithms, posted on 2 January, and shows the Heavenly Principles' final defense system being activated."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "جديد من Genshin Impact",
+     "why": "The grey subtitle on a light blurred band has low contrast. It is still legible.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "مشهد Matrix",
+     "why": "The headline shortens the long title to one word, which a first-time viewer could briefly read as a reference to The Matrix; the chip and the Genshin Impact line below keep the meaning correct."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "cover artwork",
+     "why": "The character is pushed to the left edge, partly cut off and partly hidden under the headline band."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

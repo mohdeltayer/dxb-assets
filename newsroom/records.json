@@ -23649,13 +23649,22 @@
   "forms": {
    "reel": {
     "slot": "2027-01-02T05:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-02T05:15:00Z",
-  "since": "2027-01-02T04:27:15Z",
+  "note": "reel live 2027-01-02T05:15:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T05:48:34Z"
+   }
+  ],
+  "published_at": "2027-01-02T05:48:34Z",
+  "reel_at": "2027-01-02T05:48:34Z",
+  "since": "2027-01-02T05:15:00Z",
   "slot": "2027-01-02T05:15:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-01-simpsons-hit-and-run-remaster-esrb-teen-rating": {
   "commission": "reel",
@@ -24193,12 +24202,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2027-01-02T04:47:27Z"
+    "published_at": "2027-01-02T05:48:34Z"
    }
   ],
   "published_at": "2027-01-02T03:20:00Z",
   "quick_at": "2027-01-02T03:20:00Z",
-  "reel_at": "2027-01-02T04:47:27Z",
+  "reel_at": "2027-01-02T05:48:34Z",
   "since": "2027-01-02T03:20:00Z",
   "slot": "2027-01-02T04:45:00Z",
   "state": "published"
@@ -24231,12 +24240,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2027-01-02T04:27:40Z"
+    "published_at": "2027-01-02T05:48:33Z"
    }
   ],
   "published_at": "2027-01-02T02:55:00Z",
   "quick_at": "2027-01-02T02:55:00Z",
-  "reel_at": "2027-01-02T04:27:40Z",
+  "reel_at": "2027-01-02T05:48:33Z",
   "since": "2027-01-02T04:15:00Z",
   "slot": "2027-01-02T04:15:00Z",
   "state": "published"
