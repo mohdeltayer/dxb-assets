@@ -1,0 +1,455 @@
+{
+ "name": "tides-of-annihilation-date-january-direct",
+ "out": "cards/2027-01/tides-of-annihilation-date-january-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2027-01-02-tides-of-annihilation-release-date-reveal-january"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 5 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 4 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" is null or {\"name\", \"role\", \"photo_source\"} with all three filled"
+  },
+  {
+   "stage": "build gate",
+   "detail": "layout: showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: 4 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check answered no: not already posted (ledger find)"
+  },
+  {
+   "stage": "showcase",
+   "detail": "showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true; the server named the reason itself: the source fails the quality gate in a full-frame crop (picture ladder step b, set by the server)"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): موعد Tides of Annihilation\nيُكشف خلال يناير"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.1 s at 0.0, 4.2 s at 8.0, 4.9 s at 12.5, 4.7 s at 21.7 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): موعد Tides of Annihilation\nيُكشف خلال يناير"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Polygon عبر VGA4A · اللقطات: Eclipse Glow Games» -> «المصدر: Polygon عبر VGA4A / اللقطات: Eclipse Glow Games» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "moved to toa-trailer.mp4 at 55.19 s (black; no clear subject (100% empty); soft or blurred (0.3); too dark)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "5.7 s of 6.7 s: shot 5 lengthened by 1.1 s"
+  }
+ ],
+ "job_to_pass_min": 8.1,
+ "at": "2027-01-02T12:26:34Z",
+ "findings": [],
+ "notes": [
+  "length 26.3 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.1 s at 0.0, 4.2 s at 8.0, 4.9 s at 12.5, 4.7 s at 21.7 (change every 4 s)",
+  "source quality: toa-trailer.mp4: low bitrate 4.0 Mbps (floor 5.0 Mbps for 1920x1080 at 60 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 10.6, \"still_share\": 0.066, \"longest_still\": 1.8, \"cuts_per_10s\": 4.51, \"held_under_text\": 0.01, \"secs\": 28.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 26 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 2",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.01 s, the clean part before the scene cut at 52.25 s",
+   "before": [
+    "toa-trailer.mp4",
+    50.2,
+    3.8,
+    0.5
+   ],
+   "after": [
+    "toa-trailer.mp4",
+    50.2,
+    2.01,
+    0.5
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "fill",
+   "what": "lengthened 3.80 to 5.59 s to keep the time shot 2 gave up",
+   "before": 3.8,
+   "after": 5.59
+  },
+  {
+   "where": "shot 4",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.56 s, the clean part before the scene cut at 88.80 s",
+   "before": [
+    "toa-trailer.mp4",
+    86.2,
+    3.8,
+    0.5
+   ],
+   "after": [
+    "toa-trailer.mp4",
+    86.2,
+    2.56,
+    0.5
+   ]
+  },
+  {
+   "where": "shot 4",
+   "rule": "fill",
+   "what": "1.24 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 5",
+   "rule": "shot_timing",
+   "what": "moved from 96.20 to 96.95 s, the nearest clean start of the same 3.80 s",
+   "before": [
+    "toa-trailer.mp4",
+    96.2,
+    3.8,
+    0.5
+   ],
+   "after": [
+    "toa-trailer.mp4",
+    96.95,
+    3.8,
+    0.5
+   ]
+  }
+ ],
+ "job_sha": "366b4692e0c27c405e2c2f99b9817ef1e510f365",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 6
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/tides-of-annihilation-date-january-direct-look-1.jpg",
+  "cards/2027-01/tides-of-annihilation-date-january-direct-look-2.jpg",
+  "cards/2027-01/tides-of-annihilation-date-january-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (the trailer is cut into pieces)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/tides-of-annihilation-date-january-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.2,
+  "shots": 0.98,
+  "checks": 1.91,
+  "render": 3.27,
+  "after": 0.58,
+  "job": 6.97
+ },
+ "job_after_autofix": {
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "showcase_reason": "default layout",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "game_footage": false,
+  "person_photo": "none",
+  "subject_person": false,
+  "render_lane": "server",
+  "name": "tides-of-annihilation-date-january-direct",
+  "story": "2027-01-02-tides-of-annihilation-release-date-reveal-january",
+  "game": "Tides of Annihilation",
+  "game_short": "Tides of Annihilation",
+  "game_key": "tides of annihilation",
+  "game_aliases": [
+   "Tides of Annihilation"
+  ],
+  "genre": [
+   "action",
+   "adventure"
+  ],
+  "label": "تقرير",
+  "chip": "تقرير",
+  "certainty": "reported",
+  "kind_news": "release date",
+  "headline": "موعد Tides of Annihilation\nيُكشف خلال يناير",
+  "source": "المصدر: Polygon عبر VGA4A",
+  "date": "2027-01-02",
+  "texts": {
+   "instagram": "تقرير: سيكشف استوديو Eclipse Glow Games خلال يناير 2027 عن موعد إصدار لعبة Tides of Annihilation، بحسب ممثل للاستوديو تحدث إلى موقع Polygon، ولم يحدد يوم الإعلان.\n\nوهي لعبة أكشن ومغامرة مستوحاة من أساطير الملك آرثر، يضرب فيها غزو من عالم آخر مدينة لندن، وتخرج Gwendolyn، الناجية الوحيدة، لمقاومته. وتصدر على PS5 وXbox Series X|S وPC.\n\nالمصدر: Polygon عبر VGA4A\n\n#ألعاب #أخبار_الألعاب #TidesOfAnnihilation #PS5",
+   "x": "تقرير: سيكشف استوديو Eclipse Glow Games عن موعد إصدار لعبة Tides of Annihilation خلال يناير 2027، بحسب ما نقله موقع VGA4A عن Polygon.",
+   "reel_x": "تقرير: ينتظر إعلان موعد إصدار لعبة Tides of Annihilation خلال يناير 2027، بحسب ما قاله ممثل للاستوديو لموقع Polygon.",
+   "threads": "تقرير: سيكشف استوديو Eclipse Glow Games خلال يناير 2027 عن موعد إصدار لعبة Tides of Annihilation، بحسب ممثل للاستوديو تحدث إلى موقع Polygon، ولم يحدد يوم الإعلان.\n\nوهي لعبة أكشن ومغامرة مستوحاة من أساطير الملك آرثر، يضرب فيها غزو من عالم آخر مدينة لندن، وتخرج Gwendolyn، الناجية الوحيدة، لمقاومته. وتصدر على PS5 وXbox Series X|S وPC.\n\nالمصدر: Polygon عبر VGA4A",
+   "reel_threads": "تقرير: مشاهد من Tides of Annihilation، لعبة الأكشن والمغامرة المستوحاة من أساطير الملك آرثر. وينتظر إعلان موعد إصدارها خلال يناير 2027، بحسب ما قاله ممثل للاستوديو لموقع Polygon.\n\nالمصدر: Polygon عبر VGA4A"
+  },
+  "footage": [
+   {
+    "file": "toa-trailer.mp4",
+    "repo": "live/2027-01-02/toa-trailer.mp4",
+    "game": "Tides of Annihilation",
+    "own_trailer": true,
+    "seconds": 112
+   },
+   {
+    "file": "toa-keyart.jpg",
+    "repo": "live/2027-01-02/toa-keyart.jpg",
+    "game": "Tides of Annihilation",
+    "kind": "keyart",
+    "subject": true,
+    "note": "official Steam library art, Eclipse Glow Games"
+   }
+  ],
+  "footage_source": "https://store.steampowered.com/app/3292470/",
+  "shots": [
+   [
+    "toa-trailer.mp4",
+    30.2,
+    3.8,
+    0.5
+   ],
+   [
+    "toa-trailer.mp4",
+    36.2,
+    3.8,
+    0.5
+   ],
+   [
+    "toa-trailer.mp4",
+    50.2,
+    2.01,
+    0.5
+   ],
+   [
+    "toa-trailer.mp4",
+    66.2,
+    5.59,
+    0.5
+   ],
+   [
+    "toa-trailer.mp4",
+    86.2,
+    2.56,
+    0.5
+   ],
+   [
+    "toa-trailer.mp4",
+    96.95,
+    3.8,
+    0.5
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "نقل موقع VGA4A عن Polygon أن ممثلًا للاستوديو\nحدد يناير لإعلان الموعد، دون تحديد يوم.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    3,
+    [
+     [
+      "واللعبة أكشن ومغامرة مستوحاة من أساطير\nالملك آرثر، يضرب فيها غزو مدينة لندن.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "وتخرج Gwendolyn، الناجية الوحيدة، لمقاومته.\nوتصدر على PS5 وعلى Xbox Series X|S وعلى PC.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "spoken": "نقل موقع VGA4A عن Polygon أن ممثلًا للاستوديو حدد يناير لإعلان الموعد، دون تحديد يوم. واللعبة أكشن ومغامرة مستوحاة من أساطير الملك آرثر، يضرب فيها غزو مدينة لندن. وتخرج Gwendolyn، الناجية الوحيدة، لمقاومته. وتصدر على PS5 وعلى Xbox Series X|S وعلى PC.",
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: Polygon عبر VGA4A · اللقطات: Eclipse Glow Games",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "toa-keyart.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "toa-keyart.jpg",
+    0
+   ]
+  ],
+  "hook": "يناير يكشف موعد\nلعبة Tides of Annihilation",
+  "hook_short": "يناير يكشف موعد\nلعبة Tides of Annihilation",
+  "hook_first": {
+   "block": "يناير يكشف الموعد",
+   "line": "لإصدار Tides of Annihilation"
+  },
+  "decision_log": {
+   "new": "the release date is to be announced in January",
+   "cover": "(d) the game's own Steam library art, Gwendolyn's face whole; no announcement art exists for the report",
+   "music": "bed: the trailer is cut into pieces"
+  },
+  "bed_reason": "the trailer is cut into pieces",
+  "angle": {
+   "hook": "a date is coming this month",
+   "why_now": "the studio named January",
+   "what_it_means_here": "no release date yet",
+   "payoff": "what the game is and its platforms"
+  },
+  "out": "cards/2027-01/tides-of-annihilation-date-january-direct-reel-v1.mp4",
+  "text_fit": {
+   "fitted": true,
+   "result": "pass"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2027-01-02T11:37:31Z",
+    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2027-01-02T12:19:29Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2027-01-02T12:19:29Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2027-01-02T11:37:31Z",
+    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2027-01-02T12:19:29Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2027-01-02T12:19:29Z",
+    "station": "assets"
+   }
+  ],
+  "rerender": {
+   "reason": "person-story rule read «ممثلًا» (a representative) as an actor",
+   "note": "subject_person false: no person is the subject; fourth dispatch, next run"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: VGA4A, 2 Jan 09:59Z",
+   "not already posted (ledger find)": "not run this run",
+   "angle before lines": "yes: the January date announcement",
+   "footage first, official": "yes: the developer's Steam trailer",
+   "credit on every clip": "yes",
+   "sound": "bed: the trailer is cut into pieces",
+   "release verbs and house rules": "yes",
+   "names match names-ar": "yes: Latin names as printed",
+   "picture matches the lines": "yes"
+  },
+  "searched": [
+   "VGA4A article: names no person, only a studio representative",
+   "Steam store page: game art only",
+   "Eclipse Glow Games: no photo of a representative; none is the subject"
+  ],
+  "story_blocks": true,
+  "jingle": "rec_calm",
+  "sound": "rec_calm",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "toa-trailer.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "toa-keyart.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.0
+  }
+ }
+}

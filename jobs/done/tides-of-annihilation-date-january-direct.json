@@ -78,24 +78,24 @@
   [
    "toa-trailer.mp4",
    50.2,
-   3.8,
+   2.01,
    0.5
   ],
   [
    "toa-trailer.mp4",
    66.2,
-   3.8,
+   5.59,
    0.5
   ],
   [
    "toa-trailer.mp4",
    86.2,
-   3.8,
+   2.56,
    0.5
   ],
   [
    "toa-trailer.mp4",
-   96.2,
+   96.95,
    3.8,
    0.5
   ]
@@ -194,6 +194,14 @@
    "result": "pass",
    "at": "2027-01-02T11:37:31Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2027-01-02T12:19:29Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2027-01-02T12:19:29Z"
   }
  },
  "stations_log": [
@@ -202,6 +210,16 @@
    "at": "2027-01-02T11:37:31Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2027-01-02T12:19:29Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2027-01-02T12:19:29Z",
+   "station": "assets"
   }
  ],
  "rerender": {
@@ -223,5 +241,34 @@
   "VGA4A article: names no person, only a studio representative",
   "Steam store page: game art only",
   "Eclipse Glow Games: no photo of a representative; none is the subject"
- ]
+ ],
+ "story_blocks": true,
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "toa-trailer.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "toa-keyart.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
