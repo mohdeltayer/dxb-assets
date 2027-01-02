@@ -1,6 +1,6 @@
 {
  "story": "2027-01-01-riyadh-arab-regional-championship-finals-january",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2027-01-01T16:13:04Z",
@@ -66,7 +66,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T03:23:30Z",
+   "by": "a377a9616ec4491e2",
+   "hash_read": "bc83a489f40482b3eea62e4574aa8e878a199ad2afdb39f181b0306084a14343",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "death"
+ "event": "other",
+ "approval": {
+  "id": "ce-bc83a489f404",
+  "hash": "bc83a489f40482b3eea62e4574aa8e878a199ad2afdb39f181b0306084a14343",
+  "at": "2027-01-02T03:23:30Z",
+  "by": "a377a9616ec4491e2",
+  "round": 4
+ }
 }
