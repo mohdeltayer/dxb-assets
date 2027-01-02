@@ -1,0 +1,21 @@
+{
+ "job": "pokemon-champions-new-year-ampharos-direct",
+ "at": "2027-01-02T01:23:47Z",
+ "run": "53228860920",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "line 1",
+   "rule": "glued",
+   "text": "وحجر Ampharosite و2027 نقطة VP،",
+   "fix": "'و2' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; glued"
+}
