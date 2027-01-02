@@ -24180,7 +24180,8 @@
    },
    "reel": {
     "slot": "2027-01-02T04:45:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2027-01-02T03:20:00Z (was: scheduled)",
@@ -24189,10 +24190,15 @@
     "kind": "quick",
     "published_at": "2027-01-02T03:20:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T04:47:27Z"
    }
   ],
   "published_at": "2027-01-02T03:20:00Z",
   "quick_at": "2027-01-02T03:20:00Z",
+  "reel_at": "2027-01-02T04:47:27Z",
   "since": "2027-01-02T03:20:00Z",
   "slot": "2027-01-02T04:45:00Z",
   "state": "published"
