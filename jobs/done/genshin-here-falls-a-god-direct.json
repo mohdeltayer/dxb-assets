@@ -176,5 +176,24 @@
  "render_lane": "server",
  "update": {
   "new": "a different cutscene posted on 2 January at 10:00 UTC, Here Falls a God, not the Matrix cutscene of the same morning"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2027-01-02T11:24:01Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2027-01-02T11:24:01Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  }
+ ]
 }

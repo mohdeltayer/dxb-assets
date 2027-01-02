@@ -1,0 +1,275 @@
+{
+ "name": "genshin-here-falls-a-god-direct",
+ "out": "cards/2027-01/genshin-here-falls-a-god-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2027-01-02-genshin-impact-here-falls-a-god-cutscene"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "assets station",
+   "detail": "first shot on gi-hfg-cover.jpg (shows Celestia)"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 83.2 (still_share 0.982, longest still 53.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 3.7,
+ "at": "2027-01-02T11:26:36Z",
+ "findings": [],
+ "notes": [
+  "length 54.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 54.0 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 83.2, \"still_share\": 0.982, \"longest_still\": 53.7, \"cuts_per_10s\": 0.18, \"held_under_text\": 0.005, \"secs\": 56.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "eef01d9aa09603a2513d3b294a03b1057a61a3cb",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/genshin-here-falls-a-god-direct-look-1.jpg",
+  "cards/2027-01/genshin-here-falls-a-god-direct-look-2.jpg",
+  "cards/2027-01/genshin-here-falls-a-god-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "first shot on gi-hfg-cover.jpg (shows Celestia)"
+  }
+ },
+ "job_path": "jobs/done/genshin-here-falls-a-god-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.1,
+  "fetch": 0.16,
+  "shots": 0.05,
+  "checks": 0.01,
+  "render": 1.94,
+  "after": 0.25,
+  "job": 2.4
+ },
+ "job_after_autofix": {
+  "name": "genshin-here-falls-a-god-direct",
+  "story": "2027-01-02-genshin-impact-here-falls-a-god-cutscene",
+  "game": "Genshin Impact",
+  "game_short": "Genshin Impact",
+  "game_key": "genshin impact",
+  "game_aliases": [
+   "Genshin Impact"
+  ],
+  "genre": [
+   "action",
+   "adventure",
+   "rpg"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "certainty": "confirmed",
+  "kind_news": "trailer",
+  "skin": "house",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "headline": "مشهد سينمائي جديد\nمن Genshin Impact",
+  "pace_ok": true,
+  "pace_reason": "the video itself runs as one uncut stretch with no lines under it",
+  "source": "المصدر: هويوفيرس (HoYoverse)",
+  "date": "2027-01-02",
+  "texts": {
+   "instagram": "رسمي: مشهد سينمائي جديد من Genshin Impact بعنوان Here Falls a God\n\nنشرت هويوفيرس (HoYoverse) المشهد يوم 2 يناير. ويقول وصفه إن Mistilteinn جمع كل قوته واخترق بطلقة واحدة Matrix of Eternally Transcendent Algorithms وCelestia معًا.\n\nالمصدر: هويوفيرس (HoYoverse)\n\n#ألعاب #أخبار_الألعاب #GenshinImpact",
+   "x": "رسمي: مشهد سينمائي جديد من Genshin Impact. ويقول وصفه إن Mistilteinn جمع كل قوته واخترق بطلقة واحدة Matrix of Eternally Transcendent Algorithms وCelestia معًا.",
+   "reel_x": "رسمي: مشهد سينمائي جديد من Genshin Impact. ويقول وصفه إن Mistilteinn جمع كل قوته واخترق بطلقة واحدة Matrix of Eternally Transcendent Algorithms وCelestia معًا.",
+   "threads": "رسمي: مشهد سينمائي جديد من Genshin Impact بعنوان Here Falls a God. ويقول وصفه إن Mistilteinn جمع كل قوته واخترق بطلقة واحدة Matrix of Eternally Transcendent Algorithms وCelestia معًا.\n\nالمصدر: هويوفيرس (HoYoverse)",
+   "reel_threads": "رسمي: مشهد سينمائي جديد من Genshin Impact بعنوان Here Falls a God. ويقول وصفه إن Mistilteinn جمع كل قوته واخترق بطلقة واحدة Matrix of Eternally Transcendent Algorithms وCelestia معًا.\n\nالمصدر: هويوفيرس (HoYoverse)"
+  },
+  "footage": [
+   {
+    "file": "gi-hfg.mp4",
+    "repo": "live/2027-01-02/gi-hfg.mp4",
+    "own_trailer": true,
+    "published": "2027-01-02",
+    "seconds": 70
+   },
+   {
+    "file": "gi-hfg-cover.jpg",
+    "repo": "live/2027-01-02/gi-hfg-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "published": "2027-01-02"
+   }
+  ],
+  "footage_source": "https://www.hoyolab.com/article/48028469",
+  "story_class": "trailer",
+  "story_class_why": "trailer hand-over: the video itself, one uncut stretch, its own sound",
+  "built_by": "production-2",
+  "shots": [
+   [
+    "gi-hfg.mp4",
+    7.0,
+    54.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: هويوفيرس (HoYoverse)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "gi-hfg.mp4",
+   7.0
+  ],
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_reason": "trailer hand-over: the video at its own width, uncut and uncropped (Mohammad, 22 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "max_zoom": 2.0,
+  "opener": {
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "gi-hfg-cover.jpg",
+     0
+    ]
+   ],
+   "focus": 0.5
+  },
+  "cover_at": [
+   [
+    "gi-hfg-cover.jpg",
+    0
+   ]
+  ],
+  "opener_hook": "سهم يخترق Celestia\nفي Genshin Impact",
+  "hook_short": "سهم يخترق Celestia\nفي Genshin Impact",
+  "hook_first": {
+   "block": "سهم يخترق Celestia",
+   "line": "في مشهد Genshin Impact"
+  },
+  "person_photo": "none",
+  "subject_person": false,
+  "decision_log": {
+   "new": "the Here Falls a God cutscene: Mistilteinn pierces the Matrix and Celestia in one shot",
+   "cover": "(b) a frame of the new cutscene (156 s), the scene of HoYoLAB's announcement art, face whole",
+   "cut": "one uncut stretch 157 to 211 s of HoYoverse's official X upload (288 s); 54 s so the same file can go as a Story"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: HoYoLAB official post 48028469",
+   "not already posted (ledger find)": "yes: no match",
+   "angle before lines": "yes: the new cutscene itself",
+   "footage first, official": "yes: HoYoverse's official X account upload",
+   "credit on every clip": "yes: source credit on screen",
+   "sound": "yes: the video's own sound",
+   "release verbs and house rules": "yes: no em dash, Western digits, no command verbs",
+   "names match names-ar": "yes: Latin names as printed",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "cut_ok": [
+   [
+    "gi-hfg.mp4",
+    7.0,
+    "the official cutscene runs as one uncut stretch; its own scene cuts, flashes and fades are part of it"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "gi-hfg.mp4",
+    7.0,
+    "the official cutscene runs as one uncut stretch; its own scene cuts, flashes and fades are part of it"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "gi-hfg.mp4",
+    7.0,
+    "the official cutscene runs as one uncut stretch; its own scene cuts, flashes and fades are part of it"
+   ]
+  ],
+  "hook": "سهم يخترق Celestia\nفي Genshin Impact",
+  "frame_ok": [
+   [
+    "gi-hfg.mp4",
+    7.0,
+    "the official cutscene runs as one uncut stretch; its own scene cuts, flashes and fades are part of it"
+   ]
+  ],
+  "note": "Trailer hand-over from the quick desk, 2 Jan 11:10Z. Video from HoYoverse's official X post 2139300920319975645.",
+  "out": "cards/2027-01/genshin-here-falls-a-god-direct-reel-v1.mp4",
+  "render_lane": "server",
+  "update": {
+   "new": "a different cutscene posted on 2 January at 10:00 UTC, Here Falls a God, not the Matrix cutscene of the same morning"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2027-01-02T11:24:01Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2027-01-02T11:24:01Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
