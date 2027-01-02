@@ -1,6 +1,6 @@
 {
  "name": "genshin-here-falls-a-god-direct",
- "out": "cards/2027-01/genshin-here-falls-a-god-direct-reel-v1.mp4",
+ "out": "cards/2027-01/genshin-here-falls-a-god-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -10,25 +10,24 @@
   {
    "stage": "build gate",
    "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
-  },
-  {
-   "stage": "assets station",
-   "detail": "first shot on gi-hfg-cover.jpg (shows Celestia)"
-  },
-  {
-   "stage": "lifeless",
-   "detail": "lifeless score 83.2 (still_share 0.982, longest still 53.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
- "ladder": [],
- "job_to_pass_min": 3.7,
- "at": "2027-01-02T11:26:36Z",
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 5.5,
+ "at": "2027-01-02T11:35:09Z",
  "findings": [],
  "notes": [
   "length 54.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 54.0 s at 0.0 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
-  "render_job: lifeless: {\"score\": 83.2, \"still_share\": 0.982, \"longest_still\": 53.7, \"cuts_per_10s\": 0.18, \"held_under_text\": 0.005, \"secs\": 56.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 12.3, \"still_share\": 0.104, \"longest_still\": 1.8, \"cuts_per_10s\": 5.13, \"held_under_text\": 0.005, \"secs\": 56.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -37,13 +36,13 @@
    "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
   }
  ],
- "job_sha": "eef01d9aa09603a2513d3b294a03b1057a61a3cb",
- "dispatches": 2,
+ "job_sha": "8b2a72a2e377aaad4f9a21948a9e5826270f08a3",
+ "dispatches": 3,
  "source_summary": {
-  "min_height": null,
-  "max_zoom": 1.78,
+  "min_height": 1080,
+  "max_zoom": 0.56,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
-  "max_fill_zoom": null,
+  "max_fill_zoom": 1.78,
   "lowbit_shots": 0
  },
  "quality": "base",
@@ -58,21 +57,20 @@
  "shot_read": null,
  "stations": {
   "assets": {
-   "result": "fixed",
-   "what": "first shot on gi-hfg-cover.jpg (shows Celestia)"
+   "result": "pass",
+   "what": ""
   }
  },
  "job_path": "jobs/done/genshin-here-falls-a-god-direct.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.1,
-  "fetch": 0.16,
-  "shots": 0.05,
-  "checks": 0.01,
-  "render": 1.94,
-  "after": 0.25,
-  "upload": 0.05,
-  "job": 2.4
+  "setup": 0.12,
+  "fetch": 0.08,
+  "shots": 0.08,
+  "checks": 0.34,
+  "render": 3.24,
+  "after": 0.45,
+  "job": 4.2
  },
  "job_after_autofix": {
   "name": "genshin-here-falls-a-god-direct",
@@ -114,7 +112,9 @@
     "repo": "live/2027-01-02/gi-hfg.mp4",
     "own_trailer": true,
     "published": "2027-01-02",
-    "seconds": 70
+    "seconds": 70,
+    "shows": "Celestia",
+    "note": "the official cutscene; its stretch shows Celestia pierced"
    },
    {
     "file": "gi-hfg-cover.jpg",
@@ -248,10 +248,14 @@
    ]
   ],
   "note": "Trailer hand-over from the quick desk, 2 Jan 11:10Z. Video from HoYoverse's official X post 2139300920319975645.",
-  "out": "cards/2027-01/genshin-here-falls-a-god-direct-reel-v1.mp4",
+  "out": "cards/2027-01/genshin-here-falls-a-god-direct-reel-v2.mp4",
   "render_lane": "server",
   "update": {
    "new": "a different cutscene posted on 2 January at 10:00 UTC, Here Falls a God, not the Matrix cutscene of the same morning"
+  },
+  "rerender": {
+   "reason": "v1 body was a frozen still",
+   "note": "the assets station put the first shot on the cover picture because the hook names Celestia; the video item now declares it shows Celestia"
   },
   "text_fit": {
    "fitted": true,
@@ -260,14 +264,14 @@
   "stations": {
    "text_fit": {
     "result": "fallback",
-    "at": "2027-01-02T11:24:01Z",
+    "at": "2027-01-02T11:30:44Z",
     "what": "fallback: the fit left a line empty; the lines kept as written"
    }
   },
   "stations_log": [
    {
     "result": "fallback",
-    "at": "2027-01-02T11:24:01Z",
+    "at": "2027-01-02T11:30:44Z",
     "what": "fallback: the fit left a line empty; the lines kept as written",
     "station": "text_fit"
    }

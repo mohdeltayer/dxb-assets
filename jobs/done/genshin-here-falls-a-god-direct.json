@@ -38,7 +38,9 @@
    "repo": "live/2027-01-02/gi-hfg.mp4",
    "own_trailer": true,
    "published": "2027-01-02",
-   "seconds": 70
+   "seconds": 70,
+   "shows": "Celestia",
+   "note": "the official cutscene; its stretch shows Celestia pierced"
   },
   {
    "file": "gi-hfg-cover.jpg",
@@ -172,10 +174,14 @@
   ]
  ],
  "note": "Trailer hand-over from the quick desk, 2 Jan 11:10Z. Video from HoYoverse's official X post 2139300920319975645.",
- "out": "cards/2027-01/genshin-here-falls-a-god-direct-reel-v1.mp4",
+ "out": "cards/2027-01/genshin-here-falls-a-god-direct-reel-v2.mp4",
  "render_lane": "server",
  "update": {
   "new": "a different cutscene posted on 2 January at 10:00 UTC, Here Falls a God, not the Matrix cutscene of the same morning"
+ },
+ "rerender": {
+  "reason": "v1 body was a frozen still",
+  "note": "the assets station put the first shot on the cover picture because the hook names Celestia; the video item now declares it shows Celestia"
  },
  "text_fit": {
   "fitted": true,
@@ -184,14 +190,14 @@
  "stations": {
   "text_fit": {
    "result": "fallback",
-   "at": "2027-01-02T11:24:01Z",
+   "at": "2027-01-02T11:30:44Z",
    "what": "fallback: the fit left a line empty; the lines kept as written"
   }
  },
  "stations_log": [
   {
    "result": "fallback",
-   "at": "2027-01-02T11:24:01Z",
+   "at": "2027-01-02T11:30:44Z",
    "what": "fallback: the fit left a line empty; the lines kept as written",
    "station": "text_fit"
   }
