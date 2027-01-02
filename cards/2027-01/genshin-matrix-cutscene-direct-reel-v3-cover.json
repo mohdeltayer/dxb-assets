@@ -1,0 +1,22 @@
+{
+ "name": "genshin-matrix-cutscene-direct-cover-r2",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: gi-matrix-cover3.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: gi-matrix-cover3.jpg",
+  "cover_rule4": "hook-first checks: no subject read"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture named by the job: gi-matrix-cover3.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 58.57 s (was 58.57 s, old cover 2.53 s)"
+  }
+ }
+}
