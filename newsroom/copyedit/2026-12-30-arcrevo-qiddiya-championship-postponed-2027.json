@@ -1,0 +1,74 @@
+{
+ "story": "2026-12-30-arcrevo-qiddiya-championship-postponed-2027",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-30T14:13:35Z",
+   "by": "a8dc61577ba42a71b",
+   "hash_read": "51abec0198479ccc7c30367732e9ff2a50b8d33b4d9f50f829ea7567ee0d43cb",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T09:24:29Z",
+   "by": "reader-a5be",
+   "hash_read": "adf838f080ac158485c17903137e5013e421b7d0edc096ab7c1129a3d35d22fb",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "تأجلت بطولة القدية\nإلى النصف الثاني",
+     "why": "الكتلة مع السطر «من عام 2027» لا تذكر ARCREVO ولا ألعاب القتال، فلا يعرف المشاهد أي بطولة أو أي ألعاب يقصدها الخبر؛ «بطولة القدية» قد تُفهم على أنها أي بطولة في القدية. ينطبق الأمر نفسه على opener_hook وhook وhook_short لأن نصها مطابق."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T09:25:01Z",
+   "by": "reader-a080",
+   "hash_read": "adf838f080ac158485c17903137e5013e421b7d0edc096ab7c1129a3d35d22fb",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "بطولة قتال بالقدية",
+     "why": "The source says a fighting GAME championship. «بطولة قتال» reads as a physical combat-sport event, and neither the opening block nor this line says it is about video games (ARCREVO alone does not tell a viewer). The line must say it is a fighting-games tournament."
+    },
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "بطولة القتال ARCREVO",
+     "why": "Same problem: without «ألعاب» it reads as a combat-sport championship, not a fighting-game one. None of the on-screen or spoken lines corrects this; only the post captions say «ألعاب القتال»."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T09:25:17Z",
+   "by": "reader-a12c",
+   "hash_read": "bdd0a46e00fe47d51c667aba5ce4b7af1617ad65a5f54c5916bdd8e75b1121c9",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "كان موعد بطولة ألعاب القتال شهر يناير 2027.",
+     "why": "the first line repeats the headline (بطولة ألعاب قتال): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "other",
+ "held": {
+  "at": "2026-12-31T09:25:17Z",
+  "reason": "repeat: كان موعد بطولة ألعاب القتال شهر يناير 2027. (the first line repeats the headline (بطولة ألعاب قتال): it gives the next fact (who said it, what changes, what is not confirmed))"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "name": "gears-of-war-e-day-guide-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: gw-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: gw-cover.jpg",
+  "cover_rule4": "hook-first checks: a face cut by the edge, a character (75% in the tile)"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture named by the job: gw-cover.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 19.43 s (was 19.43 s, old cover 2.53 s)"
+  }
+ }
+}

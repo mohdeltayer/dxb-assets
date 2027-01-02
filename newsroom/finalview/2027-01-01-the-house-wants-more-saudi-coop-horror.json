@@ -1,0 +1,139 @@
+{
+ "story": "2027-01-01-the-house-wants-more-saudi-coop-horror",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T18:50:18Z",
+   "by": "a0d4ca231dda0f39f",
+   "file": "cards/2027-01/the-house-wants-more-teaser-direct-reel-v2.mp4",
+   "sha": "b14ed63ef05bf6c6290c91c5be1a183ca262798870a39ccc04b839fd2635ef45",
+   "cap_hash": "b295d5730d3b76e7582a05fbfe3b663311b6f72324e3975916388421ec8dcb12",
+   "believes": [
+    "A new horror game called The House Wants More has been announced and is due in 2027.",
+    "It will have Arabic voice dubbing.",
+    "From the captions: it is a co-op horror game for 1 to 6 players by Madebysoshi, coming to Steam in Early Access in 2027; Threads adds that tbreak describes the developer as Saudi and that no price or release day has been given.",
+    "The footage is the game's own animated announcement teaser, with Arabic subtitles."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "A trailer subtitle caught mid-fade, showing only scattered letter fragments",
+     "why": "Momentary transition inside the source teaser; the Reel's own headline and source line stay readable.",
+     "owner": "text_fit"
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3s to end (video window)",
+     "text": "The teaser's burned-in Arabic subtitles are small and thin on a phone",
+     "why": "They are part of the official footage, and the news itself does not depend on them.",
+     "owner": "text_fit"
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 30.5s",
+     "text": "The video window is almost entirely black, with only the subtitle visible",
+     "why": "A dark beat in the teaser that could briefly look empty; the headline and subtitle remain on screen.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T18:59:20Z",
+   "by": "a24f5185816a244b1",
+   "file": "cards/2027-01/the-house-wants-more-teaser-direct-reel-v3.mp4",
+   "sha": "27d1b789b8c2df573f2cbc50295fe170d37ab4a7876dc0c780a7d528ba7495f0",
+   "cap_hash": "b295d5730d3b76e7582a05fbfe3b663311b6f72324e3975916388421ec8dcb12",
+   "believes": [
+    "A new co-op horror game called The House Wants More was announced and is due in 2027.",
+    "It will have Arabic voice acting (dubbing).",
+    "It is on Steam, made by the developer Madebysoshi.",
+    "From the footage alone: it has a dark 2D side-view look with a small red-hooded character running through a forest."
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s-13.0s",
+     "text": "A red-hooded figure running in a forest, then a dark thicket with a glowing pink eye.",
+     "why": "Appears to be the story part of the official teaser (its subtitles speak of a forest), not the house, the wooden-puppet co-op or gameplay. It is the right game, but a viewer may take it for a 2D side-scroller.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Footage band is almost fully black; chip, headline and source line remain.",
+     "why": "Reads as a dark fade in the teaser, but a viewer sees a near-empty picture at this moment. Only one sample was viewed, so its duration is not known."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-13.0s",
+     "text": "رعب بدبلجة عربية في 2027",
+     "why": "The on-screen headline does not say the 2027 release is Early Access. The X and Threads captions do."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "في The House Wants More",
+     "why": "The game name is grey on busy art with lower contrast than the headline box. It is still readable."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T19:01:07Z",
+   "by": "a2b822d10955b3eb6",
+   "file": "cards/2027-01/the-house-wants-more-teaser-direct-reel-v3.mp4",
+   "sha": "27d1b789b8c2df573f2cbc50295fe170d37ab4a7876dc0c780a7d528ba7495f0",
+   "cap_hash": "b295d5730d3b76e7582a05fbfe3b663311b6f72324e3975916388421ec8dcb12",
+   "believes": [
+    "لعبة رعب جديدة اسمها The House Wants More ستصدر خلال 2027 بدبلجة صوتية عربية.",
+    "مصدر الخبر مطوّر اللعبة Madebysoshi عبر صفحتها في متجر Steam.",
+    "من الكابشن: اللعبة تعاونية من 1 إلى 6 لاعبين وتصل بالوصول المبكر، ومطوّرها سعودي بحسب tbreak، ولم يُعلن سعرها ولا يوم إصدارها."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "broken",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Video window almost fully black; only chip, headline and source line are visible.",
+     "why": "It looks like a fade between trailer shots, since the footage returns at 13.0s. If the black holds for long it reads as a dead frame."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s-13.0s",
+     "text": "Dark side-view forest shots with a small red-hooded character.",
+     "why": "These appear to come from the teaser's story section (the source mentions a forest). They do not show the house, the co-op puppets or a haul, so a viewer may take the game for a solo 2D side-scroller. Nothing on screen states that."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-13.0s",
+     "text": "رعب بدبلجة عربية في 2027",
+     "why": "The on-screen headline leaves out that the 2027 release is Early Access. Both captions say it, and the store's 2027 date supports the headline."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-27d1b789b8-b295d5",
+  "sha": "27d1b789b8c2df573f2cbc50295fe170d37ab4a7876dc0c780a7d528ba7495f0",
+  "cap_hash": "b295d5730d3b76e7582a05fbfe3b663311b6f72324e3975916388421ec8dcb12",
+  "file": "cards/2027-01/the-house-wants-more-teaser-direct-reel-v3.mp4",
+  "at": "2027-01-01T19:01:07Z",
+  "by": "a2b822d10955b3eb6"
+ }
+}

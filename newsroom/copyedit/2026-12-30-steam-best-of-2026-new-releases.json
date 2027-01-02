@@ -1,0 +1,118 @@
+{
+ "story": "2026-12-30-steam-best-of-2026-new-releases",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T03:13:57Z",
+   "by": "steam-reader-a8d1",
+   "hash_read": "19b9355175fcc0336189c08845c09bbdefeedfbb49156cb4913c4fea5df1d1a3",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T15:22:28Z",
+   "by": "p2-reel-reader-1",
+   "hash_read": "b159ba229bc7664f736bdd9df50862cfb506d5cfd1c89ab9fdb3fa601332174f",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "line3",
+     "text": "وأيضًا",
+     "why": "a row with a single word"
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "أبرز ألعاب 2026",
+     "why": "The list is only the platinum tier of NEW 2026 releases (by revenue). Without 'new' it reads as Steam's top games of 2026 overall, which is a different list in the source."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "أبرز ألعاب 2026",
+     "why": "The list is only the platinum tier of NEW 2026 releases (by revenue). Without 'new' it reads as Steam's top games of 2026 overall, which is a different list in the source."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "أبرز ألعاب 2026",
+     "why": "The list is only the platinum tier of NEW 2026 releases (by revenue). Without 'new' it reads as Steam's top games of 2026 overall, which is a different list in the source."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "أبرز ألعاب 2026",
+     "why": "The list is only the platinum tier of NEW 2026 releases (by revenue). Without 'new' it reads as Steam's top games of 2026 overall, which is a different list in the source."
+    },
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "تضم الفئة البلاتينية 12 لعبة",
+     "why": "Neither the lines nor the spoken text ever say this is the platinum tier for new 2026 releases; other platinum tiers hold different games. Same in 'spoken'."
+    },
+    {
+     "kind": "certainty",
+     "field": "line8",
+     "text": "وستصدر البيانات النهائية",
+     "why": "Source says the update is scheduled (予定); Arabic states it as certain. The caption has «من المقرر»; line8 and 'spoken' do not."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T15:22:50Z",
+   "by": "p2-reel-reader-2",
+   "hash_read": "d832e8e6b7785a5f0eb0d95212c3df0d82f870f95f41b71d605220c9ea7d394a",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "line3",
+     "text": "وأيضًا",
+     "why": "a row with a single word"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T15:23:44Z",
+   "by": "p2-reel-reader-3",
+   "hash_read": "38a68868f1ea3e510d59b3488615129a0ca99ee8294c5e86a58a6026bccdacaf",
+   "claims": 13,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T15:27:37Z",
+   "by": "p2-reel-reader-4",
+   "hash_read": "15833cf64649e7365cc0bcbb42d2185379d0699688418d81b0209f3fd0657184",
+   "claims": 13,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T15:46:00Z",
+   "by": "p2-reel-reader-5",
+   "hash_read": "44c317cf663a455fa72cbe4a26b907699c0849c401e5d9202e475889f05b33ee",
+   "claims": 14,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-44c317cf663a",
+  "hash": "44c317cf663a455fa72cbe4a26b907699c0849c401e5d9202e475889f05b33ee",
+  "at": "2026-12-30T15:46:00Z",
+  "by": "p2-reel-reader-5",
+  "round": 6
+ }
+}

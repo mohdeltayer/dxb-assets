@@ -1,0 +1,94 @@
+{
+ "story": "2027-01-02-walking-dead-definitive-series-australia-modified-rating",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T21:12:11Z",
+   "by": "fresh-sonnet",
+   "hash_read": "6017a285ed442ecd1771e1144b337bd8b7804b0b33a07487486d03048a515c8f",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T21:14:59Z",
+   "by": "fresh-sonnet-2",
+   "hash_read": "326c077c36dd717deaf1334a7551d1201f2213a6733597d5af17f097f05165c0",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T21:16:28Z",
+   "by": "fresh-sonnet-3",
+   "hash_read": "2a47c20c9f74ead974aa7606a4475d4576ee25b8a55ba11d47d0d704f24619a6",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T21:21:35Z",
+   "by": "reader-1",
+   "hash_read": "183a5d39015ec0a1b04fdf56f7ce3550d6e2687c353e662308c2c9eac2139be2",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "story_headline",
+     "text": "مجموعة The Walking Dead تصنيف أسترالي لنسخة «معدّلة»",
+     "why": "A colon is missing after the topic; without it the two noun phrases run together and the sentence does not parse. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "مجموعة The Walking Dead: تصنيف أسترالي لنسخة «معدّلة»"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T21:22:03Z",
+   "by": "reader-2",
+   "hash_read": "1cdd9a4cf403840c05a4a7b32a7aa3fdf74b87c8ef85ec6377da257e604c7edd",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T21:24:41Z",
+   "by": "reader-3",
+   "hash_read": "679a8ec10cc7286cc1fb1d0b054ca5c553f4bb2a1cfe235c138d16950a20fc28",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T21:33:01Z",
+   "by": "reader-4",
+   "hash_read": "03a89c793e83236d338270b124aece37570d23fe92dd17905823a3b027c55ca8",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T21:43:23Z",
+   "by": "reader-5",
+   "hash_read": "19f2605e2175bb792cb216524e97f4956bfcba248a869e7fbdcc42ed856a069c",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "layoffs",
+ "approval": {
+  "id": "ce-19f2605e2175",
+  "hash": "19f2605e2175bb792cb216524e97f4956bfcba248a869e7fbdcc42ed856a069c",
+  "at": "2027-01-01T21:43:23Z",
+  "by": "reader-5",
+  "round": 8
+ }
+}

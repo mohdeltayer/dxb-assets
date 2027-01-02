@@ -1,0 +1,70 @@
+{
+ "name": "games-turn-twenty-2027-direct",
+ "out": "cards/2027-01/games-turn-twenty-2027-direct-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2027-01-01-games-turning-twenty-in-2027"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "backdrop: a card-led job (list) carries \"ground_footage\" or \"ground_still\" (moving footage or art, dimmed and credited); with neither, pick a footage-led template"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 49.7 (still_share 0.829, longest still 2.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 3.5,
+ "at": "2027-01-01T00:28:24Z",
+ "findings": [],
+ "notes": [
+  "length 22.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 49.7, \"still_share\": 0.829, \"longest_still\": 2.7, \"cuts_per_10s\": 2.85, \"held_under_text\": 0.077, \"secs\": 24.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "2ad39abf79277dc2ccae8a72b4616b04543c31bc",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 3.0,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/games-turn-twenty-2027-direct-reel-look-1.jpg",
+  "cards/2027-01/games-turn-twenty-2027-direct-reel-look-2.jpg",
+  "cards/2027-01/games-turn-twenty-2027-direct-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_hard_rock (four games on official stills, no trailer sound (list of games, our bed))",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/games-turn-twenty-2027-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.1,
+  "fetch": 0.03,
+  "shots": 0.01,
+  "checks": 0.43,
+  "render": 1.69,
+  "after": 0.16,
+  "upload": 0.07,
+  "job": 2.33
+ }
+}

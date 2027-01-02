@@ -1,0 +1,122 @@
+{
+ "story": "2026-12-30-ff7-revelation-cid-spear-endo-interview",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T07:11:38Z",
+   "by": "copy-reader-ff7-0712",
+   "hash_read": "74112841a2f0ee870e92d09659614035c10dbf4c59c9cfb0d57830474d6cf34b",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T07:22:02Z",
+   "by": "a1f33c9fe34c47bfd",
+   "hash_read": "15b905b12b8e90833524247b2cbf2644eaeec8f13a10fc9af84b7841b29915f6",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_reel_x",
+     "text": "رمح Cid يحصل على ميزات جديدة",
+     "why": "The source says the team added features to Cid as a character so he stands out; it does not say his spear gets new features. This reads as a weapon upgrade, and Cid was not playable before."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_reel_threads",
+     "text": "رمح Cid يحصل على ميزات جديدة",
+     "why": "Same fault as post_reel_x: features were added to Cid's playstyle, not to his spear as new upgrades."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T07:22:29Z",
+   "by": "ab82efba5f1a4f384",
+   "hash_read": "1bc56cc2338c3ffdfcecd5258fb244abd5bf91cbbd2b111d8c319b4b91728452",
+   "claims": 9,
+   "mechanical_fixed": [
+    {
+     "field": "line1",
+     "from": "تعليم عدة أعداء",
+     "to": "وضع علامة على عدة أعداء"
+    },
+    {
+     "field": "line1",
+     "from": "مقاتل قريب",
+     "to": "مقاتل قريب المدى"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "FINAL FANTASY VII",
+     "why": "The block and line together name only FINAL FANTASY VII, so a viewer would take this as the original game, not Revelation, which the story is about."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "FINAL FANTASY VII",
+     "why": "The block and line together name only FINAL FANTASY VII, so a viewer would take this as the original game, not Revelation, which the story is about."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "FINAL FANTASY VII",
+     "why": "The block and line together name only FINAL FANTASY VII, so a viewer would take this as the original game, not Revelation, which the story is about."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "FINAL FANTASY VII",
+     "why": "The block and line together name only FINAL FANTASY VII, so a viewer would take this as the original game, not Revelation, which the story is about."
+    },
+    {
+     "kind": "glossary",
+     "field": "spoken",
+     "text": "تعليم عدة أعداء",
+     "why": "«تعليم» reads as teaching the enemies; the posts use «وضع علامة». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وضع علامة على عدة أعداء"
+    },
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "مقاتل قريب",
+     "why": "Incomplete term for a close-range fighter; reads as 'a nearby/relative fighter'. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "مقاتل قريب المدى"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T07:23:00Z",
+   "by": "a428505547842fac8",
+   "hash_read": "ce793d15ad025210dfaa91a137e95b0419f9dea82d5a434c09de3f2861d6ae9d",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T07:25:05Z",
+   "by": "a267b8cc2287814af",
+   "hash_read": "1dadeb07062a7cd7456551b95ae82bafa34631e17163ba5a7019429121480638",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-1dadeb07062a",
+  "hash": "1dadeb07062a7cd7456551b95ae82bafa34631e17163ba5a7019429121480638",
+  "at": "2026-12-30T07:25:05Z",
+  "by": "a267b8cc2287814af",
+  "round": 5
+ }
+}

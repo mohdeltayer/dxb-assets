@@ -1,0 +1,133 @@
+{
+ "story": "2026-12-29-the-survivalists-free-epic-dec-30",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T16:12:56Z",
+   "by": "sonnet-reader-5",
+   "hash_read": "eca70a0e0f541ab2b3acdde842bdabbba9148941f6539b50e00dcfd35eacd857",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T18:26:04Z",
+   "by": "a7a5b5f54ac8fd9f4",
+   "hash_read": "60eaacbcfb4fae1c3280aed6530848658c6d3195d398127f5b8c9ca58ef4e5fb",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T18:34:38Z",
+   "by": "a9ff9d3e6b047b30b",
+   "hash_read": "4c646c3696c0b91a92051a5c58a5d6517605b2b29bbbe3b6d16c6d23007eea70",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "number",
+     "field": "line1",
+     "text": "30",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "spoken",
+     "text": "30",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_instagram",
+     "text": "30",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_reel_x",
+     "text": "30",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_reel_threads",
+     "text": "30",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "line1",
+     "text": "30 ديسمبر",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "spoken",
+     "text": "30 ديسمبر",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_instagram",
+     "text": "30 ديسمبر",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_reel_x",
+     "text": "30 ديسمبر",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_reel_threads",
+     "text": "30 ديسمبر",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T18:35:24Z",
+   "by": "a376a074e86599e0e",
+   "hash_read": "4c646c3696c0b91a92051a5c58a5d6517605b2b29bbbe3b6d16c6d23007eea70",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_reel_x",
+     "text": "هل تأخذون القرود معكم إلى الجزيرة؟",
+     "why": "The question presumes players bring the monkeys with them to the island. In the source the monkeys already live on the island and are tamed and trained there."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_reel_threads",
+     "text": "هل تأخذون القرود معكم إلى الجزيرة؟",
+     "why": "The question presumes players bring the monkeys with them to the island. In the source the monkeys already live on the island and are tamed and trained there."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T18:36:07Z",
+   "by": "a477df107dc45aa99",
+   "hash_read": "ca17ca0fc97ab8209c56ab346c6eb3fccd26f34647fd13c04ac031be0e661777",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-ca17ca0fc97a",
+  "hash": "ca17ca0fc97ab8209c56ab346c6eb3fccd26f34647fd13c04ac031be0e661777",
+  "at": "2026-12-29T18:36:07Z",
+  "by": "a477df107dc45aa99",
+  "round": 5
+ }
+}

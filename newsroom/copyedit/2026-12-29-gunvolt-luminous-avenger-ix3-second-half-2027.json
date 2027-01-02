@@ -1,0 +1,101 @@
+{
+ "story": "2026-12-29-gunvolt-luminous-avenger-ix3-second-half-2027",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-29T20:12:35Z",
+   "by": "a561acd8e4ecfea99",
+   "hash_read": "73231a1003ce459ef98e28e3427aafb00c1b6c7b813d6bd0c2c5bc2be4aeca52",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T00:21:37Z",
+   "by": "helper-ce-gv1",
+   "hash_read": "d58317b668efcf545312f71455f7164a7a95c7b84309c9aea8b0d20cb81d4b41",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تصدر لعبة Luminous Avenger iX 3 في النصف الثاني من 2027.",
+     "why": "the first line repeats the headline (لعبة Luminous Avenger تصدر نصف ثاني 2027): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة iX 3",
+     "why": "A viewer cannot tell which game this is. 'iX 3' is only the tail of the title; the block stands alone in the profile grid and names neither Luminous Avenger nor Gunvolt, and the line under it does not either. The same short form is in opener_hook, hook and hook_short."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T00:22:10Z",
+   "by": "helper-ce-gv2",
+   "hash_read": "e6727aa36e389377e57c400839e66041f0ae9abdb915430a12ca250b6a39a701",
+   "claims": 9,
+   "mechanical_fixed": [
+    {
+     "field": "post_reel_x",
+     "from": "ويقاتل Copen فيها",
+     "to": "ويقاتل Copen في اللعبة"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تصدر لعبة Luminous Avenger iX 3 في النصف الثاني من 2027.",
+     "why": "the first line repeats the headline (لعبة Luminous Avenger تصدر نصف ثاني 2027): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_reel_threads",
+     "text": "ويقاتل Copen فيها",
+     "why": "Same dangling pronoun: «فيها» attaches to «فترة», not to the game. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ويقاتل Copen في اللعبة"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T00:22:57Z",
+   "by": "helper-ce-gv3",
+   "hash_read": "4996cb6db477f4d34c0aa03ddfea6f7d0a8f9d83e66bcfd5ebb91a90da811836",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "النصف الثاني 2027",
+     "to": "النصف الثاني من 2027"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "hook",
+     "text": "النصف الثاني 2027",
+     "why": "Missing preposition «من»: «النصف الثاني» cannot take the year directly. hook_first_line already has the correct form. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "النصف الثاني من 2027"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_short",
+     "text": "النصف الثاني 2027",
+     "why": "Missing preposition «من»: «النصف الثاني» cannot take the year directly. hook_first_line already has the correct form. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "النصف الثاني من 2027"
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "other",
+ "held": {
+  "at": "2026-12-30T00:22:57Z",
+  "reason": "grammar: النصف الثاني 2027 (Missing preposition «من»: «النصف الثاني» cannot take the year directly. hook_first_line already has the correct form. (the fix could not be placed on the exact words: the writer fixes it)); grammar: النصف الثاني 2027 (Missing preposition «من»: «النصف الثاني» cannot take the year directly. hook_first_line already has the correct form. (the fix could not be placed on the exact words: the writer fixes it))"
+ }
+}

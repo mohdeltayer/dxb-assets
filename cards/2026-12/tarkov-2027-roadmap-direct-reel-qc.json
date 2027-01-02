@@ -1,0 +1,566 @@
+{
+ "name": "tarkov-2027-roadmap-direct",
+ "out": "cards/2026-12/tarkov-2027-roadmap-direct-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "frames",
+   "detail": "shot 1: tarkov-s2-clean.mp4 at 4.4 s: soft or blurred (2.7); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: tarkov-s2-clean.mp4 at 13.2 s: black; no clear subject (100% empty); soft or blurred (0.0); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: tarkov-s2-clean.mp4 at 2.85 s: black; no clear subject (99% empty); soft or blurred (2.0); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.3 s at 8.5 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Destructoid · لقطات الموسم الثاني من Battlestate Games» -> «المصدر: Destructoid / لقطات الموسم الثاني من Battlestate Games» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 45.4 (still_share 0.401, longest still 4.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.7)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: black; no clear subject (100% empty); soft or blurred (0.0)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: black; no clear subject (99% empty); soft or blurred (2.0)"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "c",
+   "why": "no official still or key art with motion listed for this game; next step"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "none",
+   "why": "no step passed (opener 0.2 s was used by tarkov-season-2-steam-record-direct at 0.2 s within 14 days); the hook stays"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "c",
+   "why": "blocked (end slate): the official still tarkov-untar-cover.jpg with slow motion"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "c",
+   "why": "blocked (end slate): the official still tarkov-untar-cover.jpg with slow motion"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "c",
+   "why": "blocked (end slate): the official still tarkov-untar-cover.jpg with slow motion"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "5.1 s of 6.6 s: shot 2 lengthened by 1.64 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "5.5 s of 6.4 s: shot 5 lengthened by 1.01 s"
+  }
+ ],
+ "job_to_pass_min": 7.2,
+ "at": "2026-12-29T22:57:20Z",
+ "findings": [],
+ "notes": [
+  "length 17.2 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.3 s at 8.5 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 45.4, \"still_share\": 0.401, \"longest_still\": 4.1, \"cuts_per_10s\": 1.02, \"held_under_text\": 0.091, \"secs\": 19.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 3",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.74 s, the clean part before the scene cut at 13.13 s",
+   "before": [
+    "tarkov-s2-clean.mp4",
+    10.35,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "tarkov-s2-clean.mp4",
+    10.35,
+    2.74,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 2",
+   "rule": "fill",
+   "what": "lengthened 2.00 to 2.26 s to keep the time shot 3 gave up",
+   "before": 2.0,
+   "after": 2.26
+  },
+  {
+   "where": "shot 4",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.43 s, the clean part before the scene cut at 15.67 s",
+   "before": [
+    "tarkov-s2-clean.mp4",
+    13.2,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "tarkov-s2-clean.mp4",
+    13.2,
+    2.43,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 4",
+   "rule": "fill",
+   "what": "0.17 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 1",
+   "rule": "subject_drift",
+   "what": "focus 0.27 to 0.5: the subject stays inside the window",
+   "before": [
+    "tarkov-s2-clean.mp4",
+    4.4,
+    3.0,
+    0.27
+   ],
+   "after": [
+    "tarkov-s2-clean.mp4",
+    4.4,
+    3.0,
+    0.5
+   ]
+  },
+  {
+   "where": "shot 2",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.30 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "tarkov-s2-clean.mp4",
+    7.3,
+    2.26,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "tarkov-s2-clean.mp4",
+    7.3,
+    1.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 2",
+   "rule": "fill",
+   "what": "0.96 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 5",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.40 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "tarkov-s2-clean.mp4",
+    2.85,
+    1.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "tarkov-s2-clean.mp4",
+    2.85,
+    1.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "fill",
+   "what": "0.20 s shorter in all: no neighbouring shot stays clean with the time"
+  }
+ ],
+ "job_sha": "009542de0948c1d18e48bdaa472833cdfc2069eb",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/tarkov-2027-roadmap-direct-reel-look-1.jpg",
+  "cards/2026-12/tarkov-2027-roadmap-direct-reel-look-2.jpg",
+  "cards/2026-12/tarkov-2027-roadmap-direct-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (a roadmap over game footage: our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/tarkov-2027-roadmap-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.08,
+  "shots": 1.0,
+  "checks": 1.66,
+  "render": 2.13,
+  "after": 0.39,
+  "upload": 0.05,
+  "job": 5.27
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "name": "tarkov-2027-roadmap-direct",
+  "story": "2026-12-30-tarkov-2027-roadmap-new-location-new-ai-seasons",
+  "game": "Escape from Tarkov",
+  "game_short": "Tarkov",
+  "game_key": "escape from tarkov",
+  "game_aliases": [
+   "Escape from Tarkov",
+   "Tarkov"
+  ],
+  "genre": [
+   "shooter"
+  ],
+  "label": "تقرير",
+  "chip": "تقرير",
+  "certainty": "reported",
+  "kind_news": "news",
+  "headline": "خطة Escape from Tarkov\nلعام 2027",
+  "source": "المصدر: Destructoid",
+  "date": "2026-12-30",
+  "footage": [
+   {
+    "file": "tarkov-s2-clean.mp4",
+    "repo": "live/2026-12-28/tarkov-s2-clean.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/live/2026-12-28/tarkov-s2-clean.mp4",
+    "seconds": 17,
+    "start": 0,
+    "note": "clean cut of the official Untar Control (season 2) trailer on Steam",
+    "game": "Escape from Tarkov",
+    "own_trailer": true,
+    "exact_game_ok": true
+   },
+   {
+    "file": "tarkov-untar-cover.jpg",
+    "repo": "live/2026-12-26/tarkov-untar-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "official art of a season 2 operator",
+    "game": "Escape from Tarkov",
+    "exact_game_ok": true
+   }
+  ],
+  "shots": [
+   [
+    "tarkov-s2-clean.mp4",
+    0.2,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tarkov-s2-clean.mp4",
+    4.4,
+    3.0,
+    0.5
+   ],
+   [
+    "tarkov-s2-clean.mp4",
+    7.3,
+    1.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tarkov-s2-clean.mp4",
+    10.35,
+    2.74,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tarkov-s2-clean.mp4",
+    13.2,
+    2.43,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tarkov-s2-clean.mp4",
+    2.85,
+    1.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    2,
+    [
+     [
+      "تضع الخطة الأولية موقعًا جديدًا\nوأول نسخة من ذكاء اصطناعي\nجديد للخصوم في الربع الثاني.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "ثم يصل الموسم الثالث ونظام العشائر في الربع\nالثالث، والموسم الرابع في الربع الرابع.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: Destructoid · لقطات الموسم الثاني من Battlestate Games",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "تضع الخطة الأولية موقعًا جديدًا وأول نسخة من ذكاء اصطناعي جديد للخصوم في الربع الثاني. ثم يصل الموسم الثالث ونظام العشائر في الربع الثالث، والموسم الرابع في الربع الرابع.",
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "tarkov-untar-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "tarkov-untar-cover.jpg",
+    0
+   ]
+  ],
+  "hook": "خطة Tarkov 2027\nبموقع جديد",
+  "opener_hook": "خطة Tarkov 2027\nبموقع جديد",
+  "hook_short": "خطة Tarkov 2027\nبموقع جديد",
+  "person_photo": "none",
+  "subject_person": false,
+  "game_footage": false,
+  "decision_log": {
+   "new": "the 2027 roadmap: a new location and new bot AI in Q2, seasons 3 and 4",
+   "cover": "(d) official season 2 operator art, whole; a roadmap has no art of its own",
+   "job": "direct job"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Destructoid 29 Dec",
+   "not already posted (ledger find)": "yes: quick post only, no Reel in Buffer",
+   "angle before lines": "yes: the 2027 plan",
+   "footage first, official": "yes: official season 2 trailer on Steam",
+   "credit on every clip": "yes: source line on screen",
+   "sound": "yes: our bed",
+   "release verbs and house rules": "yes: no em dash, Western digits",
+   "names match names-ar": "yes: Latin names",
+   "picture matches the lines": "yes: the game's own footage, labelled season 2",
+   "no graphic content in any shot": "yes: stretches with blood left out, frames viewed"
+  },
+  "bed_reason": "a roadmap over game footage: our bed",
+  "texts": {
+   "instagram": "تقرير: خطة Escape from Tarkov لعام 2027\n\nتضع الخطة الأولية للعبة Escape from Tarkov موقعًا جديدًا وأول نسخة من ذكاء اصطناعي جديد للخصوم الآليين في الربع الثاني من 2027، ثم الموسم الثالث ونظام العشائر في الربع الثالث، والموسم الرابع في الربع الرابع. وقد تتغير الخطة لاحقًا، بحسب Destructoid.\n\nالمصدر: Destructoid\n\n#ألعاب #أخبار_الألعاب #EscapeFromTarkov",
+   "x": "تقرير: تضع الخطة الأولية للعبة Escape from Tarkov موقعًا جديدًا وأول نسخة من ذكاء اصطناعي جديد للخصوم الآليين في الربع الثاني من 2027، ثم الموسم الثالث ونظام العشائر في الربع الثالث، والموسم الرابع في الربع الرابع. وقد تتغير الخطة لاحقًا، بحسب Destructoid.",
+   "threads": "تقرير: تضع الخطة الأولية للعبة Escape from Tarkov موقعًا جديدًا وأول نسخة من ذكاء اصطناعي جديد للخصوم الآليين في الربع الثاني من 2027، ثم الموسم الثالث ونظام العشائر في الربع الثالث، والموسم الرابع في الربع الرابع. وقد تتغير الخطة لاحقًا، بحسب Destructoid.\n\nالمصدر: Destructoid",
+   "reel_x": "تقرير: أي إضافة تنتظرون في Escape from Tarkov؟ موقع جديد في الربع الثاني، ونظام العشائر في الربع الثالث، بحسب خطة 2027 الأولية التي نقلها Destructoid.",
+   "reel_threads": "تقرير: أي إضافة تنتظرون في Escape from Tarkov؟ موقع جديد في الربع الثاني، ونظام العشائر في الربع الثالث، بحسب خطة 2027 الأولية التي نقلها Destructoid.\n\nالمصدر: Destructoid"
+  },
+  "hook_first": {
+   "block": "خطة Tarkov 2027",
+   "line": "تضيف موقعًا جديدًا"
+  },
+  "out": "cards/2026-12/tarkov-2027-roadmap-direct-reel.mp4",
+  "story_blocks": true,
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-29T22:41:35Z",
+    "what": "lines 1-2: re-broken at whole clauses; lines 1-2: a long clause re-broken at a phrase boundary; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-29T22:51:55Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-29T22:51:56Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-29T22:41:35Z",
+    "what": "lines 1-2: re-broken at whole clauses; lines 1-2: a long clause re-broken at a phrase boundary; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-29T22:51:55Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-29T22:51:56Z",
+    "station": "assets"
+   }
+  ],
+  "jingle": "rec_calm",
+  "sound": "rec_calm",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "tarkov-s2-clean.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "tarkov-untar-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.9
+  }
+ }
+}

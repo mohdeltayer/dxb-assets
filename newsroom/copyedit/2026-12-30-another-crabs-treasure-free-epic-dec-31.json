@@ -1,0 +1,97 @@
+{
+ "story": "2026-12-30-another-crabs-treasure-free-epic-dec-31",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T16:10:30Z",
+   "by": "sonnet-reader",
+   "hash_read": "42f5345dee6262e9a7e9eede9d86877e087d3681ffe0585159814a218ee89930",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T16:27:19Z",
+   "by": "a0b231490602c88f0",
+   "hash_read": "8fddf0fdd210b44108bb33152a66bb67931655f7898279250241a4e78a58c14f",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T16:30:54Z",
+   "by": "aa6a8089b95dd7744",
+   "hash_read": "01e9b456f0171eb6f8d3a912b7f1ff93a856b89b3b8e1c4428e78f1900a871e0",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "لعبة Crab's Treasure",
+     "why": "The game's title is \"Another Crab's Treasure\". Dropping \"Another\" gives the game a name the source does not use."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "لعبة Crab's Treasure",
+     "why": "Truncated game title; the source title is \"Another Crab's Treasure\"."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "لعبة Crab's Treasure",
+     "why": "Truncated game title; the source title is \"Another Crab's Treasure\"."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "لعبة Crab's Treasure",
+     "why": "Truncated game title; the source title is \"Another Crab's Treasure\"."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة Crab's Treasure",
+     "why": "Truncated game title on the profile-grid block. The line under it does not restore the name, so the opening never names the game correctly."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T16:31:17Z",
+   "by": "a823799d61f29355b",
+   "hash_read": "56169e841531132ffceb13e3892141289a3bdad88f89ee50ed639fde77d32469",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_line",
+     "text": "لعبة Another Crab's Treasure على Epic",
+     "why": "too long for one line (about 44, limit 36): use a shorter fact, or leave the line out"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T16:31:50Z",
+   "by": "adf6b00cf146e11fa",
+   "hash_read": "6895d24141305d6bf618f47183940b7d7c71372dae961357975a93f7d1e8b73b",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-6895d2414130",
+  "hash": "6895d24141305d6bf618f47183940b7d7c71372dae961357975a93f7d1e8b73b",
+  "at": "2026-12-30T16:31:50Z",
+  "by": "adf6b00cf146e11fa",
+  "round": 5
+ }
+}

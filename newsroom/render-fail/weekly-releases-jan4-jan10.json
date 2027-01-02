@@ -1,0 +1,18 @@
+{
+ "job": "weekly-releases-jan4-jan10",
+ "at": "2027-01-01T10:40:24Z",
+ "run": "53126839025",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "raise ValueError(f\"{item['file']}: \\\"stream\\\" needs \\\"seconds\\\" (and \\\"start\\\", default 0)\")"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: arm-launch.mp4: \"stream\" needs \"seconds\" (and \"start\", default 0)"
+  }
+ ],
+ "quick_only": false,
+ "reason": "raise ValueError(f\"{item['file']}: \\\"stream\\\" needs \\\"seconds\\\" (and \\\"start\\\", default 0)\"); ValueError: arm-launch.mp4: \"stream\" needs \"seconds\" (and \"start\", default 0)"
+}

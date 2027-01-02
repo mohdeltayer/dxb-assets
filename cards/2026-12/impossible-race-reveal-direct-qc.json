@@ -1,0 +1,274 @@
+{
+ "name": "impossible-race-reveal-direct",
+ "out": "cards/2026-12/impossible-race-reveal-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "layout: showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "source smear",
+   "detail": "blocky smear in the source: ir-teaser.mp4 6.02 to 6.15 s (peak 29.0)"
+  },
+  {
+   "stage": "showcase",
+   "detail": "showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true; the server named the reason itself: the source fails the quality gate in a full-frame crop (picture ladder step b, set by the server)"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 8.3,
+ "at": "2026-12-29T17:55:02Z",
+ "findings": [],
+ "notes": [
+  "length 55.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 55.8 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 14.5, \"still_share\": 0.077, \"longest_still\": 2.6, \"cuts_per_10s\": 8.4, \"held_under_text\": 0.012, \"secs\": 58.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "63d0cc06d692a63ed42b3eff28af7640acd3180c",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/impossible-race-reveal-direct-look-1.jpg",
+  "cards/2026-12/impossible-race-reveal-direct-look-2.jpg",
+  "cards/2026-12/impossible-race-reveal-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/impossible-race-reveal-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.1,
+  "fetch": 0.13,
+  "shots": 0.1,
+  "checks": 0.52,
+  "render": 4.34,
+  "after": 0.63,
+  "upload": 0.08,
+  "job": 5.72
+ },
+ "job_after_autofix": {
+  "name": "impossible-race-reveal-direct",
+  "story": "2026-12-29-impossible-race-uae-studio-march-2027",
+  "game": "Impossible Race",
+  "game_short": "Impossible Race",
+  "game_key": "impossible race",
+  "game_aliases": [
+   "Impossible Race"
+  ],
+  "genre": [
+   "racing",
+   "indie"
+  ],
+  "label": "جديد",
+  "chip": "جديد",
+  "certainty": "confirmed",
+  "kind_news": "trailer",
+  "render_lane": "server",
+  "skin": "house",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "headline": "لعبة Impossible Race\nمن استوديو إماراتي",
+  "pace_ok": true,
+  "pace_reason": "the video itself runs as one uncut stretch with no lines under it",
+  "source": "المصدر: The Orange Giant",
+  "date": "2026-12-29",
+  "texts": {
+   "instagram": "جديد: لعبة Impossible Race من استوديو إماراتي\n\nأعلن استوديو The Orange Giant المستقل من الإمارات عن أولى ألعابه، وهي مغامرة قيادة وبقاء تصدر على PC عبر Steam وEpic Games Store في مارس 2027. تديرون فيها الوقود وطاقة السائق وحالة السيارة والمال، وتواجهون مطاردات الشرطة. ويُعرض التريلر الرسمي للعبة يوم 8 يناير.\n\nالمصدر: The Orange Giant\n\n#ألعاب #أخبار_الألعاب #ImpossibleRace #الإمارات",
+   "x": "جديد: من الإمارات، استوديو The Orange Giant المستقل يكشف أولى ألعابه Impossible Race، مغامرة قيادة وبقاء تصدر على PC في مارس 2027.",
+   "threads": "جديد: من الإمارات، استوديو The Orange Giant المستقل يكشف أولى ألعابه Impossible Race، مغامرة قيادة وبقاء تصدر على PC في مارس 2027.\n\nالمصدر: The Orange Giant",
+   "reel_x": "جديد: من الإمارات، استوديو The Orange Giant المستقل يكشف أولى ألعابه Impossible Race، مغامرة قيادة وبقاء تصدر على PC في مارس 2027.",
+   "reel_threads": "جديد: من الإمارات، استوديو The Orange Giant المستقل يكشف أولى ألعابه Impossible Race، مغامرة قيادة وبقاء تصدر على PC في مارس 2027.\n\nالمصدر: The Orange Giant"
+  },
+  "footage": [
+   {
+    "file": "ir-teaser.mp4",
+    "repo": "live/2026-12-29/ir-teaser.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/27476b1285e2dc66fec274d25129e8b57d86e6db/live/2026-12-29/ir-teaser.mp4",
+    "own_trailer": true,
+    "published": "2026-12-29",
+    "seconds": 65,
+    "game": "Impossible Race"
+   },
+   {
+    "file": "ir-car-road.png",
+    "repo": "live/2026-12-29/ir-car-road.png",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/27476b1285e2dc66fec274d25129e8b57d86e6db/live/2026-12-29/ir-car-road.png",
+    "kind": "keyart",
+    "subject": true,
+    "published": "2026-12-29",
+    "game": "Impossible Race",
+    "exact_game_ok": true
+   }
+  ],
+  "story_class": "trailer",
+  "story_class_why": "a reveal video: the video itself, one uncut stretch, its own sound",
+  "built_by": "production-2",
+  "cut": false,
+  "shots": [
+   [
+    "ir-teaser.mp4",
+    0.0,
+    55.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: The Orange Giant",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "ir-teaser.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_reason": "reveal video at its own width, uncut and uncropped (Mohammad, 22 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "max_zoom": 2.0,
+  "opener": {
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "ir-car-road.png",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "ir-car-road.png",
+    0
+   ]
+  ],
+  "opener_hook": "لعبة Impossible Race\nمن الإمارات",
+  "hook": "لعبة Impossible Race\nمن الإمارات",
+  "hook_short": "لعبة Impossible Race\nمن الإمارات",
+  "hook_first": {
+   "block": "لعبة من الإمارات",
+   "line": "تصدر Impossible Race في مارس"
+  },
+  "subject_person": false,
+  "decision_log": {
+   "new": "a UAE studio's first game, due March 2027",
+   "cover": "(b) a frame of the reveal video from the developer's press kit: the game's car, whole",
+   "cut": "one uncut stretch from 9.6 s of the press kit video (after the logo slates) to its end card; 10 s of held frame added after it so the end-slate rule does not touch the video"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Games Press release, 29 Dec",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes: the video itself",
+   "footage first, official": "yes: the developer's press kit video",
+   "credit on every clip": "yes",
+   "sound": "yes: the video's own sound",
+   "release verbs and house rules": "yes",
+   "names match names-ar": "yes: Latin names as printed",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "cut_ok": [
+   [
+    "ir-teaser.mp4",
+    0.0,
+    "the official video runs as one uncut stretch; its own scene cuts and fades are part of it"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "ir-teaser.mp4",
+    0.0,
+    "the official video runs as one uncut stretch; its own scene cuts and fades are part of it"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "ir-teaser.mp4",
+    0.0,
+    "the official video runs as one uncut stretch; its own scene cuts and fades are part of it"
+   ]
+  ],
+  "out": "cards/2026-12/impossible-race-reveal-direct-reel-v1.mp4",
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-29T17:49:01Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-29T17:28:07Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   },
+   {
+    "result": "fallback",
+    "at": "2026-12-29T17:49:01Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "name": "dragon-quest-vii-guide-direct",
+ "out": "cards/2026-12/dragon-quest-vii-guide-direct-reel-v3.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-31-dragon-quest-vii-reimagined-guide"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: announce.mp4 at 34.0 s: soft or blurred (3.9); source text: Tokyo Metropolitan Symphony Orchestra; source text: TokyoMetropdlitan Symphony Orchestra TokyoMetropdlitan; source text: olitan Symphony Orchestra olitan; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/dragon-quest-vii-guide-direct-reel-v3.mp4: blocky smear at 2.53 to 3.33 s (peak 14.1); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.9); source text: Tokyo Metropolitan Symphony Orchestra; source text: TokyoMetropdlitan Symphony Orchestra TokyoMetropdlitan; source text: olitan Symphony Orchestra olitan"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "moved to announce.mp4 at 40.3 s (source text: KAll footage under development; source text: lopment lopment)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1, 2]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "5.4 s of 6.1 s: shot 1 lengthened by 0.77 s"
+  }
+ ],
+ "job_to_pass_min": 9.6,
+ "at": "2026-12-31T19:12:24Z",
+ "findings": [],
+ "notes": [
+  "length 22.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 3.1, \"still_share\": 0.016, \"longest_still\": 0.3, \"cuts_per_10s\": 7.32, \"held_under_text\": 0.077, \"secs\": 24.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "headline",
+   "rule": "text",
+   "what": "a Latin-only line joined to the line before",
+   "before": "دليلك إلى\nDRAGON QUEST VII",
+   "after": "دليلك إلى DRAGON QUEST VII"
+  }
+ ],
+ "job_sha": "9da06a843c31eec0687ddcb8b44def703cfb9eaf",
+ "dispatches": 4,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/dragon-quest-vii-guide-direct-look-1.jpg",
+  "cards/2026-12/dragon-quest-vii-guide-direct-look-2.jpg",
+  "cards/2026-12/dragon-quest-vii-guide-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (an explainer over trailer clips; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/dragon-quest-vii-guide-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.23,
+  "shots": 3.04,
+  "checks": 1.21,
+  "render": 3.15,
+  "after": 0.74,
+  "upload": 0.07,
+  "job": 8.4
+ },
+ "job_after_autofix": {
+  "built_by": "production-2",
+  "render_lane": "server",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "rec_calm",
+  "sound": "rec_calm",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "game_footage": false,
+  "subject_person": false,
+  "name": "dragon-quest-vii-guide-direct",
+  "story": "2026-12-31-dragon-quest-vii-reimagined-guide",
+  "kind_news": "news",
+  "story_class": "news",
+  "footage": [
+   {
+    "file": "announce.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/2499860/717394095/277ba6a5222568f900019607adada948eac337b3/1757387617/hls_264_master.m3u8?t=1757692560",
+    "stream": true,
+    "seconds": 127,
+    "start": 0,
+    "note": "official Announcement trailer on the Steam page (Square Enix)"
+   },
+   {
+    "file": "dq7-cover.jpg",
+    "repo": "live/2026-12-31/dq7-guide-cover2.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/899ff86a44d9f02bbf227491022a25be6a6530ec/live/2026-12-31/dq7-guide-cover2.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "official Steam library hero art, portrait crop of the party"
+   }
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "هي نسخة جديدة من لعبة كلاسيكية،\nبتصاميم أكيرا تورياما،\nصدرت يوم 5 فبراير 2026.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    4,
+    [
+     [
+      "تبدأون من جزيرة وحيدة في العالم،\nوتسافرون إلى الماضي\nلتعيدوا الأراضي المفقودة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    7,
+    [
+     [
+      "وبنظام Moonlighting الجديد\nيمكنكم اختيار\nمهنتين في وقت واحد.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "shots": [
+   [
+    "announce.mp4",
+    100.0,
+    3.8,
+    0.0
+   ],
+   [
+    "announce.mp4",
+    105.2,
+    2.4,
+    0.0
+   ],
+   [
+    "announce.mp4",
+    34.0,
+    3.0,
+    0.0
+   ],
+   [
+    "announce.mp4",
+    79.5,
+    3.8,
+    0.0
+   ],
+   [
+    "announce.mp4",
+    58.0,
+    2.4,
+    0.0
+   ],
+   [
+    "announce.mp4",
+    75.3,
+    3.2,
+    0.0
+   ],
+   [
+    "announce.mp4",
+    50.0,
+    3.0,
+    0.0
+   ],
+   [
+    "announce.mp4",
+    44.0,
+    2.6,
+    0.0
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: Steam · اللقطات من العرض الرسمي للعبة",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "هي نسخة جديدة من لعبة كلاسيكية، بتصاميم أكيرا تورياما، صدرت يوم 5 فبراير 2026. تبدأون من جزيرة وحيدة في العالم، وتسافرون إلى الماضي لتعيدوا الأراضي المفقودة. وبنظام Moonlighting الجديد يمكنكم اختيار مهنتين في وقت واحد.",
+  "headline": "دليلك إلى DRAGON QUEST VII",
+  "label": "دليل",
+  "chip": "دليل",
+  "game": "DRAGON QUEST VII Reimagined",
+  "game_short": "DRAGON QUEST VII",
+  "game_aliases": [
+   "DRAGON QUEST VII Reimagined",
+   "DRAGON QUEST VII",
+   "DRAGON QUEST",
+   "DQ VII"
+  ],
+  "genre": [
+   "rpg"
+  ],
+  "hook": "دليلك إلى\nDragon Quest VII",
+  "opener_hook": "دليلك إلى\nDragon Quest VII",
+  "hook_short": "دليلك إلى\nDragon Quest VII",
+  "source": "المصدر: Steam",
+  "date": "2026-12-31",
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "dq7-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "dq7-cover.jpg",
+    0
+   ]
+  ],
+  "bed_reason": "an explainer over trailer clips; our bed",
+  "decision_log": {
+   "new": "a guide to DRAGON QUEST VII Reimagined, a 2026 remake not yet explained on our channels",
+   "cover": "(d) official Steam library hero art, portrait crop: the hero and party whole, block on the ship rail"
+  },
+  "texts": {
+   "instagram": "دليلك إلى DRAGON QUEST VII Reimagined\n\nدليل: لعبة تقمص أدوار من سكوير إنكس (Square Enix) وHEXADRIVE، بتصاميم شخصيات أكيرا تورياما (Akira Toriyama)، صدرت يوم 5 فبراير 2026. تبدأ من جزيرة وحيدة في العالم، وتسافرون فيها إلى الماضي لتعيدوا الأراضي المفقودة. وبنظام Moonlighting الجديد يمكنكم اختيار مهنتين في وقت واحد. ولا تذكر صفحتها على Steam دعم اللغة العربية.\n\nالمصدر: Steam\n\n#ألعاب #أخبار_الألعاب #DragonQuest",
+   "x": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، ويمكنكم اختيار مهنتين في وقت واحد.",
+   "reel_x": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، ويمكنكم اختيار مهنتين في وقت واحد.",
+   "threads": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، ويمكنكم اختيار مهنتين في وقت واحد.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/2499860/",
+   "reel_threads": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، ويمكنكم اختيار مهنتين في وقت واحد.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/2499860/"
+  },
+  "hook_first": {
+   "block": "دليلك إلى\nلعبة Dragon Quest VII",
+   "line": "نسخة Reimagined",
+   "line_at": "below"
+  },
+  "certainty": "ours",
+  "out": "cards/2026-12/dragon-quest-vii-guide-direct-reel-v3.mp4",
+  "theme": "emerald",
+  "rerender": {
+   "reason": "unreadable_text",
+   "note": "v2 headline was prefixed and cut by the server (game name in another letter case); name now in the server's own form"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "pass"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-31T19:03:49Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-31T19:03:49Z",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

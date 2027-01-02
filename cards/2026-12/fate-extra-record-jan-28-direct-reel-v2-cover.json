@@ -1,0 +1,22 @@
+{
+ "name": "fate-extra-record-jan-28-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: fate-nero.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/60a4adaf14234c6c0fdd9a48ca6e439494693d79/live/2026-12-29/fate-nero.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/60a4adaf14234c6c0fdd9a48ca6e439494693d79/live/2026-12-29/fate-nero.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 17.60 s (was 17.60 s, old cover 2.53 s)"
+  }
+ }
+}

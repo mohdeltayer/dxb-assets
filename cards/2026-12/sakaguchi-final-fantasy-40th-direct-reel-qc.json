@@ -1,0 +1,516 @@
+{
+ "name": "sakaguchi-final-fantasy-40th-direct",
+ "out": "cards/2026-12/sakaguchi-final-fantasy-40th-direct-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "job: \"subject_person\" is the story file's, copied (the server reads it for qc person_shown)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: ffpr.mp4 at 31.0 s: source text: Find Fis four they; source text: Marilith the four Ligi; source text: Marilith the lors Light; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 1: ffpr.mp4 at 36.0 s: source text: Chis per jould lik; source text: Plea int Would Plea; source text: gill per night uld; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: ffpr.mp4 at 45.5 s: source text: Blizzard Firion Gordon Blizzard; source text: Gordon you done with; source text: Remember well Fir Remember; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: ffpr.mp4 at 54.0 s: source text: Antidote Eye Drops Echo; source text: Eye Drops Items idote; source text: Potion Antidote Eye Drops; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: ffpr.mp4 at 61.6 s: source text: with you Jan with; source text: with you the wal; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: ffpr.mp4 at 66.0 s: source text: Kain longer under his; source text: longer under his FINA; source text: longer under his gal; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 6: ffpr.mp4 at 72.0 s: source text: [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 7: ffpr.mp4 at 78.0 s: source text: Exdeath Try dispel this; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 8: ffpr.mp4 at 84.5 s: source text: [text]; no clean moment among 0 candidates, kept"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: Find Fis four they; source text: Marilith the four Ligi; source text: Marilith the lors Light"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: source text: Chis per jould lik; source text: Plea int Would Plea; source text: gill per night uld"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: source text: Blizzard Firion Gordon Blizzard; source text: Gordon you done with; source text: Remember well Fir Remember"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: source text: Antidote Eye Drops Echo; source text: Eye Drops Items idote; source text: Potion Antidote Eye Drops"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: source text: with you Jan with; source text: with you the wal"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: source text: Kain longer under his; source text: longer under his FINA; source text: longer under his gal"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "kept: source text: [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "frames",
+   "why": "kept: source text: Exdeath Try dispel this"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "frames",
+   "why": "kept: source text: [text]"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 7.2,
+ "at": "2026-12-29T19:37:55Z",
+ "findings": [],
+ "notes": [
+  "length 16.6 s before the end card (target 12 to 20 s)",
+  "source quality: ffpr.mp4: low bitrate 4.8 Mbps (floor 5.0 Mbps for 1920x1080 at 30 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 17.0, \"still_share\": 0.089, \"longest_still\": 1.7, \"cuts_per_10s\": 1.58, \"held_under_text\": 0.021, \"secs\": 19.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 26 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 8",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.85: the subject stays inside the window",
+   "before": [
+    "ffpr.mp4",
+    84.5,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ffpr.mp4",
+    84.5,
+    2.2,
+    0.85
+   ]
+  }
+ ],
+ "job_sha": "af800551185fde84124b79c4359fdb934e8ee4da",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 8
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/sakaguchi-final-fantasy-40th-direct-reel-look-1.jpg",
+  "cards/2026-12/sakaguchi-final-fantasy-40th-direct-reel-look-2.jpg",
+  "cards/2026-12/sakaguchi-final-fantasy-40th-direct-reel-look-3.jpg"
+ ],
+ "person_shown": true,
+ "sound": "bed:rec_launch (a creator's remark over older gameplay; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/sakaguchi-final-fantasy-40th-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.1,
+  "fetch": 0.78,
+  "shots": 0.33,
+  "checks": 1.7,
+  "render": 2.31,
+  "after": 0.76,
+  "upload": 0.07,
+  "job": 5.88
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "emerald",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "kind_news": "news",
+  "name": "sakaguchi-final-fantasy-40th-direct",
+  "story": "2026-12-29-sakaguchi-final-fantasy-40th-anniversary",
+  "out": "cards/2026-12/sakaguchi-final-fantasy-40th-direct-reel.mp4",
+  "headline": "مبتكر Final Fantasy\nيشارك في احتفالات الأربعين",
+  "label": "جديد",
+  "chip": "جديد",
+  "certainty": "confirmed",
+  "game": "Final Fantasy",
+  "genre": [
+   "rpg"
+  ],
+  "texts": {
+   "instagram": "مبتكر Final Fantasy لن يغيب عن عامها الأربعين\n\nيقول هيرونوبو ساكاغوتشي (Hironobu Sakaguchi) إنه سيشارك في احتفالات الذكرى الأربعين للسلسلة، التي يجري التخطيط لفعاليات وحفلات موسيقية لها. جاء ذلك في استطلاع Famitsu السنوي لصنّاع الألعاب.\n\nأي جزء كان أول لقاء لكم مع السلسلة؟\n\nالمصدر: Famitsu\n\n#ألعاب #أخبار_الألعاب #FinalFantasy",
+   "reel_x": "مبتكر Final Fantasy يؤكد حضوره: يقول هيرونوبو ساكاغوتشي إنه سيشارك في احتفالات الذكرى الأربعين، ويجري التخطيط لفعاليات وحفلات موسيقية لها. واللقطات من عرض Pixel Remaster.",
+   "reel_threads": "مبتكر Final Fantasy يؤكد حضوره: يقول هيرونوبو ساكاغوتشي إنه سيشارك في احتفالات الذكرى الأربعين، ويجري التخطيط لفعاليات وحفلات موسيقية لها. واللقطات من عرض Pixel Remaster.\n\nالمصدر: Famitsu"
+  },
+  "source": "المصدر: Famitsu",
+  "date": "2026-12-29",
+  "game_footage": false,
+  "bed_reason": "a creator's remark over older gameplay; our bed",
+  "hook": "ساكاغوتشي يشارك\nباحتفال Final Fantasy",
+  "hook_short": "ساكاغوتشي يشارك\nباحتفال Final Fantasy",
+  "opener_hook": "ساكاغوتشي يشارك\nباحتفال Final Fantasy",
+  "hook_first": {
+   "block": "ساكاغوتشي يشارك",
+   "line": "باحتفال Final Fantasy"
+  },
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "sakaguchi-gdc-2015.jpg",
+     0
+    ]
+   ]
+  },
+  "footage": [
+   {
+    "file": "ffpr.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/1173770/818726/10baed6b68bc93bbff0cac584b2067369d5e05cf/1750634117/hls_264_master.m3u8?t=1741165292",
+    "stream": true,
+    "seconds": 113,
+    "start": 0,
+    "own_trailer": true,
+    "note": "Square Enix's official FINAL FANTASY Pixel Remaster trailer on Steam"
+   },
+   {
+    "file": "sakaguchi-gdc-2015.jpg",
+    "repo": "live/2026-12-29/sakaguchi-gdc-2015.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/2f807d95ecc53ce6265922e3d57250b682e356bd/live/2026-12-29/sakaguchi-gdc-2015.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "a licensed photo of the person: Official GDC, CC BY 2.0, Wikimedia Commons (2015)"
+   }
+  ],
+  "shots": [
+   [
+    "ffpr.mp4",
+    31.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ffpr.mp4",
+    36.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ffpr.mp4",
+    45.5,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ffpr.mp4",
+    54.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ffpr.mp4",
+    61.6,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ffpr.mp4",
+    66.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ffpr.mp4",
+    72.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ffpr.mp4",
+    78.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ffpr.mp4",
+    84.5,
+    2.2,
+    0.85
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    2,
+    [
+     [
+      "في استطلاع Famitsu السنوي\nيقول ساكاغوتشي إنه سيشارك.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "ويقول إن فعاليات وحفلات موسيقية\nيجري التخطيط لها للمناسبة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    8,
+    [
+     [
+      "وفي رده نفسه يذكر أنه\nانتقل إلى لوس أنجلوس.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    8,
+    "المصدر: Famitsu · اللقطات من عرض Pixel Remaster",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes",
+   "not already posted (ledger find)": "yes: quick post only, no Reel in Buffer",
+   "angle before lines": "yes",
+   "footage first, official": "yes: official Steam trailer",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes",
+   "release verbs and house rules": "yes",
+   "no graphic content in any shot": "yes: stretches viewed on contact sheets"
+  },
+  "decision_log": {
+   "new": "Sakaguchi says he will take part in the 40th anniversary",
+   "cover": "(d) licensed photo of the person: Official GDC, CC BY 2.0, Wikimedia Commons",
+   "beats": "he takes part, events and concerts planned, his move to Los Angeles"
+  },
+  "spoken": "في استطلاع Famitsu السنوي يقول ساكاغوتشي إنه سيشارك. ويقول إن فعاليات وحفلات موسيقية يجري التخطيط لها للمناسبة. وفي رده نفسه يذكر أنه انتقل إلى لوس أنجلوس.",
+  "game_short": "Final Fantasy",
+  "person": [
+   [
+    "sakaguchi-gdc-2015.jpg",
+    "هيرونوبو ساكاغوتشي (Hironobu Sakaguchi)",
+    "مبتكر Final Fantasy",
+    0.0,
+    3.5,
+    {
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "credit": "الصورة: Official GDC، ويكيميديا كومنز، CC BY 2.0"
+    }
+   ]
+  ],
+  "subject_person": {
+   "name": "هيرونوبو ساكاغوتشي (Hironobu Sakaguchi)",
+   "role": "مبتكر Final Fantasy",
+   "photo_source": "Official GDC, CC BY 2.0, Wikimedia Commons"
+  },
+  "game_aliases": [
+   "Final Fantasy"
+  ],
+  "hook_names": [
+   "ساكاغوتشي",
+   "Final Fantasy"
+  ],
+  "person_fix": [
+   "kept: the plate names a person the story names; plate = photo + name + role"
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "pass"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-29T19:31:54Z",
+    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-29T19:31:55Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-29T19:31:56Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-29T19:31:54Z",
+    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-29T19:31:55Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-29T19:31:56Z",
+    "station": "assets"
+   }
+  ],
+  "jingle": "rec_launch",
+  "sound": "rec_launch",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "max_zoom": 2.0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "ffpr.mp4",
+     "kind": "video",
+     "date": "2025-06-22",
+     "how": "dated url"
+    },
+    {
+     "file": "sakaguchi-gdc-2015.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.0
+  }
+ }
+}

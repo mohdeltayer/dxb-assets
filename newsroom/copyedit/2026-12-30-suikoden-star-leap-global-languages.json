@@ -1,0 +1,89 @@
+{
+ "story": "2026-12-30-suikoden-star-leap-global-languages",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T18:14:31Z",
+   "by": "sonnet-reader-1812",
+   "hash_read": "2978977280143a7e5a21fdee2d05e9e54a94dae1ffc2cfc0280ac41db3b47ffd",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_x",
+     "text": "تتوفر النسخة العالمية",
+     "why": "Says the global version is available now. The source says it 'will be available' and has no release window; this also clashes with the post's own last sentence. It must be future tense."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_threads",
+     "text": "تتوفر النسخة العالمية",
+     "why": "Says the global version is available now. The source says it 'will be available' and has no release window; this also clashes with the post's own last sentence. It must be future tense."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_x",
+     "text": "تتوفر النسخة العالمية",
+     "why": "Says the global version is available now. The source says it 'will be available' and has no release window; this also clashes with the post's own last sentence. It must be future tense."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_threads",
+     "text": "تتوفر النسخة العالمية",
+     "why": "Says the global version is available now. The source says it 'will be available' and has no release window; this also clashes with the post's own last sentence. It must be future tense."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T18:16:02Z",
+   "by": "sonnet-reader-1816",
+   "hash_read": "862e82d17fb08668f30bb78737a11e9748e20f1ae35514b01bb6916bf69b137c",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T19:26:09Z",
+   "by": "a5dc6ab0ae05f5ea1",
+   "hash_read": "5a8254f0f500ff270cbb5749796e2b142fb923935ba7623d0fb9a1b01829933d",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "line2",
+     "from": "وكذلك الكورية والصينية بنوعيها",
+     "to": "وكذلك بالكورية والصينية بنوعيها"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "وكذلك الكورية والصينية بنوعيها",
+     "why": "الخطأ نفسه في line2: المعطوف على «بالإنجليزية» ينقصه حرف الجر. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وكذلك بالكورية والصينية بنوعيها"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T19:26:42Z",
+   "by": "a45ab60d86742ce17",
+   "hash_read": "5a8254f0f500ff270cbb5749796e2b142fb923935ba7623d0fb9a1b01829933d",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-5a8254f0f500",
+  "hash": "5a8254f0f500ff270cbb5749796e2b142fb923935ba7623d0fb9a1b01829933d",
+  "at": "2026-12-30T19:26:42Z",
+  "by": "a45ab60d86742ce17",
+  "round": 4
+ }
+}

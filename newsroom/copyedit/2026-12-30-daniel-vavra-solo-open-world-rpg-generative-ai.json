@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-30-daniel-vavra-solo-open-world-rpg-generative-ai",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T00:12:04Z",
+   "by": "cr-vavra2",
+   "hash_read": "6d094fed552772aae03847f73f5b3ee1877df6babc0f5fe653b256613d10a34f",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T01:20:46Z",
+   "by": "a4755052b7b9e083f",
+   "hash_read": "945452f240a3c611c5b2ff8e7263ad731b2aef2ecec06be6da31cbe61193be65",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T01:44:49Z",
+   "by": "a6fb6fcd81b1cb0ef",
+   "hash_read": "273c41c45d008515539411acfc105f4610274304af89a3c15564e8dd2c35e233",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "مخرج Kingdom Come",
+     "why": "The opening block and line (also opener_hook, hook, hook_short) call him «مخرج Kingdom Come» without «السابق», so a viewer would think he is still the series' director and could take the AI game to be tied to his role there. The source says he is the ex-director who left the studio early in 2026, and the game is his own solo project."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T01:45:13Z",
+   "by": "a67197f8dde45817e",
+   "hash_read": "f1f5529b8c619423c0b63642c4c94ee37358d8635afa8899bf2663f1e21d60f4",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-f1f5529b8c61",
+  "hash": "f1f5529b8c619423c0b63642c4c94ee37358d8635afa8899bf2663f1e21d60f4",
+  "at": "2026-12-30T01:45:13Z",
+  "by": "a67197f8dde45817e",
+  "round": 4
+ }
+}

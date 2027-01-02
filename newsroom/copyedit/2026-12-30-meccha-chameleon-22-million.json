@@ -1,0 +1,91 @@
+{
+ "story": "2026-12-30-meccha-chameleon-22-million",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T09:11:05Z",
+   "by": "reader-a3851",
+   "hash_read": "bd2373cea38d079af9253eb7b2ec51f70f5321c270e8544773bf1db79a530afb",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "وتدعم اللعبة اللغة العربية بحسب صفحتها على Steam.",
+     "why": "نص المصدر، ومنه مقتطف صفحة Steam، لا يذكر دعم العربية ولا أي قائمة لغات"
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "وتدعم اللعبة اللغة العربية بحسب صفحتها على Steam.",
+     "why": "نص المصدر، ومنه مقتطف صفحة Steam، لا يذكر دعم العربية ولا أي قائمة لغات"
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "وتدعم اللعبة اللغة العربية بحسب صفحتها على Steam.",
+     "why": "نص المصدر، ومنه مقتطف صفحة Steam، لا يذكر دعم العربية ولا أي قائمة لغات"
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "وتدعم اللعبة اللغة العربية بحسب صفحتها على Steam.",
+     "why": "نص المصدر، ومنه مقتطف صفحة Steam، لا يذكر دعم العربية ولا أي قائمة لغات"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T09:11:05Z",
+   "by": "reader-afa6",
+   "hash_read": "bd2373cea38d079af9253eb7b2ec51f70f5321c270e8544773bf1db79a530afb",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T09:13:32Z",
+   "by": "reader-a7476",
+   "hash_read": "556ce92acbf422d195b167dae2ea140131b31185883bc21b85e4c04954d13952",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T09:20:48Z",
+   "by": "aa03d4275a80b7101",
+   "hash_read": "a43c932f8b5596c3fdc7b149e09797c0dc3fe0714c9c3a3bba5c9b63aabe46cf",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "22 مليونًا",
+     "why": "every row must open on an Arabic word"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T09:21:27Z",
+   "by": "aaed143fb28673189",
+   "hash_read": "8ecf3cdeeb435add7f87723507f7cf8478ce919942fcc62f76e0f63f9545fdbc",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-8ecf3cdeeb43",
+  "hash": "8ecf3cdeeb435add7f87723507f7cf8478ce919942fcc62f76e0f63f9545fdbc",
+  "at": "2026-12-30T09:21:27Z",
+  "by": "aaed143fb28673189",
+  "round": 5
+ }
+}

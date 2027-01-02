@@ -1,0 +1,251 @@
+{
+ "theme": "spectacle",
+ "style": "lines",
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "track": "bed",
+ "layout": "showcase",
+ "showcase_bg": "blur",
+ "showcase_fit": "full",
+ "showcase_rows": 3,
+ "head_size": 76,
+ "story_blocks": true,
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "max_zoom": 2.0,
+ "built_by": "production-2",
+ "footage": [
+  {
+   "file": "sth-cast-story.mp4",
+   "url": "https://video.akamai.steamstatic.com/store_trailers/4260840/856039096/49b54c9b61e6d6f1ed834fb60a9cbcd86bc4d27e/1784791368/hls_264_master.m3u8?t=1784823062",
+   "stream": true,
+   "seconds": 293,
+   "start": 0,
+   "own_trailer": false,
+   "note": "official Steam store trailer (Cast & Story Reveal)",
+   "exact_game_ok": true,
+   "game": "Stranger Than Heaven"
+  },
+  {
+   "file": "sth-lead-white.jpg",
+   "repo": "live/2026-12-26/sth-lead-white.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/aaa793a939da62130977e6116a8e65ea488bf107/live/2026-12-26/sth-lead-white.jpg",
+   "kind": "keyart",
+   "subject": true,
+   "note": "frame of the official Steam trailer",
+   "exact_game_ok": true,
+   "game": "Stranger Than Heaven"
+  }
+ ],
+ "blocked_add": [
+  [
+   "sth-cast-story.mp4",
+   177.0,
+   197.0,
+   "blood and smoking"
+  ]
+ ],
+ "game_footage": false,
+ "game_aliases": [
+  "Stranger Than Heaven",
+  "STRANGER THAN HEAVEN"
+ ],
+ "footage_source": "steam:4260840",
+ "game": "Stranger Than Heaven",
+ "game_short": "Stranger Than Heaven",
+ "game_key": "stranger than heaven",
+ "genre": [
+  "action",
+  "adventure"
+ ],
+ "opener": {
+  "auto": true,
+  "cover_fixed": true,
+  "cover_at": [
+   [
+    "sth-lead-white.jpg",
+    0
+   ]
+  ]
+ },
+ "cover_at": [
+  [
+   "sth-lead-white.jpg",
+   0
+  ]
+ ],
+ "shots": [
+  [
+   "sth-cast-story.mp4",
+   261.5,
+   1.57,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "sth-cast-story.mp4",
+   114.9,
+   1.5,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "sth-cast-story.mp4",
+   213.56,
+   2.3,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "sth-cast-story.mp4",
+   86.25,
+   1.4,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "sth-cast-story.mp4",
+   121.28,
+   1.02,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "sth-cast-story.mp4",
+   214.0,
+   1.8,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "sth-cast-story.mp4",
+   263.5,
+   1.7,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ]
+ ],
+ "render_lane": "server",
+ "name": "stranger-than-heaven-japan-commercials-direct",
+ "story": "2027-01-01-stranger-than-heaven-japan-tv-commercials",
+ "label": "جديد",
+ "chip": "جديد",
+ "certainty": "reported",
+ "kind_news": "news",
+ "story_class": "news",
+ "headline": "إعلانات Stranger Than Heaven\nقبل صدورها",
+ "source": "المصدر: Flamelitt",
+ "date": "2027-01-01",
+ "lines": [
+  [
+   0,
+   6,
+   [
+    [
+     "نشر استوديو RGG ثلاثة إعلانات قصيرة باليابانية.\nيروي أحدها الممثل Dean Fujioka.\nوتصدر اللعبة يوم 15 يناير 2027.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ]
+ ],
+ "spoken": "نشر استوديو RGG ثلاثة إعلانات قصيرة باليابانية. يروي أحدها الممثل Dean Fujioka. وتصدر اللعبة يوم 15 يناير 2027.",
+ "credits": [
+  [
+   0,
+   6,
+   "المصدر: Flamelitt · اللقطات من عرض سابق",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "hook": "إعلانات Stranger Than Heaven\nقبل صدورها",
+ "opener_hook": "إعلانات Stranger Than Heaven\nقبل صدورها",
+ "hook_first": {
+  "block": "ثلاثة إعلانات يابانية\nقبل 15 يناير",
+  "line": "لعبة Stranger Than Heaven"
+ },
+ "decision_log": {
+  "new": "three 15-second Japanese TV commercials, two weeks before the 15 January release",
+  "cover": "(d) the commercials' own files cannot be fetched: the lead, whole face, a frame of the official Cast & Story trailer on Steam; the date and the commercials are named on it",
+  "footage": "older official Steam trailer, labelled on screen as an earlier trailer"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: Flamelitt, 1 Jan",
+  "not already posted (ledger find)": "yes: quick post only",
+  "angle before lines": "yes: commercials two weeks before release",
+  "footage first, official": "yes: official Steam trailer",
+  "credit on every clip": "yes",
+  "sound": "yes: our bed",
+  "release verbs and house rules": "yes",
+  "names match names-ar": "yes",
+  "picture matches the lines": "yes: the game's own footage, labelled as an earlier trailer"
+ },
+ "texts": {
+  "instagram": "جديد: نشر استوديو RGG ثلاثة إعلانات قصيرة باليابانية للعبة STRANGER THAN HEAVEN، مدة كل منها 15 ثانية، بحسب Flamelitt.\n\nويروي أحدها الممثل دين فوجيوكا (Dean Fujioka)، الذي يؤدي في اللعبة شخصية Yu Shinjo. وتصدر اللعبة يوم 15 يناير 2027 على PS5 وXbox Series X|S وSteam.\n\nالمصدر: Flamelitt\n\n#ألعاب #أخبار_الألعاب #StrangerThanHeaven #RGGStudio",
+  "x": "جديد: نشر استوديو RGG ثلاثة إعلانات قصيرة باليابانية للعبة STRANGER THAN HEAVEN، التي تصدر يوم 15 يناير 2027 على PS5 وXbox Series X|S وSteam.",
+  "threads": "جديد: نشر استوديو RGG ثلاثة إعلانات قصيرة باليابانية للعبة STRANGER THAN HEAVEN، التي تصدر يوم 15 يناير 2027 على PS5 وXbox Series X|S وSteam.\n\nالمصدر: Flamelitt\nhttps://flamelitt.com/articles/stranger-than-heaven-game-cm-dean-fujioka/",
+  "reel_x": "جديد: نشر استوديو RGG ثلاثة إعلانات قصيرة باليابانية للعبة STRANGER THAN HEAVEN، التي تصدر يوم 15 يناير 2027 على PS5 وXbox Series X|S وSteam.",
+  "reel_threads": "جديد: نشر استوديو RGG ثلاثة إعلانات قصيرة باليابانية للعبة STRANGER THAN HEAVEN، التي تصدر يوم 15 يناير 2027 على PS5 وXbox Series X|S وSteam.\n\nالمصدر: Flamelitt\nhttps://flamelitt.com/articles/stranger-than-heaven-game-cm-dean-fujioka/"
+ },
+ "bed_reason": "Steam Cast & Story Reveal trailer (app 4260840) checked: a spoken cast presentation; our short cuts would chop its speech mid-sentence, so our bed",
+ "out": "cards/2027-01/stranger-than-heaven-japan-commercials-direct-reel.mp4",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2027-01-01T08:26:17Z",
+   "what": "cover hook: no complete short form; the plain headline is the hook"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2027-01-01T08:26:17Z",
+   "what": "cover hook: no complete short form; the plain headline is the hook",
+   "station": "text_fit"
+  }
+ ],
+ "names_to_review": [
+  "Dean Fujioka"
+ ],
+ "subject_person": false,
+ "angle": {
+  "why_now": "نشر الاستوديو الإعلانات مع أول أيام العام، قبل أسبوعين من موعد إصدار اللعبة في 15 يناير",
+  "what_it_means_here": "يعرّف الإعلان بممثلي اللعبة وعصورها لمن ينتظرها، ولم يُذكر أي محتوى أو موعد جديد غير المعلن"
+ }
+}

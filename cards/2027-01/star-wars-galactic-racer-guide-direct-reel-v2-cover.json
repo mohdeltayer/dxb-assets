@@ -1,0 +1,23 @@
+{
+ "name": "star-wars-galactic-racer-guide-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: swgr-cover-shade.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: swgr-cover-shade.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face, the head is cut at the top, printed text (54.6% of the tile), printed text cut by the edge",
+  "cover_fallback": "hook-first, best available"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; hook-first: named picture named by the job: swgr-cover-shade.jpg; perhaps a face, the head is cut at the top, printed text (54.6% of the tile), printed text cut by the edge"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 28.07 s (was 28.07 s, old cover 2.53 s)"
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "story": "2026-12-31-pragmata-cho-yonghee-diana-real-person",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-31T11:15:46Z",
+   "by": "af376c9edbd663b3c",
+   "hash_read": "2ed0470689fd833dfd1c4f6b7ba785d93e9ca64d34b46081cc85053e8cb3817c",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "كنت سأتقبّل Diana",
+     "why": "The source is conditional: he would accept such an entity if it ever happened in real life. Without the condition, «كنت سأتقبّل» reads as 'I was going to accept Diana' or 'I would have accepted her', as if something stopped him. The viewer is not told it is about a real-life Diana."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "كنت سأتقبّل Diana",
+     "why": "Same as opener_hook: the real-life condition is missing, so the tense suggests an acceptance that did not happen."
+    },
+    {
+     "kind": "meaning",
+     "field": "line3",
+     "text": "إن شعوره تجاهها كان\nسيهمّه أكثر من طبيعتها",
+     "why": "The source says this about a hypothetical: if such an entity existed in real life and felt that close to a person. Neither the lines nor the spoken text state that condition, so «كان سيهمّه» hangs without it and reads as being about the game's character or the team's debate."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "ويقول إن شعوره تجاهها كان سيهمّه أكثر من طبيعتها",
+     "why": "Same as line3: the 'if it existed in real life' condition is missing from the whole spoken text."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ],
+ "event": "interview"
+}

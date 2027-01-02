@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-31-ff7-remake-earlier-version-nomura-interview",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-31T01:12:48Z",
+   "by": "a8dfdbba5e8363699",
+   "hash_read": "57c25c788d3bdf37f151d8fa479361e0fee8316a405179cbb6abd55647d7b070",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T01:25:42Z",
+   "by": "agent-ac203275",
+   "hash_read": "5b03926600d8f66bb81bb5e2b7a93dd81c364da8b381d7e19dcd2c96cb3e9f20",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T01:30:05Z",
+   "by": "agent-a8b19306",
+   "hash_read": "86dbac92103cec106e8feade3e503f5fc0cef7deed2f5cb044ad697b30c55b49",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "line1",
+     "text": "يقول تيتسويا نومورا إن المشروع\nالحالي سبقته نسخة أقدم منه.",
+     "why": "the first line repeats the headline (نسخة أقدم مشروع): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T01:30:52Z",
+   "by": "agent-a50a4f62",
+   "hash_read": "6687012c0728a3d4269e099263cc3fbf29d716e784f61211ae07a1c733b4549a",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-6687012c0728",
+  "hash": "6687012c0728a3d4269e099263cc3fbf29d716e784f61211ae07a1c733b4549a",
+  "at": "2026-12-31T01:30:52Z",
+  "by": "agent-a50a4f62",
+  "round": 4
+ }
+}

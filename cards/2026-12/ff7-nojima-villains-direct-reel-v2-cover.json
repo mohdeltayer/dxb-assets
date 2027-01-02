@@ -1,0 +1,22 @@
+{
+ "name": "ff7-nojima-villains-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: ff7-seph-fire.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/c34684683519543a81d647cc2b057fbbd54a5649/live/2026-12-29/ff7-seph-fire.jpg",
+  "cover_rule4": "hook-first checks: dark (46)"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/c34684683519543a81d647cc2b057fbbd54a5649/live/2026-12-29/ff7-seph-fire.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 30.40 s (was 30.40 s, old cover 2.53 s)"
+  }
+ }
+}

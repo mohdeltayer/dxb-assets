@@ -1,0 +1,577 @@
+{
+ "name": "pso2-ngs-new-class-2027-direct",
+ "out": "cards/2026-12/pso2-ngs-new-class-2027-direct-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-29-pso2-new-genesis-2027-roadmap-new-class"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "source smear",
+   "detail": "blocky smear in the source: ps-clip.mp4 4.03 to 4.30 s (peak 22.7)"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 6: 13.57 -> 13.52 s (file 14.80 s)"
+  },
+  {
+   "stage": "look",
+   "detail": "theme spectacle would be the third in a row (gta-vi-uk-christmas-chart-direct-r2, dark-heresy-delayed-feb-25-direct-reel.mp4); pick the next nearest to the game's palette from cold, stylized, playful, emerald, gold (no three in a row, 9 Nov 2026); rendering with theme gold, the one rested longest"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة PSO2 New Genesis\nفئة قتالية جديدة\nفي PSO2 منتصف 2027» -> «لعبة PSO2 New Genesis فئة قتالية جديدة في PSO2»"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة PSO2 New Genesis\nفئة قتالية جديدة\nفي PSO2 منتصف 2027» -> «لعبة PSO2 New Genesis فئة قتالية جديدة في PSO2»"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: 4Gamer · اللقطات من عرض سابق للعبة على Steam» -> «المصدر: 4Gamer / اللقطات: عرض سابق للعبة على Steam» at 40 px"
+  },
+  {
+   "stage": "length",
+   "detail": "length 11.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "ps-clip.mp4 at 11.82 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 8.5,
+ "at": "2026-12-29T16:47:15Z",
+ "findings": [],
+ "notes": [
+  "length 11.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 12.7, \"still_share\": 0.118, \"longest_still\": 1.7, \"cuts_per_10s\": 4.86, \"held_under_text\": 0.021, \"secs\": 14.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "shot_timing",
+   "what": "moved from 0.00 to 5.50 s, the nearest clean start of the same 2.10 s",
+   "before": [
+    "ps-clip.mp4",
+    0,
+    2.1,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ps-clip.mp4",
+    5.5,
+    2.1,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.76 s, the clean part before the scene cut at 3.90 s",
+   "before": [
+    "ps-clip.mp4",
+    2.1,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ps-clip.mp4",
+    2.1,
+    1.76,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "fill",
+   "what": "0.44 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 2",
+   "rule": "shot_timing",
+   "what": "moved from 4.30 to 5.30 s, the nearest clean start of the same 2.30 s",
+   "before": [
+    "ps-clip.mp4",
+    4.3,
+    2.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ps-clip.mp4",
+    5.3,
+    2.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.68 s, the clean part before the scene cut at 8.32 s",
+   "before": [
+    "ps-clip.mp4",
+    6.6,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ps-clip.mp4",
+    6.6,
+    1.68,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 4",
+   "rule": "fill",
+   "what": "lengthened 2.20 to 2.72 s to keep the time shot 3 gave up",
+   "before": 2.2,
+   "after": 2.72
+  },
+  {
+   "where": "shot 6",
+   "rule": "shot_timing",
+   "what": "starts after the scene cut at 13.53 s and keeps 1.18 s",
+   "before": [
+    "ps-clip.mp4",
+    13.0,
+    1.75,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ps-clip.mp4",
+    13.57,
+    1.18,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "fill",
+   "what": "lengthened 2.00 to 2.57 s to keep the time shot 6 gave up",
+   "before": 2.0,
+   "after": 2.57
+  }
+ ],
+ "job_sha": "baea5bca5cc6ae4f64c8b9601e7f01f513683524",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/pso2-ngs-new-class-2027-direct-reel-look-1.jpg",
+  "cards/2026-12/pso2-ngs-new-class-2027-direct-reel-look-2.jpg",
+  "cards/2026-12/pso2-ngs-new-class-2027-direct-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_light (an update story over older footage: our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/pso2-ngs-new-class-2027-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.1,
+  "fetch": 0.07,
+  "shots": 1.35,
+  "checks": 2.11,
+  "render": 2.78,
+  "after": 0.62,
+  "upload": 0.07,
+  "job": 6.93
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "name": "pso2-ngs-new-class-2027-direct",
+  "story": "2026-12-29-pso2-new-genesis-2027-roadmap-new-class",
+  "game": "Phantasy Star Online 2 New Genesis",
+  "game_short": "PSO2 New Genesis",
+  "game_key": "phantasy star online ii new genesis",
+  "game_aliases": [
+   "Phantasy Star Online 2 New Genesis",
+   "PSO2 New Genesis",
+   "PSO2 NGS",
+   "PSO2"
+  ],
+  "genre": [
+   "mmo",
+   "rpg"
+  ],
+  "label": "تحديث",
+  "chip": "تحديث",
+  "certainty": "reported",
+  "kind_news": "update",
+  "headline": "لعبة PSO2 New Genesis\nفئة قتالية جديدة\nفي PSO2 منتصف 2027",
+  "source": "المصدر: 4Gamer",
+  "date": "2026-12-29",
+  "game_footage": false,
+  "out": "cards/2026-12/pso2-ngs-new-class-2027-direct-reel.mp4",
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-29T16:40:11Z"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-28T15:37:23Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-29T16:40:13Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-28T15:37:21Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-28T15:37:23Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-28T15:37:24Z",
+    "station": "assets"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-29T16:25:03Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-29T16:40:11Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-29T16:40:13Z",
+    "station": "assets"
+   }
+  ],
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "ps-clip.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "ps-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 1.1
+  },
+  "subject_person": false,
+  "person_photo": "none",
+  "footage_source": "https://store.steampowered.com/app/1056640/",
+  "footage": [
+   {
+    "file": "ps-clip.mp4",
+    "repo": "live/2026-12-29/ps-clip.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/47854b93ae495ec4bbe343646939ebf963130b13/live/2026-12-29/ps-clip.mp4",
+    "seconds": 14.8,
+    "start": 0,
+    "own_trailer": true,
+    "note": "gameplay from SEGA's EX Style trailer on Steam (older footage)",
+    "game": "Phantasy Star Online 2 New Genesis",
+    "exact_game_ok": true
+   },
+   {
+    "file": "ps-cover.jpg",
+    "repo": "live/2026-12-29/ps-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/47854b93ae495ec4bbe343646939ebf963130b13/live/2026-12-29/ps-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "(d) a frame of SEGA's own trailer: a character, face in frame; the new class has no art yet",
+    "game": "Phantasy Star Online 2 New Genesis",
+    "exact_game_ok": true
+   }
+  ],
+  "shots": [
+   [
+    "ps-clip.mp4",
+    5.5,
+    2.1,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ps-clip.mp4",
+    2.1,
+    1.76,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ps-clip.mp4",
+    5.3,
+    2.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ps-clip.mp4",
+    6.6,
+    1.68,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ps-clip.mp4",
+    8.8,
+    2.72,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ps-clip.mp4",
+    11.0,
+    2.57,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ps-clip.mp4",
+    13.57,
+    1.18,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    3,
+    [
+     [
+      "تصل الفئة الجديدة بين يونيو ويوليو 2027،\nوفق خارطة طريق اللعبة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    6,
+    [
+     [
+      "وهي أول فئة قتالية جديدة\nمنذ أربع سنوات.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "spoken": "تصل الفئة الجديدة بين يونيو ويوليو 2027، وفق خارطة طريق اللعبة. وهي أول فئة قتالية جديدة منذ أربع سنوات.",
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: 4Gamer · اللقطات من عرض سابق للعبة على Steam",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "ps-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "ps-cover.jpg",
+    0
+   ]
+  ],
+  "hook": "فئة قتالية جديدة\nفي PSO2 NGS",
+  "hook_short": "فئة قتالية جديدة\nفي PSO2 NGS",
+  "opener_hook": "فئة قتالية جديدة\nفي PSO2 NGS",
+  "hook_first": {
+   "block": "فئة جديدة\nبعد 4 سنوات",
+   "line": "لعبة PSO2 New Genesis"
+  },
+  "bed_reason": "an update story over older footage: our bed",
+  "decision_log": {
+   "new": "a new combat class in June-July 2027, the first in four years",
+   "cover": "(d) a frame of SEGA's EX Style trailer on Steam; no art of the new class exists, and the store key art is too revealing for our audience"
+  },
+  "texts": {
+   "instagram": "تحديث: تحصل لعبة Phantasy Star Online 2 New Genesis على فئة قتالية جديدة بين يونيو ويوليو 2027، وهي الأولى منذ أربع سنوات، وفق خارطة طريق اللعبة.\n\nالمصدر: 4Gamer\n\n#ألعاب #أخبار_الألعاب #PSO2NGS #PhantasyStar",
+   "reel_x": "تحديث: هل ما زلتم تلعبون PSO2 New Genesis؟ خارطة طريقها تضع فئة قتالية جديدة بين يونيو ويوليو 2027، وهي الأولى منذ أربع سنوات. واللقطات من عرض سابق.",
+   "reel_threads": "تحديث: هل ما زلتم تلعبون PSO2 New Genesis؟ خارطة طريقها تضع فئة قتالية جديدة بين يونيو ويوليو 2027، وهي الأولى منذ أربع سنوات. واللقطات من عرض سابق.\n\nالمصدر: 4Gamer"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: 4Gamer, 28 Dec",
+   "not already posted (ledger find)": "yes: quick post only, no Reel in Buffer",
+   "angle before lines": "yes: the new date",
+   "footage first, official": "yes: Owlcat's trailer on Steam",
+   "credit on every clip": "yes",
+   "sound": "yes: our bed",
+   "release verbs and house rules": "yes: no em dash, Western digits",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes: the game",
+   "no graphic content in any shot": "yes: stylised combat, no blood, frames viewed"
+  },
+  "jingle": "rec_light",
+  "sound": "rec_light"
+ }
+}

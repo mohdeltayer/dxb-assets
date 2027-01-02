@@ -1,0 +1,99 @@
+{
+ "story": "2026-12-29-gta-vi-65-million-alinea-estimate",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T20:12:35Z",
+   "by": "ac18c86dc81073481",
+   "hash_read": "556f5c22d4a9812f247d0cb4b1d06cb3638c1faa27f18f212737c224cbc9142a",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T21:21:25Z",
+   "by": "ada50b2901bb21e1c",
+   "hash_read": "bb81544479f5164ecd1250f03e932be7fcc5cb9d23c82c4a7e1443d45dc4df6b",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "نسخة من GTA VI بحسب تقدير",
+     "why": "Read with the block it gives «نحو 65.4 مليون نسخة من GTA VI بحسب تقدير», a noun phrase with no predicate, not a complete sentence. Nothing says the copies were sold, so a viewer could read it as copies shipped or produced. The two opening texts need to say these are sales."
+    },
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "تقدّر شركة Alinea أن إيراداتها",
+     "why": "The only feminine noun before «ـها» is «شركة Alinea», so the sentence reads as Alinea estimating that its own revenue was 5.7 billion dollars. The game is not named in line1, and line2 «وباعت» and line3 «مبيعاتها» carry the same wrong antecedent. The game needs to be named here."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "تقدّر شركة Alinea أن إيراداتها بلغت 5.7 مليار دولار",
+     "why": "The voice-over never names GTA VI. Heard on its own, the revenue, the copies sold and the 26 December sales all attach to Alinea. Fix together with line1."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T21:22:14Z",
+   "by": "a720f0be0252eea6f",
+   "hash_read": "38fbfabc00d97538d008d99f8c355e8e3c8b2dc75de16fac028c0a496b413274",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "نحو 65.4 مليون\nمبيعات GTA VI",
+     "to": "مبيعات GTA VI\nنحو 65.4 مليون نسخة"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "hook",
+     "text": "نحو 65.4 مليون\nمبيعات GTA VI",
+     "why": "«مليون مبيعات» تركيب غير سليم: تمييز «مليون» يجب أن يكون اسمًا مفردًا معدودًا، و«مبيعات» ليست وحدة عدّ. الوحدة (نسخة) غائبة فلا يعرف القارئ 65.4 مليون ماذا، وقد تُقرأ دولارات. العبارة على الشاشة ليست جملة تامة سليمة. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "مبيعات GTA VI\nنحو 65.4 مليون نسخة"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_short",
+     "text": "نحو 65.4 مليون\nمبيعات GTA VI",
+     "why": "«مليون مبيعات» تركيب غير سليم: تمييز «مليون» يجب أن يكون اسمًا مفردًا معدودًا، و«مبيعات» ليست وحدة عدّ. الوحدة (نسخة) غائبة فلا يعرف القارئ 65.4 مليون ماذا، وقد تُقرأ دولارات. العبارة على الشاشة ليست جملة تامة سليمة. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "مبيعات GTA VI\nنحو 65.4 مليون نسخة"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T21:22:47Z",
+   "by": "aeeafedc03f36ad34",
+   "hash_read": "38fbfabc00d97538d008d99f8c355e8e3c8b2dc75de16fac028c0a496b413274",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T21:23:39Z",
+   "by": "aec2d266c77fe449d",
+   "hash_read": "94a647a2bdff9ce1c88ad16fa4a7ab24fea07b2a7df0f0a0b57fea9a037d7b12",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-94a647a2bdff",
+  "hash": "94a647a2bdff9ce1c88ad16fa4a7ab24fea07b2a7df0f0a0b57fea9a037d7b12",
+  "at": "2026-12-29T21:23:39Z",
+  "by": "aec2d266c77fe449d",
+  "round": 5
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "name": "slitterhead-switch-2-rating-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: sl-cover2.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b1f868742b5871e12b76405b39cfbb03a444959a/live/2026-12-31/sl-cover2.jpg",
+  "cover_rule4": "hook-first checks: a face cut by the edge, a character (33% in the tile)"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b1f868742b5871e12b76405b39cfbb03a444959a/live/2026-12-31/sl-cover2.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 20.63 s (was 20.67 s, old cover 2.57 s)"
+  }
+ }
+}

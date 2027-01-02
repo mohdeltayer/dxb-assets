@@ -1,0 +1,113 @@
+{
+ "story": "2026-12-28-final-fantasy-vii-remake-series-recap-video",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-28T21:13:23Z",
+   "by": "copy-reader-2113-final-fa",
+   "hash_read": "add7754ef67ae97dc4c1b8063cf534f1e9cc87977dab8bdc5a785f9c61bdc3d7",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "post_x",
+     "text": "نشرت القناة الرسمية لسلسلة FINAL FANTASY",
+     "why": "المصدر ينسب الفيديو إلى Square Enix (سكوير اينكس تشاركنا) ولا يذكر قناة رسمية لسلسلة FINAL FANTASY ولا أنها هي التي نشرته."
+    },
+    {
+     "kind": "attribution",
+     "field": "post_threads",
+     "text": "نشرت القناة الرسمية لسلسلة FINAL FANTASY",
+     "why": "المصدر ينسب الفيديو إلى Square Enix ولا يذكر أي قناة رسمية."
+    },
+    {
+     "kind": "attribution",
+     "field": "post_quick_x",
+     "text": "نشرت القناة الرسمية لسلسلة FINAL FANTASY",
+     "why": "المصدر ينسب الفيديو إلى Square Enix ولا يذكر أي قناة رسمية."
+    },
+    {
+     "kind": "attribution",
+     "field": "post_quick_threads",
+     "text": "نشرت القناة الرسمية لسلسلة FINAL FANTASY",
+     "why": "المصدر ينسب الفيديو إلى Square Enix ولا يذكر أي قناة رسمية."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T21:14:11Z",
+   "by": "copy-reader2-2114-ff7",
+   "hash_read": "bdaa3f670fe7a928da09e0d7bf547dfae153eb1167da3a5cc3b631022d5818d2",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-28T21:19:40Z",
+   "by": "copy-reader3-2119-ff7",
+   "hash_read": "e3445e2a7c3ed88696fd7366b652aadf8a6599f49e860f8a9e22b0a33ccaf6a3",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-28T22:25:19Z",
+   "by": "aeac1fb2501b1a3a4",
+   "hash_read": "63eede2b88021016650a6efd4726e0dee6dadf45be52ccd9488dbd2ab217c35b",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "ملخص الثلاثية",
+     "why": "The hook-first block and line together (ملخص الثلاثية / قبل Revelation يوم 8 أبريل) never name FINAL FANTASY VII. 'Revelation' alone does not tell a viewer which game this is, and these two texts are read before anything else. opener_hook, hook and hook_short have the same wording."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T22:25:45Z",
+   "by": "aa8168d3c848f79bf",
+   "hash_read": "9146c75b5c788eb80885b81c653c165079d747f73d6ae7dbe7e843d36f29c189",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "ملخص ثلاثية FF7",
+     "why": "«ملخص» tells the viewer the video is a recap that summarises the trilogy. The source only says it showcases or presents it (استعراض), as the headline correctly does."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "ملخص ثلاثية FF7",
+     "why": "Same as hook_first_block: a recap is claimed where the source says استعراض."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "ملخص ثلاثية FF7",
+     "why": "Same as hook_first_block."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "ملخص ثلاثية FF7",
+     "why": "Same as hook_first_block."
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "other",
+ "held": {
+  "at": "2026-12-28T22:25:45Z",
+  "reason": "meaning: ملخص ثلاثية FF7 («ملخص» tells the viewer the video is a recap that summarises the trilogy. The source only says it showcases or presents it (استعراض), as the headline correctly does.); meaning: ملخص ثلاثية FF7 (Same as hook_first_block: a recap is claimed where the source says استعراض.); meaning: ملخص ثلاثية FF7 (Same as hook_first_block.); meaning: ملخص ثلاثية FF7 (Same as hook_first_block.)"
+ }
+}

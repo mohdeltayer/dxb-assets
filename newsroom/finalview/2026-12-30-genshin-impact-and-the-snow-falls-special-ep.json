@@ -1,0 +1,106 @@
+{
+ "story": "2026-12-30-genshin-impact-and-the-snow-falls-special-ep",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T06:16:37Z",
+   "by": "a9a92e4d34b69a436",
+   "file": "cards/2026-12/genshin-snow-falls-special-ep-direct-reel-v3.mp4",
+   "sha": "f8d1fadd8c12fb96aa12b3e78890119096668cf1a83cbf9e628745f9445bd1bc",
+   "cap_hash": "a25a612990d067383b93326cf190a99657482a0709eea8d655d780e5e4a10e36",
+   "believes": [
+    "HoYoverse officially released a special live-action music video for Genshin Impact called And the Snow Falls",
+    "Actress Marina Alexandrova performs in it",
+    "From the captions: polnalyubvi sings, HOYO-MiX produced it, and code TSARITSA expires 30 January 2027 at 8:00 pm Dubai time"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 18s-100s",
+     "text": "Russian and Chinese lyric subtitles burned into the official footage",
+     "why": "They are very small at phone size and have no Arabic translation. They are part of the source video and carry none of the news.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3s-129s",
+     "text": "مارينا ألكساندروفا في Genshin Impact",
+     "why": "Alone, the running headline could read as the actress joining the game (a character or voice role). The source says she performs in a special EP/MV. The cover (مقطع ... بأداء) and all captions make this clear."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T07:03:06Z",
+   "by": "af0a102de325cf081",
+   "file": "cards/2026-12/genshin-snow-falls-special-ep-clean-direct-reel.mp4",
+   "sha": "519fa1179527c7cd7bcc19ecf00c683d98a0490e373b8b27493b8f8ef5715624",
+   "cap_hash": "a25a612990d067383b93326cf190a99657482a0709eea8d655d780e5e4a10e36",
+   "believes": [
+    "هويوفيرس نشرت رسميًا مقطعًا خاصًا للعبة Genshin Impact تؤديه الممثلة مارينا ألكساندروفا",
+    "اللقطات الحية (امرأة بأزياء تاريخية في قصر) هي من هذا المقطع",
+    "من يقرأ الوصف: المقطع بعنوان And the Snow Falls، والأغنية بصوت polnalyubvi وإنتاج HOYO-MiX، ومعه رمز TSARITSA صالح حتى 30 يناير 2027 الساعة 8 مساءً بتوقيت دبي"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-33.0s",
+     "text": "مارينا ألكساندروفا في Genshin Impact",
+     "why": "The persistent headline does not say it is a special video, so someone skipping the cover could think she joins the game itself. The cover («مقطع ... بأداء») and the captions make it clear."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Almost entirely black video panel with a faint object at the left",
+     "why": "Looks like a dark moment or transition in the source video. Headline, chip and source line remain visible, so the frame is not broken."
+    }
+   ],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T07:20:46Z",
+   "by": "aaa44af6489f2732a",
+   "file": "cards/2026-12/genshin-snow-falls-special-ep-clean-direct-reel-v1.mp4",
+   "sha": "a94fb745a72b446bc178113f1b4d927d2ab86800fd6cb5f11a476fea0a2b0871",
+   "cap_hash": "a25a612990d067383b93326cf190a99657482a0709eea8d655d780e5e4a10e36",
+   "believes": [
+    "HoYoverse officially released a special video for Genshin Impact, performed by actress Marina Alexandrova.",
+    "The footage shown, a live-action period drama scene with snow, is from that official video.",
+    "From the captions: the song is sung by polnalyubvi, produced by HOYO-MiX, and a redemption code TSARITSA is valid until 30 January 2027 8:00 PM Dubai time."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "مارينا ألكساندروفا في Genshin Impact",
+     "why": "The persistent headline does not say it is a special video, so alone it could suggest an in-game role; the cover (مقطع) and the captions say it is a video."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "almost black picture",
+     "why": "It reads as the video's own fade between scenes; the headline, chip and source stay on screen."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-a94fb745a7-a25a61",
+  "sha": "a94fb745a72b446bc178113f1b4d927d2ab86800fd6cb5f11a476fea0a2b0871",
+  "cap_hash": "a25a612990d067383b93326cf190a99657482a0709eea8d655d780e5e4a10e36",
+  "file": "cards/2026-12/genshin-snow-falls-special-ep-clean-direct-reel-v1.mp4",
+  "at": "2026-12-30T07:20:46Z",
+  "by": "aaa44af6489f2732a"
+ }
+}

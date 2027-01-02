@@ -1,0 +1,85 @@
+{
+ "name": "server-lock-test-b-20261231",
+ "out": "cards/test/server-lock-test-b-20261231-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "inside the file",
+   "detail": "shot 3: 10.3 -> 9.65 s (file 13.10 s)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «المصدر: متجر Steam · اللقطات من عرض اللعبة الرسمي» -> «المصدر: متجر Steam · اللقطات: عرض اللعبة الرسمي» at 40 px"
+  },
+  {
+   "stage": "length",
+   "detail": "length 11.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "c",
+   "why": "no official still or key art with motion listed for this game; next step"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "none",
+   "why": "no step passed (opener 0.0 s was used by wind-courier-jan-20-direct at 0.0 s within 14 days); the hook stays"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 4.0,
+ "at": "2026-12-31T07:00:42Z",
+ "findings": [],
+ "notes": [
+  "length 11.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 15.5, \"still_share\": 0.111, \"longest_still\": 1.5, \"cuts_per_10s\": 2.08, \"held_under_text\": 0.118, \"secs\": 14.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "66fcd356cfde7f386680bc4ddb2845b18603b94f",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/test/server-lock-test-b-20261231-look-1.jpg",
+  "cards/test/server-lock-test-b-20261231-look-2.jpg",
+  "cards/test/server-lock-test-b-20261231-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_launch (a date story over the game's own gameplay: our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/server-lock-test-b-20261231.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.1,
+  "fetch": 0.04,
+  "shots": 0.13,
+  "checks": 0.47,
+  "render": 1.95,
+  "after": 0.37,
+  "upload": 0.07,
+  "job": 2.97
+ }
+}

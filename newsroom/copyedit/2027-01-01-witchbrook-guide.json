@@ -1,0 +1,80 @@
+{
+ "story": "2027-01-01-witchbrook-guide",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T14:21:39Z",
+   "by": "a0207b8583443d495",
+   "hash_read": "e2e3108b64d2b7e0ace79c3728ffb5943436b56c0da3c453defe72df1a931bbf",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "line3",
+     "text": "من دون العربية",
+     "why": "The provided source text has no supported-languages list, so the absence of Arabic cannot be checked against it. Attach the Steam language table to the source or drop the claim."
+    },
+    {
+     "kind": "unsupported",
+     "field": "spoken",
+     "text": "من دون العربية",
+     "why": "Same as line3: no language information in the source."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "ولا تذكر صفحتها العربية بين لغاتها",
+     "why": "The source text lists no languages at all, so this statement about the page's language list is not supported by what was provided."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T14:22:17Z",
+   "by": "aa5afb1193a741022",
+   "hash_read": "2e37ba6163c59bf8dcfad057f61f9d9bf91d5a791ce76ce0efeed3c400d5af85",
+   "claims": 11,
+   "mechanical_fixed": [
+    {
+     "field": "line3",
+     "from": "من دون العربية",
+     "to": "ولا تدعم العربية"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "من دون العربية",
+     "why": "الخطأ نفسه الوارد في line3، وهو أوضح عند السماع. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ولا تدعم العربية"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T14:22:56Z",
+   "by": "a4a21292f666f7610",
+   "hash_read": "66bb5b81500fdca8d9495c2e3f41ee733a8a239c15081e3640a6345acb5b9888",
+   "claims": 11,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "ولا تذكر صفحتها العربية بين لغاتها",
+     "to": "ولا ترد العربية بين اللغات المذكورة في صفحتها"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-66bb5b81500f",
+  "hash": "66bb5b81500fdca8d9495c2e3f41ee733a8a239c15081e3640a6345acb5b9888",
+  "at": "2027-01-01T14:22:56Z",
+  "by": "a4a21292f666f7610",
+  "round": 3
+ }
+}

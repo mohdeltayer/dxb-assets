@@ -1,0 +1,108 @@
+{
+ "story": "2026-12-31-ai-limit-second-story-dlc-ce-asia",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-31T05:40:52Z",
+   "by": "final-viewer-sonnet-0542",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/9aea8286-b787-54cb-a688-cebde6a0c16b/scratchpad/ail/reel-v2.mp4",
+   "sha": "76725b6e5074227ed696bbf51fb5c96dddb691656ac000a970b2ff4430f0a7ee",
+   "cap_hash": "8eed345c49c43efd4744db4b5a4a7f4ae581e7cd7c2fc875a9c3620b37836b0d",
+   "believes": [
+    "A second story expansion for AI LIMIT is on the way, reported by GameSpark (not presented as a confirmed release).",
+    "It continues the base game's story and adds maps, enemies, characters and weapons.",
+    "The publisher CE-Asia has not given a date for it.",
+    "Details of a free update are expected around February 2027.",
+    "The footage is from the base game, not from the new expansion."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 8.0s, 15.5s, 18.0s",
+     "text": "First line of the two-line subtitle",
+     "why": "It sits tight against the bottom edge of the footage. It stays readable.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "x",
+     "text": "تحديث مجاني تُكشف تفاصيله نحو فبراير 2027",
+     "why": "The source says the details are expected (見込み) around February. «نحو» softens it, but the wording is firmer than the Reel's «تُنتظر» and Instagram's «يُتوقع»."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "threads",
+     "text": "تحديث مجاني تُكشف تفاصيله نحو فبراير 2027",
+     "why": "Same as X."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لقصة AI LIMIT",
+     "why": "Light grey thin line over a light and mid-grey area has low contrast. It is still readable, and the logo below also names the game."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T05:50:48Z",
+   "by": "final-viewer-sonnet-0552",
+   "file": "cards/2026-12/ai-limit-second-story-dlc-direct-reel-v3.mp4",
+   "sha": "9951b8dcd5ee6f8c0c5d3fcfd8ee69d04641efbae2f2187185c87e7ff84b6df8",
+   "cap_hash": "8eed345c49c43efd4744db4b5a4a7f4ae581e7cd7c2fc875a9c3620b37836b0d",
+   "believes": [
+    "تقرير يقول إن لعبة AI LIMIT ستحصل على توسعة قصصية ثانية تكمل قصة اللعبة.",
+    "التوسعة تضيف خرائط وأعداء وأسلحة جديدة (والكابشن يذكر شخصيات أيضًا).",
+    "لم يُحدد ناشر اللعبة موعدًا للتوسعة.",
+    "تفاصيل تحديث مجاني منتظرة نحو فبراير.",
+    "المصدر GameSpark واللقطات من اللعبة الأساسية لا من التوسعة الجديدة."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 15.5s-18.0s",
+     "text": "وتفاصيل تحديث مجاني نحو فبراير.",
+     "why": "The sentence has no verb (e.g. تُكشف), so it reads as clipped. It still conveys that details, not the update itself, come around February."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "x",
+     "text": "تُكشف تفاصيله نحو فبراير 2027 (the same wording is in threads)",
+     "why": "The source says the details are expected (見込み) around February. Instagram keeps this with يُتوقع; X and Threads state it a bit more firmly, though نحو still hedges the timing."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لقصة AI LIMIT",
+     "why": "Thin light-grey text over a mid-grey background has low contrast. It is still legible, and the large game logo below identifies the game."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s-18.0s",
+     "text": "المصدر: GameSpark / اللقطات: اللعبة الأساسية: Sense Games",
+     "why": "The source and footage credit is small and faint on a phone screen, but legible."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-9951b8dcd5-8eed34",
+  "sha": "9951b8dcd5ee6f8c0c5d3fcfd8ee69d04641efbae2f2187185c87e7ff84b6df8",
+  "cap_hash": "8eed345c49c43efd4744db4b5a4a7f4ae581e7cd7c2fc875a9c3620b37836b0d",
+  "file": "cards/2026-12/ai-limit-second-story-dlc-direct-reel-v3.mp4",
+  "at": "2026-12-31T05:50:48Z",
+  "by": "final-viewer-sonnet-0552"
+ }
+}

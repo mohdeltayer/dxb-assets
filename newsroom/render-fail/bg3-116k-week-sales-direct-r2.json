@@ -1,0 +1,22 @@
+{
+ "job": "bg3-116k-week-sales-direct-r2",
+ "at": "2026-12-31T22:32:22Z",
+ "run": "53048637674",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-lbi9jjme/0-2.png'); drift not checked"
+  },
+  {
+   "check": "render",
+   "detail": "scanproxy: scan error: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/framecheck-n8jyef88/0-2.png'"
+  },
+  {
+   "check": "render",
+   "detail": "KeyError: 'out'"
+  }
+ ],
+ "quick_only": false,
+ "reason": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-lbi9jjme/0-2.png'); drift not checked; scanproxy: scan error: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/framecheck-n8jyef88/0-2.png'; KeyError: 'out'"
+}

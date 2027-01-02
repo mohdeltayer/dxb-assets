@@ -1,0 +1,89 @@
+{
+ "name": "crimson-desert-guide-direct-r2",
+ "out": "cards/2027-01/crimson-desert-guide-direct-r2-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: cd-clean.mp4 at 3.6 s: too dark; no clean moment among 1 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 6: 11.2 -> 11.17 s (file 12.97 s)"
+  },
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"في قارة Pywel، يسعى Kliff إلى جمع…\" 3.8s of 3.9s\n  \"تتنقل في عالم مفتوح على الخيل،…\" 3.6s of 4.0s"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "moved to cd-clean.mp4 at 4.81 s (soft or blurred (2.8); soft or blurred (2.9); soft or blurred (3.0); too dark)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "10.1 s of 10.8 s: shot 8 lengthened by 0.79 s"
+  }
+ ],
+ "job_to_pass_min": 10.4,
+ "at": "2027-01-01T23:40:11Z",
+ "findings": [],
+ "notes": [
+  "length 12.9 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 24.7, \"still_share\": 0.209, \"longest_still\": 3.2, \"cuts_per_10s\": 2.61, \"held_under_text\": 0.131, \"secs\": 15.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "9b69334652890d3bed43092a62b54a86e032d6e8",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.55,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.59,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/crimson-desert-guide-direct-r2-reel-look-1.jpg",
+  "cards/2027-01/crimson-desert-guide-direct-r2-reel-look-2.jpg",
+  "cards/2027-01/crimson-desert-guide-direct-r2-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_hard_rock (an explainer over short stretches of the trailer; our music)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/crimson-desert-guide-direct-r2.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.1,
+  "fetch": 0.06,
+  "shots": 3.08,
+  "checks": 1.02,
+  "render": 2.39,
+  "after": 0.59,
+  "upload": 0.05,
+  "job": 7.15
+ }
+}

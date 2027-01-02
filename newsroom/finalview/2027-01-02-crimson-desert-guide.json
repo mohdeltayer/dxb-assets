@@ -1,0 +1,96 @@
+{
+ "story": "2027-01-02-crimson-desert-guide",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2027-01-01T22:53:49Z",
+   "by": "sonnet-viewer-1",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/9c59a69b-28f8-506b-ba7c-0b43276e5725/scratchpad/cg2-reel-v2.mp4",
+   "sha": "7ab7cae3457123393e2e47ff25bb672e83e2e8002fa2aa4363bee3790e5c6c34",
+   "cap_hash": "28e97eb77a7f291e1d6a7bf93f342092ced8b01fbe2bbf5858da152c99a7f623",
+   "believes": [
+    "هذا دليل تعريفي بلعبة Crimson Desert، وهي لعبة عالم مفتوح، وليس خبراً جديداً",
+    "تدور في قارة Pywel، ويسعى Kliff إلى جمع رفاقه من جديد",
+    "يمكن التنقل على الخيل وحتى على ظهر تنين",
+    "نسخة Steam تدعم العربية في الترجمة والواجهة",
+    "اللقطات من عرض نسخة Enhanced"
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "EXPANDED VOICE-OVER & LANGUAGE SUPPORT (the official trailer's own title card)",
+     "why": "A viewer might briefly assume the expanded voice-over includes Arabic. The Reel's later line limits Arabic to subtitles and interface, and the Instagram caption says there is no Arabic voice-over, so the source is not contradicted.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T22:54:58Z",
+   "by": "sonnet-viewer-2",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/9c59a69b-28f8-506b-ba7c-0b43276e5725/scratchpad/cg2-reel-v2.mp4",
+   "sha": "7ab7cae3457123393e2e47ff25bb672e83e2e8002fa2aa4363bee3790e5c6c34",
+   "cap_hash": "28e97eb77a7f291e1d6a7bf93f342092ced8b01fbe2bbf5858da152c99a7f623",
+   "believes": [
+    "This is a guide introducing Crimson Desert, an open-world action-adventure game",
+    "On the continent of Pywel, Kliff sets out to gather their companions again",
+    "The player can travel the open world on horses and even on a dragon",
+    "The Steam version has Arabic subtitles and interface",
+    "The footage comes from the trailer for the Enhanced edition, and the source is Steam"
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "EXPANDED VOICE-OVER & LANGUAGE SUPPORT (trailer card inside the footage)",
+     "why": "An Arabic viewer could briefly connect the English voice-over claim with the cover's Arabic promise and expect Arabic audio. The later on-screen line limits Arabic to subtitles and interface, and the Instagram caption says there is no Arabic voice audio.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T23:20:54Z",
+   "by": "ad533f3af5664042d",
+   "file": "cards/2027-01/crimson-desert-guide-direct-reel-v2.mp4",
+   "sha": "7ab7cae3457123393e2e47ff25bb672e83e2e8002fa2aa4363bee3790e5c6c34",
+   "cap_hash": "28e97eb77a7f291e1d6a7bf93f342092ced8b01fbe2bbf5858da152c99a7f623",
+   "believes": [
+    "This is a guide to Crimson Desert, an open-world game, not a breaking news item.",
+    "The story takes place on the continent of Pywel, where Kliff seeks to reunite his companions.",
+    "Players can travel the open world on horses and even on a dragon.",
+    "The Steam version has Arabic subtitles and interface, with no claim of Arabic voice-over.",
+    "The footage comes from the trailer for the Enhanced version, with Steam as the source."
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "EXPANDED VOICE-OVER & LANGUAGE SUPPORT",
+     "why": "The English trailer card could lead a viewer to think Arabic voice-over was added. The on-screen Arabic text later says subtitles and interface only, and the Instagram caption says there are no Arabic voices.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "عالم مفتوح",
+     "why": "The secondary line is faint grey over the artwork in the 0.4s frame, possibly mid-animation. It can still be read, and the main title is clear."
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "held": {
+  "at": "2027-01-01T23:20:54Z",
+  "reason": "meaning (copy_edit): EXPANDED VOICE-OVER & LANGUAGE SUPPORT"
+ }
+}

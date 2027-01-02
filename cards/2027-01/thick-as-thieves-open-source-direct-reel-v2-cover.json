@@ -1,0 +1,23 @@
+{
+ "name": "thick-as-thieves-open-source-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: tat-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a502d2f069566248f63e52c6253c77ee0af0453c/live/2027-01-01/tat-cover.jpg",
+  "cover_rule4": "hook-first checks: a character (100% in the tile), printed text (8.4% of the tile)",
+  "cover_fallback": "hook-first, best available"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a502d2f069566248f63e52c6253c77ee0af0453c/live/2027-01-01/tat-cover.jpg; a character (100% in the tile), printed text (8.4% of the tile)"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 28.73 s (was 28.73 s, old cover 2.53 s)"
+  }
+ }
+}

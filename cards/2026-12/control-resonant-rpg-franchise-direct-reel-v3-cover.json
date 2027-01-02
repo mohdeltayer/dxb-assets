@@ -1,0 +1,23 @@
+{
+ "name": "control-resonant-rpg-franchise-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: ctlr-cover3.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/417ac151701b80e1f000fa7046d0475ac43e6552/live/2026-12-30/ctlr-cover3.jpg",
+  "cover_rule4": "hook-first checks: whole face, dim (52), the head is cut at the top, the text covers a face",
+  "cover_fallback": "hook-first, best available"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/417ac151701b80e1f000fa7046d0475ac43e6552/live/2026-12-30/ctlr-cover3.jpg; whole face, dim (52), the head is cut at the top, the text covers a face"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 24.23 s (was 24.27 s, old cover 2.57 s)"
+  }
+ }
+}

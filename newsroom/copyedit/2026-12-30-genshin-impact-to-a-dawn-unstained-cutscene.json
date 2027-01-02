@@ -1,0 +1,66 @@
+{
+ "story": "2026-12-30-genshin-impact-to-a-dawn-unstained-cutscene",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T11:26:33Z",
+   "by": "ada4b3bbaef5e22f8",
+   "hash_read": "16e6000fd9c8f4131f9b38a55024f54bd9e3634ac6f790cde9869bba5174c90d",
+   "claims": 9,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "مشهد Dawn Unstained",
+     "to": "مشهد To a Dawn Unstained"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "مشهد To a Dawn Unstained",
+     "why": "too long for the block (about 29 a row, limit 28, two rows at most, each opening on an Arabic word): use the short official name"
+    },
+    {
+     "kind": "spelling",
+     "field": "hook",
+     "text": "مشهد Dawn Unstained",
+     "why": "The cutscene's official title is \"To a Dawn Unstained\". Dropping \"To a\" gives a wrong title, and it differs from the headline and posts. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "مشهد To a Dawn Unstained"
+    },
+    {
+     "kind": "spelling",
+     "field": "hook_short",
+     "text": "مشهد Dawn Unstained",
+     "why": "The cutscene's official title is \"To a Dawn Unstained\". Dropping \"To a\" gives a wrong title, and it differs from the headline and posts. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "مشهد To a Dawn Unstained"
+    },
+    {
+     "kind": "spelling",
+     "field": "hook_first_block",
+     "text": "مشهد Dawn Unstained",
+     "why": "The cutscene's official title is \"To a Dawn Unstained\". Dropping \"To a\" gives a wrong title, and it differs from the headline and posts. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "مشهد To a Dawn Unstained"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T11:26:57Z",
+   "by": "a782074b90c56478c",
+   "hash_read": "d3a2f5ade8c6f66985b8b8cafe41a7b0589dc124bb9dcc7af86d77fa2dc00be6",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-d3a2f5ade8c6",
+  "hash": "d3a2f5ade8c6f66985b8b8cafe41a7b0589dc124bb9dcc7af86d77fa2dc00be6",
+  "at": "2026-12-30T11:26:57Z",
+  "by": "a782074b90c56478c",
+  "round": 2
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "story": "2026-12-29-gta-vi-2026-premium-revenue-estimate",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T16:11:59Z",
+   "by": "sonnet-reader-3",
+   "hash_read": "f1f6287324aaedbddc198d9aebbaad0e4f69ee58cdc19aa0cef97c1bef25bd8d",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T16:14:35Z",
+   "by": "sonnet-reader-6",
+   "hash_read": "f9c3e3a4119148f218f884abc9213cd0733ae3a344e4067d9f0685a88847d228",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T17:26:04Z",
+   "by": "helper-ce-gta-1",
+   "hash_read": "17c76c52f1515b71c0b6e3ffec3759831b381588aa89b2a88aa1111446073155",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تقدّر بيانات GamesIndustry.biz إيرادات GTA VI بنحو 4.84 مليار دولار في 2026.",
+     "why": "the first line repeats the headline (GTA مليار دولار): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T17:26:59Z",
+   "by": "helper-ce-gta-2",
+   "hash_read": "be87822955fc82794423453bcb7473ca5a5e396148439382c00fa1de1c3f3075",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T17:48:30Z",
+   "by": "helper-ce-gta-3",
+   "hash_read": "4e83dec8868eeafe0c8bd91ef19f275786d91114f5a0f9aee2a10ecfe68c6f76",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T18:14:23Z",
+   "by": "helper-ce-gta-4",
+   "hash_read": "3bf2248648c47ac575c231251086b2289572160905383717f7a6f9c2dde15504",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-3bf2248648c4",
+  "hash": "3bf2248648c47ac575c231251086b2289572160905383717f7a6f9c2dde15504",
+  "at": "2026-12-29T18:14:23Z",
+  "by": "helper-ce-gta-4",
+  "round": 6
+ }
+}

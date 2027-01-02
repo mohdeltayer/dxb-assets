@@ -1,0 +1,18 @@
+{
+ "job": "midgardr-delayed-feb-15-direct",
+ "at": "2027-01-01T03:32:06Z",
+ "run": "53082197834",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-ed7z4xum/0-2.png'); drift not checked"
+  },
+  {
+   "check": "render",
+   "detail": "scanproxy: scan error: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/framecheck-jmbuqt7z/0-2.png'"
+  }
+ ],
+ "quick_only": false,
+ "reason": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-ed7z4xum/0-2.png'); drift not checked; scanproxy: scan error: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/framecheck-jmbuqt7z/0-2.png'"
+}

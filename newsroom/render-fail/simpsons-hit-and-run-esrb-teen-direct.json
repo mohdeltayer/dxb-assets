@@ -1,0 +1,29 @@
+{
+ "job": "simpsons-hit-and-run-esrb-teen-direct",
+ "at": "2027-01-01T20:23:30Z",
+ "run": "53194420777",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 2 problems"
+  },
+  {
+   "where": "line 4",
+   "rule": "latin_first",
+   "text": "Series.",
+   "fix": "open the line on an Arabic word («تصدر Warhammer...», not «Warhammer تصدر...»), or rebreak",
+   "check": "text"
+  },
+  {
+   "where": "line 4",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "story line opens on 'Series.', not an Arabic word; rebreak or reword: Series.",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 2 problems; latin_first; story line opens on 'Series.', not an Arabic word; rebreak or reword: Series."
+}

@@ -1,0 +1,18 @@
+{
+ "job": "lego-batman-dark-knight-explainer-direct",
+ "at": "2026-12-29T10:28:18Z",
+ "run": "52500562319",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "softgate: warning: {\"stage\": \"text\", \"detail\": \"text check: error:  KeyError: 'lines'\"}"
+  },
+  {
+   "check": "render",
+   "detail": "KeyError: 'shots'"
+  }
+ ],
+ "quick_only": false,
+ "reason": "softgate: warning: {\"stage\": \"text\", \"detail\": \"text check: error:  KeyError: 'lines'\"}; KeyError: 'shots'"
+}

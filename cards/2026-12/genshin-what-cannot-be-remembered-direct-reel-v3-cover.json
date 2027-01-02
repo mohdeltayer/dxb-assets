@@ -1,0 +1,22 @@
+{
+ "name": "genshin-what-cannot-be-remembered-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: gi-remember-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: gi-remember-cover.jpg",
+  "cover_rule4": "hook-first checks: no subject read"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture named by the job: gi-remember-cover.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 45.40 s (was 45.40 s, old cover 2.53 s)"
+  }
+ }
+}

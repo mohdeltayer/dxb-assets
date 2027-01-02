@@ -1,0 +1,90 @@
+{
+ "story": "2026-12-29-gta-vi-2026-premium-revenue-estimate",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T18:12:24Z",
+   "by": "helper-fv-gta2",
+   "file": "cards/2026-12/gta-vi-2026-revenue-direct-reel-v2.mp4",
+   "sha": "1aa69e30c87f93bee9acbb80c2645b70e4a68133eecae5e1818deca60573aefe",
+   "cap_hash": "dfd055229e8cec496ec47e0f421ecf1fa354170d9678e4251d8f14a52974572a",
+   "believes": [
+    "An estimate, reported by GamesIndustry.biz via Tech4Gamers, puts GTA VI revenue at about $4.84 billion",
+    "That is close to one sixth of paid AAA game revenue",
+    "Paid AAA games made $30.8 billion in 2026",
+    "EA Sports FC 27 came second with $737 million"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«نحو 4.84 مليار» in the highlight box, then «دولار تقدير لإيرادات GTA VI» on the line below",
+     "why": "The phrase runs on from the box to the next line, so the currency word is cut off from its number and the second line reads awkwardly. Both lines are on the same screen and remain legible."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-10.5s",
+     "text": "«إيرادات ألعاب AAA المدفوعة» and «وبلغت إيرادات هذه الفئة 30.8 مليار دولار في 2026»",
+     "why": "The on-screen text does not say the figures cover PC and consoles only, and the headline figure of 4.84 billion carries no year of its own. The captions state both, and 2026 appears on the second screen."
+    }
+   ],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T18:30:21Z",
+   "by": "helper-fv-gta3",
+   "file": "cards/2026-12/gta-vi-2026-revenue-direct-reel-v3.mp4",
+   "sha": "57dc9f7ab08435c2e75f9302122ccb8d6e1ddef51477e0af63f086d156263f44",
+   "cap_hash": "b6391f798d4e1dd3ab70643c42e1c122779003384ee96d1ca2b146ad7042652c",
+   "believes": [
+    "GTA VI made an estimated 4.84 billion dollars (the on-screen 2026 line makes clear from about 8s that this is for 2026).",
+    "That is close to a sixth of paid-game revenue, a segment that reached 30.8 billion dollars in 2026.",
+    "EA Sports FC 27 came second with 737 million dollars.",
+    "The figures are GamesIndustry.biz data reported via Tech4Gamers, not a Rockstar confirmation."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-5.5s",
+     "text": "تمثل حصة اللعبة ما يقارب سدس إيرادات الألعاب المدفوعة",
+     "why": "The screen text leaves out that the segment is PC and consoles only, so it could be read as including mobile. The captions state PC and consoles."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover and frame 3.0s-5.5s",
+     "text": "تقدير لإيرادات GTA VI: نحو 4.84 مليار دولار",
+     "why": "The year 2026 does not appear until the 8.0s screen, so until then the figure could be read as lifetime revenue."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 8.0s-10.5s",
+     "text": "وبلغت إيرادات هذه الفئة 30.8 مليار دولار في 2026.",
+     "why": "The sentence carries over from the previous screen: it opens with «و» and «هذه الفئة» points back to «الألعاب المدفوعة», so it does not stand alone. The 13.0s-15.5s screen also opens with «و» but is understandable by itself."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "دولار تقدير لإيرادات GTA VI",
+     "why": "The thin grey subline has low contrast over the art but is still readable. The phrase «4.84 مليار دولار» is also split between the amber box and this line."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-57dc9f7ab0-b6391f",
+  "sha": "57dc9f7ab08435c2e75f9302122ccb8d6e1ddef51477e0af63f086d156263f44",
+  "cap_hash": "b6391f798d4e1dd3ab70643c42e1c122779003384ee96d1ca2b146ad7042652c",
+  "file": "cards/2026-12/gta-vi-2026-revenue-direct-reel-v3.mp4",
+  "at": "2026-12-29T18:30:21Z",
+  "by": "helper-fv-gta3"
+ }
+}

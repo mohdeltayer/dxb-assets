@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-29-uk-christmas-week-physical-chart-gta-vi-r2",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T14:26:55Z",
+   "by": "copy-helper-gta5",
+   "hash_read": "b02a07a16f110dc88db802a4c9563ce42b0aa8d927396477a4373fb8cbde9e45",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T14:29:22Z",
+   "by": "copy-helper-gta6",
+   "hash_read": "fe96aac30d10838024fdb53ffcadbb5b8605141e265846b72bc947f120b20324",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "صدارة بريطانيا",
+     "why": "Read with hook_first_line (\"صدارة بريطانيا بنسخ GTA VI المطبوعة\"), it says Britain holds the lead in GTA VI printed copies, as if ahead of other countries. The source says GTA VI tops the physical chart in the UK. The pair needs rewriting so that GTA VI is what leads and Britain is where."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T14:29:44Z",
+   "by": "copy-helper-gta7",
+   "hash_read": "99dd4e96ed00999246d33cdbf3460d0d3c4b080f5a912ff9cb43afe8ea8317cb",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T15:24:43Z",
+   "by": "copy-helper-gta8",
+   "hash_read": "f91e7d406bb7aafa8af842361eb635ff239d6d81bc7404dfbcad62661eae23f8",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-f91e7d406bb7",
+  "hash": "f91e7d406bb7aafa8af842361eb635ff239d6d81bc7404dfbcad62661eae23f8",
+  "at": "2026-12-29T15:24:43Z",
+  "by": "copy-helper-gta8",
+  "round": 4
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-31-payday-3-free-epic-until-jan-7",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-31T16:12:57Z",
+   "by": "sonnet-reader-payday-1",
+   "hash_read": "d85503c65e8ff6a000bd1083774058b21d0f9ab58f322e8d64c3f32d75b64bce",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T16:17:22Z",
+   "by": "sonnet-reader-payday-3",
+   "hash_read": "1713f471a0b06b4e3ce9cab9d708ad9c9e48dbf53ac5adc00be93012c3dc6f4b",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T16:22:42Z",
+   "by": "ce-sonnet-1",
+   "hash_read": "60f6184e0451cb6a1928e03456323617aa092c4237a1d03d22878af4f4811a56",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "مجانية الآن\nحتى 7 يناير",
+     "why": "Read with hook_first_line (\"لعبة PAYDAY 3\"), the opening and profile-grid picture say the game is free until 7 January without naming Epic. The source supports a giveaway on the Epic Games Store only, so a viewer could believe it is free on any platform or store. The writer should name Epic in the block or the line."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T16:23:11Z",
+   "by": "ce-sonnet-2",
+   "hash_read": "58100d7c52882e842149a6bff370b7d4dfe552878aeccb75cffe96d7b42d9a61",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-58100d7c5288",
+  "hash": "58100d7c52882e842149a6bff370b7d4dfe552878aeccb75cffe96d7b42d9a61",
+  "at": "2026-12-31T16:23:11Z",
+  "by": "ce-sonnet-2",
+  "round": 4
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "story": "2027-01-01-skyblivion-release-date-march-20-2027",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T04:11:32Z",
+   "by": "a5175b067a03f1aaf",
+   "hash_read": "4fd3cfb34d88f58fe2695b3aa45d42dc063f4ad1ffac35c1d3360a198d1af6c2",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T04:21:32Z",
+   "by": "a2477d53c44d7667f",
+   "hash_read": "e266a2ad1610c0e0db6cee49f210703c5e3b13fc2fca77e8f55db21f3d089e52",
+   "claims": 10,
+   "mechanical_fixed": [
+    {
+     "field": "line3",
+     "from": "الذكرى 21",
+     "to": "الذكرى الـ21"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "الذكرى 21",
+     "why": "Same error as line3; the voice-over needs the ordinal. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الذكرى الـ21"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T04:22:02Z",
+   "by": "a3287e55105555006",
+   "hash_read": "e266a2ad1610c0e0db6cee49f210703c5e3b13fc2fca77e8f55db21f3d089e52",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T04:25:08Z",
+   "by": "ad17f509006cdb93d",
+   "hash_read": "d0a14ca2fd9eddabdf104980f3f14b663a160542619dca70f04f334acd2f1fa1",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-d0a14ca2fd9e",
+  "hash": "d0a14ca2fd9eddabdf104980f3f14b663a160542619dca70f04f334acd2f1fa1",
+  "at": "2027-01-01T04:25:08Z",
+  "by": "ad17f509006cdb93d",
+  "round": 4
+ }
+}

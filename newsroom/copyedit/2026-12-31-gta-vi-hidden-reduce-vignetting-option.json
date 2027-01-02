@@ -1,0 +1,101 @@
+{
+ "story": "2026-12-31-gta-vi-hidden-reduce-vignetting-option",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-31T18:18:34Z",
+   "by": "a2b20691642b10208",
+   "hash_read": "6d6572fc73bd7983a09c08c8bcdbe12ab652cd2bb855699d5600132daa8f906e",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T01:20:27Z",
+   "by": "sonnet-a877",
+   "hash_read": "b31f581c59f9ac878ef5776e9369bfc8130889b02bcab21decb7338640c295e5",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "يخفّف تعتيم GTA VI",
+     "why": "Read with the block, this says a hidden option reduces the darkness of GTA VI as a whole. The source says it only softens the vignette, the dark edges of the screen. The line must say that it is the screen edges."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T01:21:06Z",
+   "by": "sonnet-a43b",
+   "hash_read": "4b5afda6e6e525c01864b0393d6a4881f8273b5ab51b680f1adbcc427ccf66b2",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T01:25:16Z",
+   "by": "sonnet-abfe",
+   "hash_read": "15270abd9ecca0064d3b210a28d9fc422ca0d1649462ccc8f0c50fc73e3377a1",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "خيار مخفي",
+     "why": "Read together, the opening block «خيار مخفي» and its line «تعتيم أخف لحواف الشاشة» never name the game. A viewer, including one seeing the profile grid, cannot tell which game this is about. The block or the line needs to name GTA VI."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T01:25:49Z",
+   "by": "sonnet-a1c9",
+   "hash_read": "cff86e872ea5567e6f37113381ada3cf662ced94c0b71cd661167413bbb5e526",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T01:37:41Z",
+   "by": "sonnet-a7ec",
+   "hash_read": "b748b1cc65039bceae573d7a0c106d39da612f88b392e185285296a0338ff13f",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T02:19:13Z",
+   "by": "a56ab8d1cb1f4e70a",
+   "hash_read": "74e6130dd425ead4a9c8241bf16d96d03573943491009524b8d0379e272badb2",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "تعتيم أخف",
+     "why": "Read with the line ('lighter darkening for the screen edges in GTA VI'), it tells the viewer the game's edge darkening is now lighter. In the source it is only a hidden option that is not enabled and that players cannot use. Nothing in the block or line says it is hidden, unavailable or only a dataminer's finding."
+    },
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "خيار مخفي\nلتعتيم الحواف",
+     "why": "This reads as 'a hidden option to darken the edges', the opposite of the source. The option is 'Reduce Vignetting', which softens the darkening. The headline needs to say it reduces it."
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "other",
+ "held": {
+  "at": "2027-01-01T02:19:13Z",
+  "reason": "meaning: تعتيم أخف (Read with the line ('lighter darkening for the screen edges in GTA VI'), it tells the viewer the game's edge darkening is now lighter. In the source it is only a hidden option that is not enabled and that players cannot use. Nothing in the block or line says it is hidden, unavailable or only a dataminer's finding.); meaning: خيار مخفي\nلتعتيم الحواف (This reads as 'a hidden option to darken the edges', the opposite of the source. The option is 'Reduce Vignetting', which softens the darkening. The headline needs to say it reduces it.)"
+ }
+}

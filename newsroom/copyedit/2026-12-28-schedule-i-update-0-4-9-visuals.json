@@ -10,14 +10,45 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-29T06:22:47Z",
+   "by": "a29704aff4dae28a6",
+   "hash_read": "293485658bffe3d34dc843b0293759ef3d077f8e1643fad6c10175624798ccfc",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line3",
+     "text": "ويعد المطور بتوسيع الخريطة\nوإضافة محتوى جديد في 2027.",
+     "why": "The source promises only that work on these will begin in the new year (\"in the new year we'll get right to work on expanding the map and adding new...\"). The Arabic attaches 2027 to the expansion and the additions themselves, so a reader would expect them to arrive in 2027. The writer should say that work on them starts in the new year."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "ويعد المطور بتوسيع الخريطة وإضافة محتوى جديد في 2027.",
+     "why": "The source promises only that work on these will begin in the new year (\"in the new year we'll get right to work on expanding the map and adding new...\"). The Arabic attaches 2027 to the expansion and the additions themselves, so a reader would expect them to arrive in 2027. The writer should say that work on them starts in the new year."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T06:23:06Z",
+   "by": "a62252be0a7d2a2b8",
+   "hash_read": "37f38817f4a1f9bd3e695a60e79c113500af01e98d166f44c7e35a711905699e",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-5b45fc99aaee",
-  "hash": "5b45fc99aaeee0bd8e1909655a53ade1329136fe4e051fcd518e2ea6964cb376",
-  "at": "2026-12-28T13:14:23Z",
-  "by": "aaa79bf0988689d79",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-37f38817f4a1",
+  "hash": "37f38817f4a1f9bd3e695a60e79c113500af01e98d166f44c7e35a711905699e",
+  "at": "2026-12-29T06:23:06Z",
+  "by": "a62252be0a7d2a2b8",
+  "round": 3
+ }
 }

@@ -1,6 +1,6 @@
 {
  "story": "2026-12-28-onimusha-motion-capture-160-hours",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-28T18:15:02Z",
@@ -10,14 +10,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-28T19:30:04Z",
+   "by": "p2r-copy-oni-1",
+   "hash_read": "9674f2aefe18d693fc1fc9acfee1317c3facd472790b8150f6f4d9a2d19c5b6f",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_reel_x",
+     "text": "كل ضربة سيف في Onimusha: Way of the Sword وراءها ممثلون حملوا أسلحة ثقيلة",
+     "why": "The source does not say every sword strike was performed with heavy weapons. The team started with light plastic or foam props and later brought in heavy ones, especially to show the power of enemies such as Benkei. Drop the 'every strike' generalisation."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_threads",
+     "text": "كل ضربة سيف في Onimusha: Way of the Sword وراءها ممثلون حملوا أسلحة ثقيلة",
+     "why": "Same as post_reel_x: the source does not say every sword strike was performed with heavy weapons."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T19:30:55Z",
+   "by": "p2r-copy-oni-2",
+   "hash_read": "9674f2aefe18d693fc1fc9acfee1317c3facd472790b8150f6f4d9a2d19c5b6f",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "post_reel_x",
+     "text": "نحو 160 ساعة من تسجيل الحركة، ليشعر اللاعب بتصادم السيوف، بحسب المخرج ساتورو نيهي (Satoru Nihei) في حوار مع IGN.",
+     "why": "The closing «بحسب المخرج» covers the whole sentence, so the reader takes the 160-hour figure as something Nihei said. In the source the figure is the IGN writer's; Nihei only spoke about wanting the feeling of swords clashing. Keep the hours outside the director's attribution. The sentence also has no verb."
+    },
+    {
+     "kind": "attribution",
+     "field": "post_reel_threads",
+     "text": "نحو 160 ساعة من تسجيل الحركة، ليشعر اللاعب بتصادم السيوف، بحسب المخرج ساتورو نيهي (Satoru Nihei) في حوار مع IGN.",
+     "why": "Same as post_reel_x: the 160-hour figure is attributed to Nihei, who did not say it. Keep the hours outside the director's attribution. The sentence also has no verb."
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-c7e0d2a0cd50",
-  "hash": "c7e0d2a0cd5042d48e72452dc1abf9f650ba9be0bb2e35ff4cc10be43b803674",
-  "at": "2026-12-28T18:15:02Z",
-  "by": "p2q-copy-oni",
-  "round": 1
- },
  "event": "interview"
 }

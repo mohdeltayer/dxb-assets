@@ -1,0 +1,81 @@
+{
+ "story": "2026-12-29-ff14-soundtrack-youtube-stream",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T15:15:04Z",
+   "by": "a6efb44132b4f5958",
+   "hash_read": "7a463bcf1ca64ef9fa24305d64cb20ecccd8afdf45d00eabb22918077bad1a44",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T10:22:05Z",
+   "by": "sonnet-reader-1",
+   "hash_read": "b32656544bd988171f7f9fbd1a112c7e49c7366cb7033f6863669f28209f689c",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "certainty",
+     "field": "headline",
+     "text": "بدأ بث",
+     "why": "The source, dated 29 Dec, only says the stream is scheduled to start on 30 Dec (配信予定). It does not confirm that it has started."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_instagram",
+     "text": "بدأت سكوير إنكس (Square Enix) بث",
+     "why": "Same: a scheduled start is presented as having happened."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_instagram",
+     "text": "بدأ البث اليوم 30 ديسمبر",
+     "why": "Same: the source gives only the planned start time."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_reel_x",
+     "text": "بدأت سكوير إنكس (Square Enix) بث",
+     "why": "Same: a scheduled start is presented as having happened."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_reel_threads",
+     "text": "بدأت سكوير إنكس (Square Enix) بث",
+     "why": "Same: a scheduled start is presented as having happened."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T10:22:47Z",
+   "by": "sonnet-reader-2",
+   "hash_read": "f16de3e1da144b9d81f4aeac95d045f1aae59a8ad018ddc26ed7f1f9ba3ec572",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T10:38:35Z",
+   "by": "sonnet-reader-3",
+   "hash_read": "fa1fb17914fba4d1060401e97a6e822a39b165b4579cd9363515a7daff68e091",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-fa1fb17914fb",
+  "hash": "fa1fb17914fba4d1060401e97a6e822a39b165b4579cd9363515a7daff68e091",
+  "at": "2026-12-30T10:38:35Z",
+  "by": "sonnet-reader-3",
+  "round": 4
+ }
+}

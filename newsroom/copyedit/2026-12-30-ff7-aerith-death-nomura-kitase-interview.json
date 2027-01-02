@@ -1,0 +1,54 @@
+{
+ "story": "2026-12-30-ff7-aerith-death-nomura-kitase-interview",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T17:13:55Z",
+   "by": "sonnet-reader-1707",
+   "hash_read": "f855371cf91a88cda4600b80672eea1903f3cf9b061558b5f832b45105f33460",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T18:30:23Z",
+   "by": "sonnet-copy-a935",
+   "hash_read": "4bbf7bc985612a1f07bb1c1139cc5a96f11730b78bf0215c6fcb54479d0ed446",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "تنبيه: فيه حرق",
+     "why": "Neither the first block «سبب موت Aerith» nor this line names the game, so a viewer may not know which game it is about or which game the spoiler warning covers. The headline, hooks and spoken lines also never name FINAL FANTASY VII. The writer should name the game in the hook-first pair."
+    },
+    {
+     "kind": "name",
+     "field": "hook_first_line",
+     "text": "FF7",
+     "why": "this name is not in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T18:30:48Z",
+   "by": "sonnet-copy-a7d6",
+   "hash_read": "4bbf7bc985612a1f07bb1c1139cc5a96f11730b78bf0215c6fcb54479d0ed446",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-4bbf7bc98561",
+  "hash": "4bbf7bc985612a1f07bb1c1139cc5a96f11730b78bf0215c6fcb54479d0ed446",
+  "at": "2026-12-30T18:30:48Z",
+  "by": "sonnet-copy-a7d6",
+  "round": 3
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "story": "2026-12-29-digimon-time-stranger-dlc-half-new-game-hara-r2",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-29T20:25:14Z",
+   "by": "af11950132dd5c930",
+   "hash_read": "1748e73b05c71282e41f21f660349249c14b5e62268ba6011faab05a0ee61295",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يقول المنتج ريوسوكي هارا إن الفريق يعمل على التوسعة بحماس كأنه يصنع نصف لعبة جديدة.",
+     "why": "the first line repeats the headline (فريق يعمل كأنه يصنع نصف لعبة): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T20:26:02Z",
+   "by": "a3015ad05e15ec4f8",
+   "hash_read": "3e4179306a0768d5ab0146bc7d74475512a44717a0f2958380949d22b7398102",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T20:40:17Z",
+   "by": "a471e8e42d27d7cef",
+   "hash_read": "e231a3bbdbc0a5239a8bdbf5d98d73f8246516074c195109a10a13f446c391e2",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T20:59:33Z",
+   "by": "abf32b9efe129f26f",
+   "hash_read": "5ee5c8c616ddfabd3df1b45818c892b900a882d3e65888d2d8c4ac92b754d498",
+   "claims": 10,
+   "mechanical_fixed": [
+    {
+     "field": "line2",
+     "from": "50 Digimon جديدة",
+     "to": "50 Digimon جديدًا"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "50 Digimon جديدة",
+     "why": "«Digimon» تمييز مفرد بعد العدد 50، فتكون صفته مفردة مذكرة منصوبة «جديدًا» لا «جديدة». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "50 Digimon جديدًا"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T21:00:21Z",
+   "by": "ab4aaac1039b1f357",
+   "hash_read": "5ee5c8c616ddfabd3df1b45818c892b900a882d3e65888d2d8c4ac92b754d498",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T21:19:46Z",
+   "by": "a12a61ac8d77fa99f",
+   "hash_read": "d836e9e32b1fb3837b56ebf738aa89a9b1196058a27e0c1f581347b73ae43699",
+   "claims": 9,
+   "mechanical_fixed": [
+    {
+     "field": "line1",
+     "from": "حماس الفريق كصنع نصف لعبة جديدة",
+     "to": "حماس الفريق كحماس من يصنع نصف لعبة جديدة"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "حماس الفريق كصنع نصف لعبة جديدة",
+     "why": "تشبيه مختل: يشبّه الحماس بفعل الصنع نفسه، والمقصود أنه كحماس من يصنع نصف لعبة جديدة. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "حماس الفريق كحماس من يصنع نصف لعبة جديدة"
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "interview",
+ "held": {
+  "at": "2026-12-29T21:19:46Z",
+  "reason": "grammar: حماس الفريق كصنع نصف لعبة جديدة (تشبيه مختل: يشبّه الحماس بفعل الصنع نفسه، والمقصود أنه كحماس من يصنع نصف لعبة جديدة. (the fix could not be placed on the exact words: the writer fixes it))"
+ }
+}

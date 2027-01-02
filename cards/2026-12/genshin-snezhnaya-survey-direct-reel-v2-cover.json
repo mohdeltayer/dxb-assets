@@ -1,0 +1,22 @@
+{
+ "name": "genshin-snezhnaya-survey-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: gi-survey-maid-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: gi-survey-maid-cover.jpg",
+  "cover_rule4": "hook-first checks: no subject read"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture named by the job: gi-survey-maid-cover.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 21.23 s (was 21.27 s, old cover 2.57 s)"
+  }
+ }
+}

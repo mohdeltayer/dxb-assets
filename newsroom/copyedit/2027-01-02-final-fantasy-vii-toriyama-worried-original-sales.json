@@ -1,0 +1,103 @@
+{
+ "story": "2027-01-02-final-fantasy-vii-toriyama-worried-original-sales",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-02T02:11:55Z",
+   "by": "fresh-sonnet-ff7",
+   "hash_read": "570b4c330e431b469d07b077abafe4ebfa50d408222455e4f5c5ec6fcc612fff",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-02T02:14:08Z",
+   "by": "fresh-sonnet-ff7b",
+   "hash_read": "c88d4fc8641902cdf92a9e77dd849194ece3cad5d4082926e3acf39723357c21",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-02T02:25:11Z",
+   "by": "a599614287cd188df",
+   "hash_read": "efc953f7e06dae1ee496965cb15602d6e78e4b5c7309b31e34cecbbadefa6d6b",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "خشي ألا تبيع\nFinal Fantasy VII",
+     "why": "The clause has no named subject: nothing on this screen says who feared. The viewer cannot tell it is the game's co-director, so the line does not stand alone."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "خشي ألا تبيع\nFinal Fantasy VII",
+     "why": "The clause has no named subject: nothing on this screen says who feared. The viewer cannot tell it is the game's co-director, so the line does not stand alone."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "خشي ألا تبيع\nFinal Fantasy VII",
+     "why": "The clause has no named subject: nothing on this screen says who feared. The viewer cannot tell it is the game's co-director, so the line does not stand alone."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "عن النسخة الأصلية قبل صدورها",
+     "why": "Not a complete clause and it gives no fact: it is two prepositional phrases. Read after the block («قلق على مبيعات لعبة Final Fantasy VII عن النسخة الأصلية قبل صدورها») it does not form a sound sentence, and it does not say whose worry it was."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T02:26:07Z",
+   "by": "a61650482ad80f501",
+   "hash_read": "8f526f5d03c8777f93d1a8649bc7ec509cf17730e184ee9a75bc38e6e20601b9",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "مطوّر Final Fantasy\nخشي ألا تبيع",
+     "why": "The number VII is dropped, so a viewer reads it as the developer of the Final Fantasy series or of the first game. The source is about Final Fantasy VII only. The text also never says what feared not to sell, so it is not clear on its own."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "مطوّر Final Fantasy\nخشي ألا تبيع",
+     "why": "Same as opener_hook: VII is missing, so the game is misidentified."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "مطوّر Final Fantasy\nخشي ألا تبيع",
+     "why": "Same as opener_hook: VII is missing, so the game is misidentified."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T02:26:43Z",
+   "by": "adb4b2b11c575d9a9",
+   "hash_read": "24763ef33c30b1277e856204e52aa93980b50d0411292782a1496b1b348aed4b",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-24763ef33c30",
+  "hash": "24763ef33c30b1277e856204e52aa93980b50d0411292782a1496b1b348aed4b",
+  "at": "2027-01-02T02:26:43Z",
+  "by": "adb4b2b11c575d9a9",
+  "round": 5
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "story": "2027-01-01-spyro-realm-beyond-esrb-in-game-purchases",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T17:11:59Z",
+   "by": "helper-s1",
+   "hash_read": "186d30da1aad04cae8eed78cb6b3ea25c2aed01895c74dc3ed69590a6772b380",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T17:16:43Z",
+   "by": "helper-s3",
+   "hash_read": "adb376fdfaf94588ccb435899a0457f99f10af9fd78d3c2f10f8444d72d127b6",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "وتصدر اللعبة يوم 2 أبريل 2027 على PS5 وXbox Series X|S وNintendo Switch 2 وPC",
+     "why": "The source gives 2 April 2027 only on the Steam (PC) page. The ESRB page lists PS5, Xbox Series and Switch 2 but gives no date, so the source does not say the console versions release that day. Keep the platform list apart from the date, or tie the date to PC/Steam."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "وتصدر اللعبة يوم 2 أبريل 2027 على PS5 وXbox Series X|S وNintendo Switch 2 وPC",
+     "why": "The source gives 2 April 2027 only on the Steam (PC) page. The ESRB page lists PS5, Xbox Series and Switch 2 but gives no date, so the source does not say the console versions release that day. Keep the platform list apart from the date, or tie the date to PC/Steam."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T17:17:05Z",
+   "by": "helper-s4",
+   "hash_read": "3be6133499a80374223fd1e71368733cbf152fa47b347e3469152dfb82d83161",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T17:25:15Z",
+   "by": "sonnet-reader-spyro-1722",
+   "hash_read": "a39abfd234da043f04678aaea41f6fb45a585db95e636484ead0f50a83eab2ae",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-a39abfd234da",
+  "hash": "a39abfd234da043f04678aaea41f6fb45a585db95e636484ead0f50a83eab2ae",
+  "at": "2027-01-01T17:25:15Z",
+  "by": "sonnet-reader-spyro-1722",
+  "round": 4
+ }
+}

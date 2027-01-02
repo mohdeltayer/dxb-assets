@@ -1,0 +1,72 @@
+{
+ "story": "2026-12-29-silent-hill-okamoto-second-third-wave-remake-news",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-29T23:56:32Z",
+   "by": "fv-sh",
+   "file": "cards/2026-12/silent-hill-1-remake-okamoto-direct-reel.mp4",
+   "sha": "c2176604df8de7dfffea091ecd8f9988bb0b0eaf51c194ccd5fc8128f9502ad8",
+   "cap_hash": "279d7e94235c4fcba844b2805d2a81292263be7856e539e1063e9ce04d1b4da3",
+   "believes": [
+    "A producer, Okamoto, says Konami is working on news about the remake of the first Silent Hill, with no date given.",
+    "Konami wants a second and third wave of Silent Hill games.",
+    "This is an outlet report (Famitsu via Eurogamer), not a new announcement.",
+    "From the cover alone: the man shown is from the Silent Hill remake this news is about."
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Close-up of James Sunderland from the Silent Hill 2 remake, under «إعادة صنع Silent Hill / أخبار دون موعد», with no «الأولى» and no footage credit.",
+     "why": "The story is about the remake of the first Silent Hill. The cover shows another game's protagonist with nothing to say so, so a first-time viewer would take him as part of the awaited remake, or think the news is about the Silent Hill 2 remake.",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s-13.0s",
+     "text": "Silent Hill 2 gameplay under the headline about the first Silent Hill remake, credited «اللقطات: Silent Hill 2».",
+     "why": "It is another game's footage, but the same series and disclosed on screen, though in small type."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T00:24:08Z",
+   "by": "helper-fv-sh",
+   "file": "cards/2026-12/silent-hill-1-remake-okamoto-direct-reel-v2.mp4",
+   "sha": "fd6ac78b05de5045733a7867595d175a93f78fb8f895c55f9db84934edbcf4ca",
+   "cap_hash": "279d7e94235c4fcba844b2805d2a81292263be7856e539e1063e9ce04d1b4da3",
+   "believes": [
+    "A report says there is awaited news coming about a remake of the first Silent Hill, with no date given",
+    "Producer Okamoto says Konami is working on news about the remake",
+    "Konami wants a second and third wave of Silent Hill games",
+    "From the cover alone: the man shown belongs to the Silent Hill remake being discussed (he is actually from Silent Hill 2)"
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Close-up of the Silent Hill 2 remake protagonist under «إعادة صنع Silent Hill», with no Silent Hill 2 label",
+     "why": "The story is about the remake of the first Silent Hill. The cover shows another game's character, carries no footage credit, and its headline drops «الأولى», so a first-time viewer would take this as the news remake and its character.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s-13.0s",
+     "text": "Silent Hill 2 footage under a headline about the first Silent Hill remake, credited «اللقطات: Silent Hill 2»",
+     "why": "It is another game's footage, but it is disclosed on every frame shown. The credit is small and could be missed."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

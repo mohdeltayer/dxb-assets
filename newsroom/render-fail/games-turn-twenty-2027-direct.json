@@ -1,0 +1,14 @@
+{
+ "job": "games-turn-twenty-2027-direct",
+ "at": "2027-01-01T00:23:38Z",
+ "run": "53061530117",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "KeyError: 'out'"
+  }
+ ],
+ "quick_only": false,
+ "reason": "KeyError: 'out'"
+}

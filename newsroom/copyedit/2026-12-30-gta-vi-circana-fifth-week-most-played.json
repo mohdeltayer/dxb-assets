@@ -1,0 +1,107 @@
+{
+ "story": "2026-12-30-gta-vi-circana-fifth-week-most-played",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-30T05:13:14Z",
+   "by": "af8d804f9c7b1a56c",
+   "hash_read": "82609c219afd3f818a61cbdf4488e7ebe3cc384fa8d47cd3d6ceca01c9f6452d",
+   "claims": 4,
+   "mechanical_fixed": [
+    {
+     "field": "post_x",
+     "from": "عدد اللاعبين النشطين",
+     "to": "الألعاب بعدد اللاعبين النشطين"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_threads",
+     "text": "عدد اللاعبين النشطين",
+     "why": "«تتصدر GTA VI ... عدد اللاعبين» says the game tops the number itself; a game tops the games by number of players. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الألعاب بعدد اللاعبين النشطين"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_x",
+     "text": "عدد اللاعبين النشطين",
+     "why": "«تتصدر GTA VI ... عدد اللاعبين» says the game tops the number itself; a game tops the games by number of players. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الألعاب بعدد اللاعبين النشطين"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_threads",
+     "text": "عدد اللاعبين النشطين",
+     "why": "«تتصدر GTA VI ... عدد اللاعبين» says the game tops the number itself; a game tops the games by number of players. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الألعاب بعدد اللاعبين النشطين"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T05:13:37Z",
+   "by": "a9a9da60efdb533fb",
+   "hash_read": "b09bbce05a9fa4d47eeee2eb781135703676be0ee9c325c7c9df8668b1b37236",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T05:28:38Z",
+   "by": "a2f64896f91e26193",
+   "hash_read": "550a1f44aa51ec28018cbe44284ef463fa766a5787686b8c4db7a76c0b59a64f",
+   "claims": 9,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "تتصدر GTA VI عدد اللاعبين النشطين",
+     "to": "تتصدر GTA VI الألعاب في عدد اللاعبين النشطين"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "تتصدر GTA VI اللاعبين",
+     "why": "Says the game 'tops the players', which is not what the source says: it tops the most-played games by weekly active users. No US scope either, so it reads as a worldwide lead over all platforms; the source says United States (PlayStation and Xbox)."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "تتصدر GTA VI اللاعبين",
+     "why": "Read with the block 'للأسبوع الخامس', it says GTA VI 'tops the players' for the fifth week. It should be the most-played games that it tops, with the US scope."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_instagram",
+     "text": "للأسبوع الخامس تواليًا، بحسب شركة Circana",
+     "why": "The ranking claim has no country or platform scope. The source gives it for the United States on PlayStation and Xbox; the percentages in the next paragraph do not scope the ranking."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T05:29:21Z",
+   "by": "adf3fe4dcb70dcd09",
+   "hash_read": "bcbb3512b5179b6a0acf406c2bc7336671cbde5600373e4d44ee3dcafca78157",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_instagram",
+     "text": "تتصدر GTA VI الألعاب في عدد اللاعبين النشطين أسبوعيًا للأسبوع الخامس تواليًا",
+     "why": "The caption's lead sentence names no country or platform, so it reads as a ranking across all games everywhere. The source limits it to Circana's PlayStation and Xbox tracking, as the most-played game in the US. The next paragraph scopes only the percentages, not the ranking. The scope needs to be stated in this sentence."
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "other",
+ "held": {
+  "at": "2026-12-30T05:29:21Z",
+  "reason": "meaning: تتصدر GTA VI الألعاب في عدد اللاعبين النشطين أسبوعيًا للأسبوع الخامس تواليًا (The caption's lead sentence names no country or platform, so it reads as a ranking across all games everywhere. The source limits it to Circana's PlayStation and Xbox tracking, as the most-played game in the US. The next paragraph scopes only the percentages, not the ranking. The scope needs to be stated in this sentence.)"
+ }
+}

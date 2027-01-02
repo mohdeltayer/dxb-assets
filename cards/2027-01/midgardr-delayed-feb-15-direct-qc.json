@@ -1,0 +1,348 @@
+{
+ "name": "midgardr-delayed-feb-15-direct",
+ "out": "cards/2027-01/midgardr-delayed-feb-15-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: mg-body.mp4 at 0.0 s: source text: for dice roll dice; too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 1: mg-body.mp4 at 4.5 s: source text: Lastienne Caluerne Lastienne Earn; source text: Lionel Public feast Gain; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: mg-body.mp4 at 8.7 s: source text: Turn contain Next Turn; source text: [text] [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "look",
+   "detail": "theme spectacle would be the third in a row (gta-vi-reduce-vignetting-direct, marvel-tokon-guide-direct); pick the next nearest to the game's palette from cold, stylized, playful, emerald, gold (no three in a row, 9 Nov 2026); rendering with theme stylized, the one rested longest"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.0 s at 0.0, 5.4 s at 5.2, 5.8 s at 10.9, 6.2 s at 16.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 60.1 (still_share 0.727, longest still 5.6 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: for dice roll dice; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: source text: Lastienne Caluerne Lastienne Earn; source text: Lionel Public feast Gain"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: source text: Turn contain Next Turn; source text: [text] [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "c",
+   "why": "blocked (end slate): the official still mg-farm.jpg with slow motion"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "c",
+   "why": "blocked (end slate): the official still mg-farm.jpg with slow motion"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "7.9 s of 9.4 s: shot 1 lengthened by 1.63 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "5.3 s of 6.1 s: shot 2 lengthened by 0.82 s"
+  }
+ ],
+ "job_to_pass_min": 7.5,
+ "at": "2027-01-01T03:42:49Z",
+ "findings": [],
+ "notes": [
+  "length 23.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.0 s at 0.0, 5.4 s at 5.2, 5.8 s at 10.9, 6.2 s at 16.9 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 60.1, \"still_share\": 0.727, \"longest_still\": 5.6, \"cuts_per_10s\": 1.95, \"held_under_text\": 0.051, \"secs\": 25.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ ],
+ "job_sha": "22e746a05737159d3e7349e8c33228b20569146b",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/midgardr-delayed-feb-15-direct-look-1.jpg",
+  "cards/2027-01/midgardr-delayed-feb-15-direct-look-2.jpg",
+  "cards/2027-01/midgardr-delayed-feb-15-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_low (the trailer is cut into short pieces: our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/midgardr-delayed-feb-15-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.05,
+  "shots": 2.44,
+  "checks": 0.94,
+  "render": 2.3,
+  "after": 0.27,
+  "upload": 0.05,
+  "job": 6.0
+ },
+ "job_after_autofix": {
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "game_footage": false,
+  "person_photo": "none",
+  "subject_person": null,
+  "render_lane": "server",
+  "name": "midgardr-delayed-feb-15-direct",
+  "story": "2026-12-30-midgardr-release-feb-15-demo",
+  "game": "Midgardr",
+  "game_short": "Midgardr",
+  "game_key": "midgardr",
+  "game_aliases": [
+   "Midgardr"
+  ],
+  "genre": [
+   "strategy"
+  ],
+  "label": "تأجيل",
+  "chip": "تأجيل",
+  "certainty": "confirmed",
+  "kind_news": "delay",
+  "headline": "تتأجّل لعبة Midgardr\nإلى 15 فبراير",
+  "source": "المصدر: Steam",
+  "date": "2027-01-01",
+  "footage": [
+   {
+    "file": "mg-body.mp4",
+    "repo": "live/2027-01-01/mg-body.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/1fd809a3c9ec0848428b4306bbaf933a3d826ceb/live/2027-01-01/mg-body.mp4",
+    "game": "Midgardr",
+    "exact_game_ok": true,
+    "note": "clean stretches of the official Release Date Trailer on the Steam store page, app 3645410, joined into one file",
+    "seconds": 16.0,
+    "start": 0,
+    "own_trailer": true
+   },
+   {
+    "file": "mg-farm.jpg",
+    "repo": "live/2027-01-01/mg-farm.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/5a570c120f8b4e66fdb1ea7e665c9d1a169b0d9d/live/2027-01-01/mg-farm.jpg",
+    "game": "Midgardr",
+    "exact_game_ok": true,
+    "note": "official Steam store screenshot, app 3645410",
+    "kind": "keyart",
+    "subject": true
+   }
+  ],
+  "shots": [
+   [
+    "mg-body.mp4",
+    0.0,
+    4.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "mg-body.mp4",
+    4.5,
+    4.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "mg-body.mp4",
+    8.7,
+    5.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "كان موعدها السابق يوم 8 يناير، فزاد الانتظار\nأكثر من شهر. يقول الاستوديو إن متجر Steam\nمزدحم حاليًا، وإنه يحتاج إلى وقت أكثر.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    2,
+    [
+     [
+      "تبنون في لعبة Holy Radish الاستراتيجية\nقرية على رقعة لوحية، ولها نسخة تجريبية.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    2,
+    "المصدر: Steam · اللقطات: Holy Radish",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "mg-farm.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "mg-farm.jpg",
+    0
+   ]
+  ],
+  "hook": "تأجيل Midgardr\nإلى 15 فبراير",
+  "hook_short": "تأجيل Midgardr\nإلى 15 فبراير",
+  "hook_first": {
+   "block": "تأجيل Midgardr",
+   "line": "إلى 15 فبراير"
+  },
+  "bed_reason": "the trailer is cut into short pieces: our bed",
+  "decision_log": {
+   "new": "the move from 8 January to 15 February 2027",
+   "cover": "(d) the game's own art: official Steam screenshot of the board's towers, app 3645410; no announcement art without a printed title",
+   "music": "our bed (delay)",
+   "shots": "one joined file: board turns, card hand, towers and storm, balloon board. Cut: a red-streaked card frame, subtitled stretches, logo and date cards",
+   "crop": "whole 16:9 frame in the showcase layout"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam news post 28 Dec 10:44Z, both official trailers' date cards",
+   "not already posted (ledger find)": "yes: quick post gave the date only; the Reel adds the move and the reason",
+   "angle before lines": "yes",
+   "footage first, official": "yes: Steam trailers",
+   "credit on every clip": "yes",
+   "sound": "yes: our bed",
+   "release verbs and house rules": "yes",
+   "names match names-ar": "yes: names kept in Latin",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: source frames viewed"
+  },
+  "angle": {
+   "hook": "the date moved more than a month",
+   "why_now": "the studio moved the date on 28 December",
+   "what_it_means_here": "PC players on Steam get it on 15 February; the demo is available",
+   "payoff": "the reason, then what the game is"
+  },
+  "out": "cards/2027-01/midgardr-delayed-feb-15-direct-reel-v1.mp4",
+  "spoken": "كان موعدها السابق يوم 8 يناير، فزاد الانتظار أكثر من شهر. يقول الاستوديو إن متجر Steam مزدحم حاليًا، وإنه يحتاج إلى وقت أكثر. تبنون في لعبة Holy Radish الاستراتيجية قرية على رقعة لوحية، ولها نسخة تجريبية.",
+  "texts": {
+   "instagram": "تأجيل: تنتقل لعبة Midgardr من 8 يناير إلى 15 فبراير 2027 على Steam.\n\nيقول استوديو Holy Radish إن متجر Steam مزدحم بشدة حاليًا، وإنه يحتاج إلى وقت أكثر. واللعبة استراتيجية لوحية للاعب واحد، تبنون فيها قرية على أطراف المملكة وتديرونها بالبطاقات بنظام الأدوار، وتتخذون قرارات تحدد مصيرها. ولها نسخة تجريبية متاحة على Steam.\n\nالمصدر: متجر Steam\n\n#ألعاب #أخبار_الألعاب #Midgardr #Steam",
+   "x": "تأجيل: تنتقل لعبة Midgardr من 8 يناير إلى 15 فبراير 2027 على Steam.",
+   "threads": "تأجيل: تنتقل لعبة Midgardr من 8 يناير إلى 15 فبراير 2027 على Steam.\n\nالمصدر: متجر Steam",
+   "reel_x": "تأجيل: تنتظر رقعة Midgardr اللوحية حتى 15 فبراير 2027 بدلًا من 8 يناير، بسبب ازدحام متجر Steam بحسب استوديو Holy Radish.",
+   "reel_threads": "تأجيل: تنتظر رقعة Midgardr اللوحية حتى 15 فبراير 2027 بدلًا من 8 يناير، بسبب ازدحام متجر Steam بحسب استوديو Holy Radish.\n\nالمصدر: متجر Steam"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2027-01-01T03:36:41Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2027-01-01T03:28:45Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   },
+   {
+    "result": "fixed",
+    "at": "2027-01-01T03:36:41Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

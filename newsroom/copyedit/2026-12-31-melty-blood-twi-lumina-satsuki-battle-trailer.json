@@ -1,0 +1,72 @@
+{
+ "story": "2026-12-31-melty-blood-twi-lumina-satsuki-battle-trailer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-31T16:11:20Z",
+   "by": "sonnet-reader-melty-1",
+   "hash_read": "48cd778d38165befebb3c6dd22c7c4c701ba2153b7a7e8b52f5f9a6cedd11945",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T15:23:34Z",
+   "by": "a26198adf38999d13",
+   "hash_read": "bb504a12c5d054ff0ee22223b80e8cfe9642fb27d3606393e9e2699620355cc7",
+   "claims": 10,
+   "mechanical_fixed": [
+    {
+     "field": "story_support",
+     "from": "تصدر يوم 22 أبريل 2027",
+     "to": "تصدر اللعبة يوم 22 أبريل 2027"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "تصدر 22 أبريل",
+     "why": "Read with the block (المقاتلة Satsuki في MELTY BLOOD), the feminine verb takes the fighter as its subject: the character releases on 22 April, as if added to an existing MELTY BLOOD. The source gives that date for the new game MELTY BLOOD: TWI-LUMINA, and neither opening text says a game is releasing. The line needs to name the game as what releases."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T15:24:04Z",
+   "by": "a06c2713527c6189b",
+   "hash_read": "658f6f21bfa326f349de1def23fc8fb41067bc5a08c65e0aeac41c26a83164e8",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T15:28:05Z",
+   "by": "a0dd05a657b01a537",
+   "hash_read": "1d753a3f442c85db19005cf8bd4968836fc1f7909569fefead503943820bb9ae",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T15:35:11Z",
+   "by": "a0e6893f60ea1353b",
+   "hash_read": "14e0cc980acd65f792eaf839291a2abeb651c32234934590ed9fbde5a987a8d3",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-14e0cc980acd",
+  "hash": "14e0cc980acd65f792eaf839291a2abeb651c32234934590ed9fbde5a987a8d3",
+  "at": "2027-01-01T15:35:11Z",
+  "by": "a0e6893f60ea1353b",
+  "round": 5
+ }
+}

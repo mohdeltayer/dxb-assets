@@ -1,0 +1,75 @@
+{
+ "story": "2026-12-29-silent-hill-okamoto-second-third-wave-remake-news.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T21:16:23Z",
+   "by": "sonnet-viewer-silent",
+   "file": "cards/quick/2026-12/2026-12-29-silent-hill-okamoto-second-third-wave-remake-news.jpg",
+   "sha": "0b11c8864af86f48d73ebaf1d010d41b51ac5c18be44f0f4bee395a90ccf7e34",
+   "cap_hash": "279d7e94235c4fcba844b2805d2a81292263be7856e539e1063e9ce04d1b4da3",
+   "believes": [
+    "There is Konami news dated 29 December 2026 about something called «Silent Hill Portal», perhaps a new game, site or service (from the frame alone).",
+    "From the captions: producer Motoi Okamoto says Konami is working towards sharing more Silent Hill 1 remake news, with no date, and wants second and third waves of Silent Hill games."
+   ],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "SILENT HILL PORTAL",
+     "why": "The only frame shows a large «Silent Hill Portal» title, which the source never mentions. With no headline to correct it, a first-time viewer would think the news is an announcement of something called Silent Hill Portal.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "Logo, watermark, copyright, source strip and date only",
+     "why": "The only frame supplied has no headline and no chip. It says nothing about the Silent Hill 1 remake or the new waves of games, so the picture does not tell the news in the captions.",
+     "owner": "final"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "المصدر: Konami",
+     "why": "The story comes from Okamoto's comments in Famitsu as reported by Eurogamer, which the Threads caption credits. The strip names only Konami and can read as a direct Konami announcement."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T21:17:01Z",
+   "by": "sonnet-viewer-silent2",
+   "file": "cards/quick/2026-12/2026-12-29-silent-hill-okamoto-second-third-wave-remake-news.jpg",
+   "sha": "0b11c8864af86f48d73ebaf1d010d41b51ac5c18be44f0f4bee395a90ccf7e34",
+   "cap_hash": "279d7e94235c4fcba844b2805d2a81292263be7856e539e1063e9ce04d1b4da3",
+   "believes": [
+    "This is news about the Silent Hill series, sourced from Famitsu via Eurogamer and dated 29 December 2026.",
+    "From the post text: series producer Motoi Okamoto says Konami is working towards sharing more news on the Silent Hill 1 remake, with no date given, and wants second and third waves of Silent Hill games."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "x",
+     "text": "إن كونامي (Konami) تعمل على مشاركة أخبار جديدة عنها دون تحديد موعد (same in the Threads text)",
+     "why": "\"دون تحديد موعد\" can be read as part of what Konami is working on rather than as Okamoto not giving a date. The overall meaning still matches the source."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-0b11c8864a-279d7e",
+  "sha": "0b11c8864af86f48d73ebaf1d010d41b51ac5c18be44f0f4bee395a90ccf7e34",
+  "cap_hash": "279d7e94235c4fcba844b2805d2a81292263be7856e539e1063e9ce04d1b4da3",
+  "file": "cards/quick/2026-12/2026-12-29-silent-hill-okamoto-second-third-wave-remake-news.jpg",
+  "at": "2026-12-29T21:17:01Z",
+  "by": "sonnet-viewer-silent2"
+ }
+}

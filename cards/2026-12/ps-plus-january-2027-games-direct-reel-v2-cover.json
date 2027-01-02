@@ -1,0 +1,22 @@
+{
+ "name": "ps-plus-january-2027-games-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: psp-cover2.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/5b3f2e6e21bee5d04730eb9812e852c719d86a7e/live/2026-12-30/psp-cover2.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/5b3f2e6e21bee5d04730eb9812e852c719d86a7e/live/2026-12-30/psp-cover2.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 24.07 s (was 24.10 s, old cover 2.57 s)"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "name": "project-zomboid-steam-cut-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: pz-cover2.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/0d2f030a8dc9627bec7e4b630cf2c911fda03222/live/2026-12-30/pz-cover2.jpg",
+  "cover_rule4": "hook-first checks: a character (100% in the tile)"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/0d2f030a8dc9627bec7e4b630cf2c911fda03222/live/2026-12-30/pz-cover2.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 24.10 s (was 24.13 s, old cover 2.57 s)"
+  }
+ }
+}

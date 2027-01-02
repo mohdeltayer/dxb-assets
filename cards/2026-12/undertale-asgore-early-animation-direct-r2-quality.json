@@ -1,0 +1,28 @@
+{
+ "label": "qc:check",
+ "flags": [
+  "cover looks soft (detail 0.99, minimum 1.2)"
+ ],
+ "numbers": {
+  "cover_scale": 1.0,
+  "body_scales": [
+   [
+    "ut-a.mp4",
+    0.85
+   ],
+   [
+    "ut-b.mp4",
+    0.87
+   ]
+  ],
+  "cover_detail": 0.99,
+  "text_px": {
+   "hook": 84,
+   "header": 76,
+   "lines": 56
+  },
+  "lines_per_card": 2
+ },
+ "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
+ "secs": 1.7
+}

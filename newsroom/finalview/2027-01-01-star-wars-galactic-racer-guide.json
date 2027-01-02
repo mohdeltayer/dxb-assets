@@ -1,0 +1,71 @@
+{
+ "story": "2027-01-01-star-wars-galactic-racer-guide",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T16:39:13Z",
+   "by": "helper-viewer-1",
+   "file": "cards/2027-01/star-wars-galactic-racer-guide-direct-reel.mp4",
+   "sha": "e61bf6bf8ac68eaac91fefcce46b0d4719774d06b9398254834aa9d0fa14cb93",
+   "cap_hash": "a164c38b42e22a056020644a379c9e14453ef980713724421cdfc51947075f98",
+   "believes": [
+    "STAR WARS: Galactic Racer is a released racing game (6 October 2026), and this is a guide to it",
+    "It is set after the fall of the Empire in an unlicensed racing circuit funded by syndicates",
+    "You play as Shade and drive hovering vehicles, including speeder bikes and podracers",
+    "It has an Arabic interface and subtitles, but no Arabic voices"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبة Galactic Racer",
+     "why": "The light grey subtitle under the green headline has low contrast where the background turns pale. It is still readable, and the game name is repeated large on every later frame.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T16:46:15Z",
+   "by": "helper-viewer-2",
+   "file": "cards/2027-01/star-wars-galactic-racer-guide-direct-reel-v2.mp4",
+   "sha": "62bbfcda56722aac560b3d3d417f13d5d4ffe0aa672cfc7395d9c0aa936774c1",
+   "cap_hash": "a164c38b42e22a056020644a379c9e14453ef980713724421cdfc51947075f98",
+   "believes": [
+    "STAR WARS: Galactic Racer is a Star Wars racing game with Arabic translation, and this is a guide to it",
+    "It is set after the fall of the Empire, in an unlicensed racing circuit funded by the galaxy's syndicates",
+    "You play as Shade and drive hovering vehicles, including speeder bikes and podracers",
+    "It came out on 6 October 2026",
+    "It has Arabic interface and subtitles but no Arabic voices"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "تنطلق حلبة سباقات غير مرخّصة تموّلها عصابات المجرة.",
+     "why": "The line is dim grey in this frame, apparently mid-fade. It is fully bright and readable at 8.0s."
+    },
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "اللقطات من عرض الإطلاق",
+     "why": "The source text does not say the footage is from the launch trailer. The pictures fit this game and nothing contradicts the credit. The same line is on every footage frame."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-62bbfcda56-a164c3",
+  "sha": "62bbfcda56722aac560b3d3d417f13d5d4ffe0aa672cfc7395d9c0aa936774c1",
+  "cap_hash": "a164c38b42e22a056020644a379c9e14453ef980713724421cdfc51947075f98",
+  "file": "cards/2027-01/star-wars-galactic-racer-guide-direct-reel-v2.mp4",
+  "at": "2027-01-01T16:46:15Z",
+  "by": "helper-viewer-2"
+ }
+}

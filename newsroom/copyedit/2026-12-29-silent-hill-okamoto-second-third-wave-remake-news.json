@@ -1,0 +1,123 @@
+{
+ "story": "2026-12-29-silent-hill-okamoto-second-third-wave-remake-news",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T21:12:37Z",
+   "by": "sonnet-reader-silent",
+   "hash_read": "6a97fc6d0723505825d38f6a4cd5a1b3ed1e763efd624b7a1950fa1017575384",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T23:26:39Z",
+   "by": "ce-sh-1",
+   "hash_read": "b23423b4a69e5d3295047e4bbd9f2617a9895916f2215f93f7f32412f7f89f8a",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "إعادة Silent Hill",
+     "to": "إعادة صنع Silent Hill"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "line2",
+     "text": "وتريد الشركة",
+     "why": "«الشركة» comes right after the sentence about استوديو Bloober Team, so a reader or listener can take it that Bloober Team wants the second and third waves. In the source it is Konami. Name Konami here.",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "field": "spoken",
+     "text": "وتريد الشركة",
+     "why": "«الشركة» comes right after the sentence about استوديو Bloober Team, so a reader or listener can take it that Bloober Team wants the second and third waves. In the source it is Konami. Name Konami here.",
+     "fix": ""
+    },
+    {
+     "kind": "grammar",
+     "field": "hook",
+     "text": "إعادة Silent Hill",
+     "why": "«إعادة» alone does not mean a remake (it reads as repeating or bringing back the game). The house wording used elsewhere in this story is «إعادة صنع». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إعادة صنع Silent Hill"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_short",
+     "text": "إعادة Silent Hill",
+     "why": "«إعادة» alone does not mean a remake (it reads as repeating or bringing back the game). The house wording used elsewhere in this story is «إعادة صنع». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إعادة صنع Silent Hill"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_first_block",
+     "text": "إعادة Silent Hill",
+     "why": "«إعادة» alone does not mean a remake (it reads as repeating or bringing back the game). The house wording used elsewhere in this story is «إعادة صنع». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إعادة صنع Silent Hill"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T23:27:25Z",
+   "by": "ce-sh-2",
+   "hash_read": "c86a44b1c63a1b9b806e77b39089566bf992b101774143065c0aec63657a37dc",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T23:42:15Z",
+   "by": "ce-sh-3",
+   "hash_read": "0dbceebbeb95df27ef251d55184947308c92dd24c99d461c810e0117cdb6bc30",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T07:26:05Z",
+   "by": "a7f7264b7c9f0f37f",
+   "hash_read": "804b6a48d0798baadae0e78de5ceff8866d5446ba95b2ab8e317867627a861f7",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تعمل كونامي على مشاركة أخبار جديدة عن إعادة صنع Silent Hill الأولى.",
+     "why": "the first line repeats the headline (أخبار Silent Hill أولى): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "attribution",
+     "field": "post_instagram",
+     "text": "إن السلسلة تأمل في موجة ثانية وثالثة من الألعاب",
+     "why": "The source says Konami hopes for second and third waves; this makes the series itself the one hoping. line1 has it correctly as كونامي."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T07:26:55Z",
+   "by": "a914b6caac6776eb7",
+   "hash_read": "a6bca3387916c502e4bf7e0ae1d46749ef91fa069fcdafb0563ff0da6ae662bd",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-a6bca3387916",
+  "hash": "a6bca3387916c502e4bf7e0ae1d46749ef91fa069fcdafb0563ff0da6ae662bd",
+  "at": "2026-12-30T07:26:55Z",
+  "by": "a914b6caac6776eb7",
+  "round": 6
+ }
+}

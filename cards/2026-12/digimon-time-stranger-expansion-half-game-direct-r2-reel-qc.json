@@ -1,0 +1,459 @@
+{
+ "name": "digimon-time-stranger-expansion-half-game-direct-r2",
+ "out": "cards/2026-12/digimon-time-stranger-expansion-half-game-direct-r2-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "assets station",
+   "detail": "first shot on digimon-ahel-cover.jpg (shows Digimon Story Time Stranger); first shot on the official dsts-story.mp4, not an outlet's picture (raw.githubusercontent.com)"
+  },
+  {
+   "stage": "source smear",
+   "detail": "blocky smear in the source: dsts-story.mp4 52.14 to 52.57 s (peak 29.2)"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: dsts-story.mp4 at 36.5 s: soft or blurred (3.6); no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "look",
+   "detail": "theme emerald would be the third in a row (sakaguchi-final-fantasy-40th-direct-reel.mp4, street-fighter-40th-anniversary-direct-reel.mp4); pick the next nearest to the game's palette from cold, stylized, playful, spectacle, gold (no three in a row, 9 Nov 2026); rendering with theme playful, the one rested longest"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): توسعة Digimon Time Stranger\nببطل جديد في 2027"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 60 px on 2 lines (cut it to a few words next time): توسعة Digimon Time Stranger\nببطل جديد في 2027"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «المصدر: 4Gamer عبر GoNintendo · Bandai Namco‏  ·  ‏30 ديسمبر 2026» -> «المصدر: المصدر: 4Gamer عبر GoNintendo · Bandai Namco» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): توسعة Digimon Time Stranger\nببطل جديد في 2027"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 60 px on 2 lines (cut it to a few words next time): توسعة Digimon Time Stranger\nببطل جديد في 2027"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «المصدر: 4Gamer عبر GoNintendo · Bandai Namco‏  ·  ‏30 ديسمبر 2026» -> «المصدر: المصدر: 4Gamer عبر GoNintendo · Bandai Namco» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: 4Gamer و Bandai Namco · لقطات اللعبة الأساسية» -> «المصدر: 4Gamer و Bandai Namco / لقطات اللعبة الأساسية» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: 4Gamer عبر GoNintendo · Bandai Namco‏  ·  ‏30 ديسمبر 2026» -> «المصدر: 4Gamer / عبر GoNintendo · Bandai Namco‏ · ‏30 ديسمبر 2026» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "moved to dsts-story.mp4 at 23.39 s (soft or blurred (3.0); soft or blurred (3.4); source text: [text])"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.6)"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "blocked (classifier: nsfw 0.97): moved to dsts-story.mp4 at 97.26 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1, 2]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "5.4 s of 6.4 s: shot 2 lengthened by 1.13 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "5.2 s of 6.3 s: shot 5 lengthened by 1.24 s"
+  }
+ ],
+ "job_to_pass_min": 10.1,
+ "at": "2026-12-29T20:50:23Z",
+ "findings": [],
+ "notes": [
+  "length 22.3 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 7.8, \"still_share\": 0.065, \"longest_still\": 0.9, \"cuts_per_10s\": 8.06, \"held_under_text\": 0.077, \"secs\": 24.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 27 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook"
+  },
+  {
+   "where": "credit 1",
+   "rule": "text",
+   "what": "space after a glued prefix",
+   "before": "المصدر: 4Gamer وBandai Namco · لقطات اللعبة الأساسية",
+   "after": "المصدر: 4Gamer و Bandai Namco · لقطات اللعبة الأساسية"
+  }
+ ],
+ "job_sha": "f766565779e883e0a9a388b6eb01cf347b949637",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/digimon-time-stranger-expansion-half-game-direct-r2-reel-look-1.jpg",
+  "cards/2026-12/digimon-time-stranger-expansion-half-game-direct-r2-reel-look-2.jpg",
+  "cards/2026-12/digimon-time-stranger-expansion-half-game-direct-r2-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (an interview about an expansion over the base game trailer; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "first shot on digimon-ahel-cover.jpg (shows Digimon Story Time Stranger); first shot on the official dsts-story.mp4, not an outlet's picture (raw.githubusercontent.com)"
+  }
+ },
+ "job_path": "jobs/done/digimon-time-stranger-expansion-half-game-direct-r2.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.46,
+  "shots": 3.04,
+  "checks": 1.3,
+  "render": 3.0,
+  "after": 0.73,
+  "upload": 0.07,
+  "job": 8.53
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "emerald",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "kind_news": "news",
+  "name": "digimon-time-stranger-expansion-half-game-direct-r2",
+  "story": "2026-12-29-digimon-time-stranger-dlc-half-new-game-hara-r2",
+  "out": "cards/2026-12/digimon-time-stranger-expansion-half-game-direct-r2-reel.mp4",
+  "headline": "توسعة Digimon Time Stranger\nببطل جديد في 2027",
+  "label": "تقرير",
+  "chip": "تقرير",
+  "certainty": "reported",
+  "game": "Digimon Story Time Stranger",
+  "genre": [
+   "rpg"
+  ],
+  "texts": {
+   "instagram": "تقرير: توسعة Digimon Story Time Stranger ببطل جديد في 2027\n\nتوسعة Digimon Story Time Stranger الكبيرة، واسمها A Hero’s Eternal Legacy، تصدر في 2027. ويقول المنتج ريوسوكي هارا في حديث لموقع 4Gamer إن الفريق كله يعمل عليها بحماس كأنه يصنع نصف لعبة جديدة.\n\nهل أنهيتم اللعبة الأساسية؟\n\nالمصدر: 4Gamer عبر GoNintendo · Bandai Namco\n\n#ألعاب #أخبار_الألعاب #Digimon #TimeStranger",
+   "reel_x": "تقرير: يقول منتج Digimon Story Time Stranger، ريوسوكي هارا، إن الفريق يعمل على التوسعة المقررة في 2027 بحماس كأنه يصنع نصف لعبة جديدة، بحسب مقابلة مع موقع 4Gamer. واللقطات من اللعبة الأساسية.",
+   "reel_threads": "تقرير: يقول منتج Digimon Story Time Stranger، ريوسوكي هارا، إن الفريق يعمل على التوسعة المقررة في 2027 بحماس كأنه يصنع نصف لعبة جديدة، بحسب مقابلة مع موقع 4Gamer. واللقطات من اللعبة الأساسية.\n\nالمصدر: 4Gamer عبر GoNintendo"
+  },
+  "source": "المصدر: 4Gamer عبر GoNintendo · Bandai Namco",
+  "date": "2026-12-30",
+  "game_footage": false,
+  "hook": "توسعة Digimon Time Stranger\nببطل جديد في 2027",
+  "opener_hook": "توسعة Digimon Time Stranger\nببطل جديد في 2027",
+  "hook_first": {
+   "block": "توسعة Time Stranger",
+   "line": "بطل جديد في 2027"
+  },
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "digimon-ahel-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "footage": [
+   {
+    "file": "dsts-story.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/1984270/2094786259/8ba0ed4bc180be29e99b567fd2721a20ddf48a87/1759446932/hls_264_master.m3u8?t=1759459009",
+    "stream": true,
+    "seconds": 118,
+    "start": 0,
+    "note": "Bandai Namco's official Story Trailer of the base game on Steam"
+   },
+   {
+    "file": "digimon-ahel-cover.jpg",
+    "repo": "live/2026-12-30/digimon-ahel-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/2bf9496df2ac3ec4b4d0d024d0bc4b598007f09a/live/2026-12-30/digimon-ahel-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "(a) the expansion's official announcement art, new protagonist, Bandai Namco"
+   }
+  ],
+  "shots": [
+   [
+    "dsts-story.mp4",
+    15.2,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "dsts-story.mp4",
+    18.2,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "dsts-story.mp4",
+    36.5,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "dsts-story.mp4",
+    45.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "dsts-story.mp4",
+    48.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "dsts-story.mp4",
+    51.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "dsts-story.mp4",
+    75.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "dsts-story.mp4",
+    81.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "dsts-story.mp4",
+    114.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    2,
+    [
+     [
+      "يقول المنتج ريوسوكي هارا إن الفريق يعمل\nعلى التوسعة بحماس كأنه يصنع نصف لعبة جديدة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "تقع أحداثها بعد ثلاث سنوات من معركة اللعبة\nالأساسية، مع أكثر من 50 Digimon جديدة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    8,
+    [
+     [
+      "وتصدر في 2027 على PS5 و Xbox Series X|S\nو Switch و Switch 2 والحاسوب.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    8,
+    "المصدر: 4Gamer و Bandai Namco · لقطات اللعبة الأساسية",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "يقول المنتج ريوسوكي هارا إن الفريق يعمل على التوسعة بحماس كأنه يصنع نصف لعبة جديدة. تقع أحداثها بعد ثلاث سنوات من معركة اللعبة الأساسية، مع أكثر من 50 Digimon جديدة. وتصدر في 2027 على PS5 و Xbox Series X|S و Switch و Switch 2 والحاسوب.",
+  "game_short": "Digimon",
+  "subject_person": false,
+  "jingle": "rec_hard_rock",
+  "sound": "rec_hard_rock",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "max_zoom": 2.0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "sf6-tifa.mp4",
+     "kind": "video",
+     "date": "2026-12-11",
+     "how": "dated url"
+    },
+    {
+     "file": "sf6-40th-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.2
+  },
+  "bed_reason": "an interview about an expansion over the base game trailer; our bed",
+  "hook_names": [
+   "Digimon"
+  ],
+  "game_aliases": [
+   "Digimon",
+   "Digimon Story Time Stranger"
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes",
+   "not already posted (ledger find)": "yes: quick post only; no Reel on this statement",
+   "angle before lines": "yes",
+   "footage first, official": "yes: official Steam trailer",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes: base game, labelled",
+   "release verbs and house rules": "yes",
+   "no graphic content in any shot": "yes: stretches viewed on a contact sheet"
+  },
+  "decision_log": {
+   "new": "the team treats the 2027 expansion like half a new game",
+   "cover": "(a) Bandai Namco's announcement art of the expansion, cropped above the title text",
+   "beats": "the producer's words, the setting and new Digimon, the year and platforms"
+  },
+  "rerender": {
+   "reason": "text check: glued Arabic prefix before a Latin word",
+   "note": "spaced, read again"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-29T20:41:40Z",
+    "what": "lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-29T20:41:40Z",
+    "what": "lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

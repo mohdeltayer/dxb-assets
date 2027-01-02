@@ -1,0 +1,66 @@
+{
+ "story": "2027-01-01-sly-cooper-dev-madan-sony-contact",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T08:13:27Z",
+   "by": "helper-ce-sly",
+   "hash_read": "5dd0d027b9a18cf4e6a2b86b8a08c91efa6b7e4b17b528147102487ac77008dc",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T12:21:34Z",
+   "by": "a2acbbb5197245115",
+   "hash_read": "7b1cd227990e4458fe5e0b7cfd3b968d0e92ea6d68ea906052d45f4892593d78",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T12:37:17Z",
+   "by": "a965e5a3574eed73f",
+   "hash_read": "a0d5e01844fa2ab164050de71054b92f08cf14e95b72fd6bc8b645d07685da19",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يقول Dev Madan، أحد صانعي Sly Cooper، إن سوني تواصلت معه مؤخرًا.",
+     "why": "the first line repeats the headline (سوني أحد صانعي Sly): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T12:37:40Z",
+   "by": "ac48bca71012f03ae",
+   "hash_read": "23ad1d26ec0ff1feacfc28f1dd4f8021107d11bbe5d108c79c8e58174af4c7b8",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T12:44:13Z",
+   "by": "ade8df240eb72d836",
+   "hash_read": "d93c34fc49e5f4dd08c3b2245b25a5d318a27b469b44a02957cebd5523ff8a05",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-d93c34fc49e5",
+  "hash": "d93c34fc49e5f4dd08c3b2245b25a5d318a27b469b44a02957cebd5523ff8a05",
+  "at": "2027-01-01T12:44:13Z",
+  "by": "ade8df240eb72d836",
+  "round": 5
+ }
+}

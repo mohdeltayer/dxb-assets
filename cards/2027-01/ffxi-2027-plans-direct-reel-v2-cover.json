@@ -1,0 +1,22 @@
+{
+ "name": "ffxi-2027-plans-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: ff11-cover2.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/de1804c8d84b37f48a694c57670c353f316f09fb/live/2027-01-01/ff11-cover2.jpg",
+  "cover_rule4": "hook-first checks: a face cut by the edge, a character (76% in the tile)"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/de1804c8d84b37f48a694c57670c353f316f09fb/live/2027-01-01/ff11-cover2.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 21.40 s (was 21.40 s, old cover 2.53 s)"
+  }
+ }
+}

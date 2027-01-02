@@ -1,0 +1,23 @@
+{
+ "name": "ff7-cloud-hair-nomura-direct-r2",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: ff7-cover-lib.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ba58e5c1ff64c14228af1fc9c02c632b4d0d584e/live/2027-01-01/ff7-cover-lib.jpg",
+  "cover_rule4": "hook-first checks: printed text (14.1% of the tile), printed text cut by the edge",
+  "cover_fallback": "hook-first, best available"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ba58e5c1ff64c14228af1fc9c02c632b4d0d584e/live/2027-01-01/ff7-cover-lib.jpg; printed text (14.1% of the tile), printed text cut by the edge"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 28.23 s (was 28.23 s, old cover 2.53 s)"
+  }
+ }
+}

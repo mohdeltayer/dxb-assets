@@ -1,0 +1,84 @@
+{
+ "story": "2026-12-29-halo-mcc-pc-multiplayer-rce-report",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T13:13:33Z",
+   "by": "ad83683a68430cf8f",
+   "hash_read": "1e90b94aee30799514ce9d4ef655eb5a51e2d9593bbe296764c81f219a50edf7",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T23:21:55Z",
+   "by": "ce-halo-2",
+   "hash_read": "eda85c3e7ee4babe9f35e1fe19ef729894300117afd30ca7b59e476df9281c7a",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "story_headline",
+     "text": "لعبة Halo: The Master Chief Collection لاعب",
+     "why": "The game name and «لاعب يحذّر» are run together with no preposition or punctuation, so the single-line sentence is broken. The fix follows the headline's construction. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "في Halo: The Master Chief Collection، لاعب"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T23:22:37Z",
+   "by": "ce-halo-3",
+   "hash_read": "13c5ece95d81c872f1474161d4fba12039c749a3d42bfdebb3ca05a9bde2a166",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T23:30:03Z",
+   "by": "ce-halo-4",
+   "hash_read": "b9cd683738b47dedd0e44b01e58a9c9271764ee1ae30a33c234fdbb145f84fbc",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "story_headline",
+     "text": "لعبة Halo: The Master Chief Collection لاعب",
+     "why": "The game name and the sentence about the player are run together with no preposition or punctuation, so the headline is not a grammatical Arabic sentence. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "في لعبة Halo: The Master Chief Collection، لاعب"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T23:30:44Z",
+   "by": "ce-halo-5",
+   "hash_read": "f3fa5b4ca0313bd46c56e8d1fa3e55f0b7457b56c26bd5d76140cacd9edb9484",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T23:42:15Z",
+   "by": "ce-halo-6",
+   "hash_read": "1ae614b104e3ed3051ad8119879e3ca7b68828aa1202168eb4d3c02396ae3ca1",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-1ae614b104e3",
+  "hash": "1ae614b104e3ed3051ad8119879e3ca7b68828aa1202168eb4d3c02396ae3ca1",
+  "at": "2026-12-29T23:42:15Z",
+  "by": "ce-halo-6",
+  "round": 6
+ }
+}

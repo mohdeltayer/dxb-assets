@@ -1,0 +1,80 @@
+{
+ "story": "2026-12-30-nier-automata-10th-anniversary-saito-2027",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T14:13:35Z",
+   "by": "ac6962dfddfcbd53a",
+   "hash_read": "3e6327eb4fcb02ebc51818d7760b47bc4f0bb48de5ea5cdab832a7288040e954",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T14:22:45Z",
+   "by": "a40f28734b6f716db",
+   "hash_read": "097b87a3e9476d11efae26d4c9cae1896efb6184517f24ac9585d03b79e7a51b",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "الذكرى العاشرة 2027",
+     "to": "الذكرى العاشرة في 2027"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "hook",
+     "text": "الذكرى العاشرة 2027",
+     "why": "حرف الجر ناقص قبل السنة (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الذكرى العاشرة في 2027"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_short",
+     "text": "الذكرى العاشرة 2027",
+     "why": "حرف الجر ناقص قبل السنة (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الذكرى العاشرة في 2027"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T14:23:25Z",
+   "by": "a1821b1c474f9b64d",
+   "hash_read": "6cea5d345c16df5595e2418d53ed69249e1bb856393ac1a74bcb7d6bd51d122a",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T14:26:07Z",
+   "by": "a15143c971b8cdfd2",
+   "hash_read": "c5221cb72c5af3b7610284fd36cadc55592e482712e3161dd5bf31275bd44ed9",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T14:36:16Z",
+   "by": "a1128f59075bf6295",
+   "hash_read": "af392d6717d7115c2c5c74c2825e005b918b3f5f3f434e9ad138d6cd621dec73",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-af392d6717d7",
+  "hash": "af392d6717d7115c2c5c74c2825e005b918b3f5f3f434e9ad138d6cd621dec73",
+  "at": "2026-12-30T14:36:16Z",
+  "by": "a1128f59075bf6295",
+  "round": 5
+ }
+}

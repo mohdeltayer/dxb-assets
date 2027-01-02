@@ -1,0 +1,79 @@
+{
+ "story": "2027-01-01-ffxi-2027-new-year-plans",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T06:13:29Z",
+   "by": "ffxi-reader-2",
+   "hash_read": "511ff6461e8b381e54cb8b1c83ec948484843e5998290695622cd4caa8989099",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T06:21:54Z",
+   "by": "copy-reader-1",
+   "hash_read": "a2cd915d0c3b1cd53aefe228a10b0e0436a11b9dca8abe33eb3d978f1e026bc5",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "certainty",
+     "field": "spoken",
+     "text": "يمكنكم إعادة لعب مهمات الدول الثلاث",
+     "why": "It says players can replay the missions now. The source says this is a 2027 plan that will become possible (再体験できるようになります, 見通しが立ちました). The plan wording only arrives in the next sentence, so a viewer would think the feature is already live. The writer should put it as planned or future."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T06:22:29Z",
+   "by": "copy-reader-2",
+   "hash_read": "b863707975970326ca921c17f16eeb2f9b58fb6b3a4f5dd9b57545a7f0d5f374",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "certainty",
+     "field": "post_reel_x",
+     "text": "في 2027: إعادة لعب مهمات الدول الثلاث",
+     "why": "تجزم بأن إعادة اللعب تأتي في 2027 وتُسقط صيغة التخطيط. المصدر يذكرها ضمن توجه 2027 دون موعد لها (見通しが立ちました)، ضمن خطة متوسطة تمتد سنوات."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_reel_threads",
+     "text": "في 2027: إعادة لعب مهمات الدول الثلاث",
+     "why": "العلة نفسها: موعد مجزوم به لا يذكره المصدر."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T06:23:11Z",
+   "by": "copy-reader-3",
+   "hash_read": "90953e072040bff367cc60cec23758942ef234685990b6f0a56fe08fd7db3180",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T06:40:51Z",
+   "by": "copy-reader-4",
+   "hash_read": "694a64c12ee79a56b798022af86716b9d90e2aa4e4ec3bb7fc71fd6dbd66e69c",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-694a64c12ee7",
+  "hash": "694a64c12ee79a56b798022af86716b9d90e2aa4e4ec3bb7fc71fd6dbd66e69c",
+  "at": "2027-01-01T06:40:51Z",
+  "by": "copy-reader-4",
+  "round": 5
+ }
+}

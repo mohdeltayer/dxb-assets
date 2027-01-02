@@ -1,0 +1,26 @@
+{
+ "job": "the-house-wants-more-teaser-direct",
+ "at": "2027-01-01T18:29:44Z",
+ "run": "53180312127",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "Error initializing complex filters: Invalid argument"
+  },
+  {
+   "check": "render",
+   "detail": "subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', body, '-ss', str(start), '-t', f'{end:.3f}', '-i', src,"
+  },
+  {
+   "check": "render",
+   "detail": "raise CalledProcessError(retcode, process.args,"
+  },
+  {
+   "check": "render",
+   "detail": "subprocess.CalledProcessError: Command '['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', '/tmp/reel-ehhp3t8m/body.mkv', '-ss', '0.0', '-t', '106.400', '-i', '/home/runner/actions-runner/_work/_temp/uploads/thwm-cover.jpg', '-filter_complex', '[1:a]aformat=sample_rates=48000:channel_layouts=stereo,afade=t=in:d=0.3[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'pcm_s16le', '-t', '106.4"
+  }
+ ],
+ "quick_only": false,
+ "reason": "Error initializing complex filters: Invalid argument; subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', body, '-ss', str(start), '-t', f'{end:.3f}', '-i', src,; raise CalledProcessError(retcode, process.args,; subprocess.CalledProcessError: Command '['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', '/tmp/reel-ehhp3t8m/body.mkv', '-ss', '0.0', '-t', '106.400', '-i', '/home/runner/act"
+}

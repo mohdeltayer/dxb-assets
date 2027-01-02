@@ -1,0 +1,127 @@
+{
+ "story": "2027-01-01-sonic-mania-3d-pitch-whitehead-interview",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-31T22:13:41Z",
+   "by": "sonnet-helper-sonic-1",
+   "hash_read": "f8ee6dfc8221a7a5501fb7737f794dd036b9dfbb5fabba686d965d1c70f2e29d",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يقول كريستيان وايتهيد، مخرج Sonic Mania، إن فريقه طرح بعد اللعبة فكرة عالم Mania بثلاثة أبعاد.",
+     "why": "the first line repeats the headline (مخرج Sonic Mania بعد لعبة): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "ولم تتحول الفكرة إلى لعبة كاملة على يد الفريق",
+     "why": "The words «على يد الفريق» come from 'from us at least', which in the source refers to the new 2D Sonic game the team prototyped (some of which fed into Sonic Superstars), not to the 3D pitch. A reader would take it that someone else turned the 3D idea into a full game. The source only says the 3D idea did not move forward."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_x",
+     "text": "ولم تتحول الفكرة إلى لعبة كاملة على يد الفريق",
+     "why": "The words «على يد الفريق» come from 'from us at least', which in the source refers to the new 2D Sonic game the team prototyped (some of which fed into Sonic Superstars), not to the 3D pitch. A reader would take it that someone else turned the 3D idea into a full game. The source only says the 3D idea did not move forward."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_threads",
+     "text": "ولم تتحول الفكرة إلى لعبة كاملة على يد الفريق",
+     "why": "The words «على يد الفريق» come from 'from us at least', which in the source refers to the new 2D Sonic game the team prototyped (some of which fed into Sonic Superstars), not to the 3D pitch. A reader would take it that someone else turned the 3D idea into a full game. The source only says the 3D idea did not move forward."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_x",
+     "text": "ولم تتحول الفكرة إلى لعبة كاملة على يد الفريق",
+     "why": "The words «على يد الفريق» come from 'from us at least', which in the source refers to the new 2D Sonic game the team prototyped (some of which fed into Sonic Superstars), not to the 3D pitch. A reader would take it that someone else turned the 3D idea into a full game. The source only says the 3D idea did not move forward."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_threads",
+     "text": "ولم تتحول الفكرة إلى لعبة كاملة على يد الفريق",
+     "why": "The words «على يد الفريق» come from 'from us at least', which in the source refers to the new 2D Sonic game the team prototyped (some of which fed into Sonic Superstars), not to the 3D pitch. A reader would take it that someone else turned the 3D idea into a full game. The source only says the 3D idea did not move forward."
+    },
+    {
+     "kind": "attribution",
+     "field": "headline",
+     "text": "حوار مع مخرج Sonic Mania",
+     "why": "The interview was conducted by SEGA Retro (relayed by Nintendo Everything). Without naming SEGA Retro, the headline reads as Digital Lounge's own interview; spoken, post_x and post_quick_x also never name SEGA Retro."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T22:14:10Z",
+   "by": "sonnet-helper-sonic-2",
+   "hash_read": "7f07f94f812ae6e549ae777b0c30c288fd2be5ec2c68977c35e74d5cb02a0c0e",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يقول كريستيان وايتهيد، مخرج Sonic Mania، إن فريقه طرح بعد اللعبة فكرة عالم Mania بثلاثة أبعاد.",
+     "why": "the first line repeats the headline (مخرج Sonic Mania): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T22:15:07Z",
+   "by": "sonnet-helper-sonic-3",
+   "hash_read": "f566af9737ac0f7b962a4292049435ff4bd37fb79b7de00be29386a626bbac01",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T23:24:15Z",
+   "by": "aa3453ce75e4499d9",
+   "hash_read": "46f89ab6de311ace6261b4628189813dfb196c93e700ff68e342a905ed4496e4",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "line2",
+     "from": "أنها\nستكرر",
+     "to": "أنه\nسيكرر"
+    },
+    {
+     "field": "spoken",
+     "from": "أنها ستكرر",
+     "to": "أنه سيكرر"
+    },
+    {
+     "field": "post_reel_x",
+     "from": "أن يأخذ Sonic Mania",
+     "to": "أن تأخذ Sonic Mania"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "بعد Sonic Mania Plus اقترح الفريق عالم Mania ثلاثي الأبعاد.",
+     "why": "the first line repeats the headline (Sonic Mania ثلاثي أبعاد): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_reel_threads",
+     "text": "أن يأخذ Sonic Mania",
+     "why": "Gender clash: Sonic Mania is masculine in «يأخذ» and feminine in «مخرجها» right after. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "أن تأخذ Sonic Mania"
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "interview",
+ "held": {
+  "at": "2026-12-31T23:24:15Z",
+  "reason": "repeat: بعد Sonic Mania Plus اقترح الفريق عالم Mania ثلاثي الأبعاد. (the first line repeats the headline (Sonic Mania ثلاثي أبعاد): it gives the next fact (who said it, what changes, what is not confirmed)); grammar: أن يأخذ Sonic Mania (Gender clash: Sonic Mania is masculine in «يأخذ» and feminine in «مخرجها» right after. (the fix could not be placed on the exact words: the writer fixes it))"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "story": "2026-12-31-metroid-ravenous-direct-jan-7-guide",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-31T14:22:49Z",
+   "by": "abb669f75c602bbe4",
+   "hash_read": "005ea4c94bf389819cacd16cbdb9bdad8bba75e7def31d1da2d4eec78407d990",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "ولا تضم قائمة لغاتها المعلنة اللغة العربية.",
+     "why": "The source text has only the heading 'Supported languages' and lists no languages, so it does not show that Arabic is missing. Either the source must include the language list or the sentence must go."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T14:23:18Z",
+   "by": "ae37a758be6261a75",
+   "hash_read": "d5c0aaf2b743bba2b42511b32c6ae7c3a4d3b75036240eda3c4d4a1f655775bd",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-d5c0aaf2b743",
+  "hash": "d5c0aaf2b743bba2b42511b32c6ae7c3a4d3b75036240eda3c4d4a1f655775bd",
+  "at": "2026-12-31T14:23:18Z",
+  "by": "ae37a758be6261a75",
+  "round": 2
+ }
+}

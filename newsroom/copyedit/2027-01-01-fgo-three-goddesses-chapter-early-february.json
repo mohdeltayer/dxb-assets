@@ -1,0 +1,89 @@
+{
+ "story": "2027-01-01-fgo-three-goddesses-chapter-early-february",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2027-01-01T07:12:57Z",
+   "by": "helper-fgo-1",
+   "hash_read": "988a313276c8fb407d76116f7cb9db667d65fd5ba1dab61464674c97b99122d3",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_threads",
+     "text": "للفئات الثلاث",
+     "why": "The source says 3クラスの冠位認定戦をクリア: clear the certification battles of three classes. It does not name a particular set. The definite «للفئات الثلاث» (the three classes) makes a reader think three specific classes are required. It should be indefinite: battles for three classes."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_threads",
+     "text": "للفئات الثلاث",
+     "why": "The source says 3クラスの冠位認定戦をクリア: clear the certification battles of three classes. It does not name a particular set. The definite «للفئات الثلاث» (the three classes) makes a reader think three specific classes are required. It should be indefinite: battles for three classes."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T07:13:37Z",
+   "by": "helper-fgo-2",
+   "hash_read": "637eb59b925af539c48f7c1a32d6fdd96dd77e621bf820fdd3eac0e0a010b182",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "لا تستهلك المهمات الرئيسية المؤدية إليه نقاط AP",
+     "why": "The Arabic says all the main quests leading to the new chapter cost no AP. The source excludes some main quests from the 0 AP campaign: Part 2 chapters 5.5 and 6.5, pseudo-singularities I to IV, and main interludes. The writer should limit the claim (e.g. to most of the main quests, or name the exception). The 12 February end date and 7:59 Dubai time are correct."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "لا تستهلك المهمات الرئيسية المؤدية إليه نقاط AP",
+     "why": "The Arabic says all the main quests leading to the new chapter cost no AP. The source excludes some main quests from the 0 AP campaign: Part 2 chapters 5.5 and 6.5, pseudo-singularities I to IV, and main interludes. The writer should limit the claim (e.g. to most of the main quests, or name the exception). The 12 February end date and 7:59 Dubai time are correct."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "لا تستهلك المهمات الرئيسية المؤدية إليه نقاط AP",
+     "why": "The Arabic says all the main quests leading to the new chapter cost no AP. The source excludes some main quests from the 0 AP campaign: Part 2 chapters 5.5 and 6.5, pseudo-singularities I to IV, and main interludes. The writer should limit the claim (e.g. to most of the main quests, or name the exception). The 12 February end date and 7:59 Dubai time are correct."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "لا تستهلك المهمات الرئيسية المؤدية إليه نقاط AP",
+     "why": "The Arabic says all the main quests leading to the new chapter cost no AP. The source excludes some main quests from the 0 AP campaign: Part 2 chapters 5.5 and 6.5, pseudo-singularities I to IV, and main interludes. The writer should limit the claim (e.g. to most of the main quests, or name the exception). The 12 February end date and 7:59 Dubai time are correct."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T07:14:07Z",
+   "by": "helper-fgo-3",
+   "hash_read": "33c713bbb13c3041c951d92377f131521cc624ff7dcc8a677fcbefc6dcd1d1a5",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_threads",
+     "text": "مهمة Past Chaldea",
+     "why": "Past Chaldea في المصدر جزء كامل من القصة يضم مهمات رئيسية، وليس مهمة واحدة؛ يفهم القارئ أن إنهاء مهمة واحدة يكفي."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_threads",
+     "text": "مهمة Past Chaldea",
+     "why": "Past Chaldea في المصدر جزء كامل من القصة يضم مهمات رئيسية، وليس مهمة واحدة؛ يفهم القارئ أن إنهاء مهمة واحدة يكفي."
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "other",
+ "held": {
+  "at": "2027-01-01T07:14:07Z",
+  "reason": "meaning: مهمة Past Chaldea (Past Chaldea في المصدر جزء كامل من القصة يضم مهمات رئيسية، وليس مهمة واحدة؛ يفهم القارئ أن إنهاء مهمة واحدة يكفي.); meaning: مهمة Past Chaldea (Past Chaldea في المصدر جزء كامل من القصة يضم مهمات رئيسية، وليس مهمة واحدة؛ يفهم القارئ أن إنهاء مهمة واحدة يكفي.)"
+ }
+}

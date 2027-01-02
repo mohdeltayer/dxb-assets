@@ -1,0 +1,54 @@
+{
+ "story": "2026-12-30-steam-new-releases-ai-disclosures-48h",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T18:14:31Z",
+   "by": "sonnet-reader-1812",
+   "hash_read": "bb8735bdb406a3677fe91c8e003573bb9626a7ea8988b8c0825491812407feb1",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T18:16:02Z",
+   "by": "sonnet-reader-1816",
+   "hash_read": "73a1a889c1e8945207de2f4420d301345ef5c68cf92cb5be456b95444509d047",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "story_headline",
+     "text": "ثلثا ألعاب Steam الجديدة تعلن استخدام الذكاء الاصطناعي",
+     "why": "No time window in either story field, so a viewer takes this as the general share of new Steam games. The source supports about two thirds only for a few days (220 of 321 on 28-29 December). For 2026 as a whole it gives 15,000+ of 36,000, well under half. The period (28 and 29 December) must appear in the story text."
+    },
+    {
+     "kind": "meaning",
+     "field": "story_support",
+     "text": "من بين الألعاب الجديدة أقرّت صفحات 220 من 321 بذلك",
+     "why": "Omits the dates, so 321 reads as all the new games. The sentence is also awkward: «من بين الألعاب الجديدة» followed by «220 من 321» says the set twice. The writer should rewrite it with the period."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T18:16:43Z",
+   "by": "sonnet-reader-1817",
+   "hash_read": "300cbe5af2366c61db998b396dd350b5cde676894c4ed5ad5569f159f77d60ad",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-300cbe5af236",
+  "hash": "300cbe5af2366c61db998b396dd350b5cde676894c4ed5ad5569f159f77d60ad",
+  "at": "2026-12-30T18:16:43Z",
+  "by": "sonnet-reader-1817",
+  "round": 3
+ }
+}

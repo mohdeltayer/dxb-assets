@@ -1,0 +1,39 @@
+{
+ "story": "2026-12-31-gta-vi-hidden-reduce-vignetting-option",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2027-01-01T01:54:38Z",
+   "by": "sonnet-a9b5",
+   "file": "cards/2027-01/gta-vi-reduce-vignetting-direct-reel-v1.mp4",
+   "sha": "99917c1d5f3409d52e3f1b6ec48abfa629b4a0db0eab17597d194edd0351cd56",
+   "cap_hash": "721b199a91519a892e58b50e8efb28dd818b9eb3004b88785e605633ed4f7762",
+   "believes": [
+    "A dataminer (Tex2) reports that a recent GTA VI update added a hidden 'Reduce Vignetting' option that softens the camera's darkening at the screen edges",
+    "The option is still hidden from the settings menu",
+    "Rockstar has not announced it or said when it will be available",
+    "This is a leak or datamine reported by Insider Gaming and Pure Xbox, not an official Rockstar announcement"
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s to 23.0s (persistent headline)",
+     "text": "منقّب: خيار مخفي في GTA VI يخفّف تعتيم",
+     "why": "The headline stops mid-phrase: 'تعتيم' (darkening) has no object. It needs something like 'تعتيم الحواف' or 'تعتيم أطراف الشاشة'. An Arabic viewer reads it as a cut-off, broken sentence, and it stays on screen for the whole body of the Reel.",
+     "owner": "final"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تعتيم أخف لحواف GTA VI",
+     "why": "Reads as 'lighter darkening for the edges of GTA VI'. The source means the edges of the screen (حواف الشاشة)."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

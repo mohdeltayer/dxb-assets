@@ -1,0 +1,642 @@
+{
+ "name": "injustice-3-guide-direct",
+ "out": "cards/2027-01/injustice-3-guide-direct-reel-v2.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2027-01-01-injustice-3-guide"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "assets station",
+   "detail": "1 kept key art of another game skipped"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: inj-a.mp4 at 0.0 s: too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: inj-a.mp4 at 6.9 s: too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: inj-b.mp4 at 0.0 s: soft or blurred (3.9); too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: inj-b.mp4 at 3.2 s: soft or blurred (2.7); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: inj-b.mp4 at 6.4 s: soft or blurred (4.0); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 2: 6.9 -> 5.53 s (file 9.60 s)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.0 s at 10.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.9); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.7)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: soft or blurred (4.0)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.3 s of 5.4 s: shot 1 lengthened by 1.2 s"
+  }
+ ],
+ "job_to_pass_min": 7.3,
+ "at": "2027-01-01T04:47:08Z",
+ "findings": [],
+ "notes": [
+  "length 20.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.0 s at 10.8 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 10.4, \"still_share\": 0.073, \"longest_still\": 1.7, \"cuts_per_10s\": 5.6, \"held_under_text\": 0.004, \"secs\": 23.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 1",
+   "rule": "shot_timing",
+   "what": "starts after the scene cut at 3.93 s and keeps 2.43 s",
+   "before": [
+    "inj-a.mp4",
+    3.2,
+    3.2,
+    [
+     [
+      0.0,
+      0.515
+     ],
+     [
+      0.733,
+      0.424
+     ]
+    ]
+   ],
+   "after": [
+    "inj-a.mp4",
+    3.97,
+    2.43,
+    [
+     [
+      0.0,
+      0.515
+     ],
+     [
+      0.733,
+      0.424
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 2",
+   "rule": "fill",
+   "what": "lengthened 3.20 to 3.97 s to keep the time shot 1 gave up",
+   "before": 3.2,
+   "after": 3.97
+  },
+  {
+   "where": "shot 4",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.99 s, the clean part before the scene cut at 6.23 s",
+   "before": [
+    "inj-b.mp4",
+    3.2,
+    3.2,
+    [
+     [
+      0.0,
+      0.492
+     ],
+     [
+      2.033,
+      0.841
+     ],
+     [
+      3.033,
+      0.203
+     ]
+    ]
+   ],
+   "after": [
+    "inj-b.mp4",
+    3.2,
+    2.99,
+    [
+     [
+      0.0,
+      0.492
+     ],
+     [
+      2.033,
+      0.841
+     ],
+     [
+      3.033,
+      0.203
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "fill",
+   "what": "lengthened 3.20 to 3.41 s to keep the time shot 4 gave up",
+   "before": 3.2,
+   "after": 3.41
+  },
+  {
+   "where": "shot 5",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.36 s, the clean part before the scene cut at 8.80 s",
+   "before": [
+    "inj-b.mp4",
+    6.4,
+    3.2,
+    [
+     [
+      0.0,
+      0.567
+     ],
+     [
+      1.3,
+      0.572
+     ],
+     [
+      2.133,
+      0.535
+     ]
+    ]
+   ],
+   "after": [
+    "inj-b.mp4",
+    6.4,
+    2.36,
+    [
+     [
+      0.0,
+      0.567
+     ],
+     [
+      1.3,
+      0.572
+     ],
+     [
+      2.133,
+      0.535
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "fill",
+   "what": "0.84 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 0",
+   "rule": "subject_drift",
+   "what": "trimmed to 2.70 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "inj-a.mp4",
+    0.0,
+    3.2,
+    [
+     [
+      0.0,
+      0.471
+     ]
+    ]
+   ],
+   "after": [
+    "inj-a.mp4",
+    0.0,
+    2.7,
+    [
+     [
+      0.0,
+      0.471
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 0",
+   "rule": "fill",
+   "what": "0.50 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 2",
+   "rule": "subject_drift",
+   "what": "moved from 6.40 to 6.90 s, the nearest stretch of the same source with the subject inside",
+   "before": [
+    "inj-a.mp4",
+    6.4,
+    3.97,
+    [
+     [
+      0.0,
+      0.365
+     ]
+    ]
+   ],
+   "after": [
+    "inj-a.mp4",
+    6.9,
+    3.97,
+    [
+     [
+      0.0,
+      0.365
+     ]
+    ]
+   ]
+  }
+ ],
+ "job_sha": "970c03bd5329f83578873337cf398bd81cc9e861",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/injustice-3-guide-direct-look-1.jpg",
+  "cards/2027-01/injustice-3-guide-direct-look-2.jpg",
+  "cards/2027-01/injustice-3-guide-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_hard_rock (an explainer over gameplay; our music)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "1 kept key art of another game skipped"
+  }
+ },
+ "job_path": "jobs/done/injustice-3-guide-direct.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.1,
+  "fetch": 0.09,
+  "shots": 1.09,
+  "checks": 1.6,
+  "render": 2.64,
+  "after": 0.48,
+  "upload": 0.07,
+  "job": 5.92
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "trailer gameplay at full width",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "subject_person": false,
+  "person_photo": "none",
+  "name": "injustice-3-guide-direct",
+  "story": "2027-01-01-injustice-3-guide",
+  "game": "Injustice 3",
+  "game_short": "Injustice 3",
+  "game_aliases": [
+   "Injustice 3",
+   "Injustice™ 3"
+  ],
+  "genre": [
+   "fighting"
+  ],
+  "label": "دليل",
+  "chip": "دليل",
+  "certainty": "ours",
+  "kind_news": "news",
+  "headline": "دليلك إلى\nلعبة Injustice 3",
+  "source": "المصدر: Steam",
+  "date": "2027-01-01",
+  "footage_source": "https://store.steampowered.com/app/4266320/",
+  "spoken": "هذا الجزء الثالث من سلسلة قتال أبطال DC، ويطوّره استوديو NetherRealm. يصدر يوم 27 أبريل 2027 على PS5 و Xbox Series و Switch 2 و PC. وتذكر صفحته على Steam دبلجة صوتية كاملة بالعربية.",
+  "footage": [
+   {
+    "file": "inj-a.mp4",
+    "repo": "live/2027-01-01/inj-a.mp4",
+    "game": "Injustice 3",
+    "exact_game_ok": true,
+    "seconds": 9.6,
+    "start": 0,
+    "own_trailer": true,
+    "note": "gameplay of the Official Reveal Trailer (Steam app 4266320), first half"
+   },
+   {
+    "file": "inj-b.mp4",
+    "repo": "live/2027-01-01/inj-b.mp4",
+    "game": "Injustice 3",
+    "exact_game_ok": true,
+    "seconds": 9.8,
+    "start": 0,
+    "own_trailer": true,
+    "note": "gameplay of the Official Reveal Trailer (Steam app 4266320), second half"
+   },
+   {
+    "file": "inj-cover.jpg",
+    "repo": "live/2027-01-01/inj-cover.jpg",
+    "game": "Injustice 3",
+    "exact_game_ok": true,
+    "kind": "keyart",
+    "subject": true,
+    "note": "official Steam hero capsule, app 4266320"
+   }
+  ],
+  "shots": [
+   [
+    "inj-a.mp4",
+    0.0,
+    2.7,
+    [
+     [
+      0.0,
+      0.471
+     ]
+    ]
+   ],
+   [
+    "inj-a.mp4",
+    3.97,
+    2.43,
+    [
+     [
+      0.0,
+      0.515
+     ],
+     [
+      0.733,
+      0.424
+     ]
+    ]
+   ],
+   [
+    "inj-a.mp4",
+    6.9,
+    3.97,
+    [
+     [
+      0.0,
+      0.365
+     ]
+    ]
+   ],
+   [
+    "inj-b.mp4",
+    0.0,
+    3.41,
+    [
+     [
+      0.0,
+      0.719
+     ],
+     [
+      1.7,
+      0.596
+     ]
+    ]
+   ],
+   [
+    "inj-b.mp4",
+    3.2,
+    2.99,
+    [
+     [
+      0.0,
+      0.492
+     ],
+     [
+      2.033,
+      0.841
+     ],
+     [
+      3.033,
+      0.203
+     ]
+    ]
+   ],
+   [
+    "inj-b.mp4",
+    6.4,
+    2.36,
+    [
+     [
+      0.0,
+      0.567
+     ],
+     [
+      1.3,
+      0.572
+     ],
+     [
+      2.133,
+      0.535
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "هذا الجزء الثالث من سلسلة قتال أبطال DC،\nويطوّره استوديو NetherRealm.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    3,
+    [
+     [
+      "يصدر يوم 27 أبريل 2027 على PS5\nو Xbox Series و Switch 2 و PC.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "وتذكر صفحته على Steam\nدبلجة صوتية كاملة بالعربية.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: Steam · اللقطات من عرض الكشف",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "inj-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "inj-cover.jpg",
+    0
+   ]
+  ],
+  "hook": "دليلك إلى\nلعبة Injustice 3",
+  "hook_short": "دليلك إلى\nلعبة Injustice 3",
+  "opener_hook": "دليلك إلى\nلعبة Injustice 3",
+  "hook_first": {
+   "block": "لعبة Injustice 3",
+   "line": "بدبلجة صوتية عربية",
+   "line_at": "below"
+  },
+  "bed_reason": "an explainer over gameplay; our music",
+  "game_footage": false,
+  "out": "cards/2027-01/injustice-3-guide-direct-reel-v2.mp4",
+  "decision_log": {
+   "new": "a guide to Injustice 3: 27 April 2027, Arabic voice-over per Steam",
+   "cover": "(d) the game's official Steam hero capsule (Superman and Batman, logo)",
+   "music": "our bed",
+   "shots": "gameplay only; left out the carried-body and chained-figure shots"
+  },
+  "texts": {
+   "instagram": "دليلك إلى Injustice 3\n\nدليل: الجزء الثالث من سلسلة القتال بأبطال DC، من تطوير استوديو NetherRealm ونشر Warner Bros. Games. تدور قصته حول سوبرمان الذي يسعى إلى فرض سيطرته المطلقة، وباتمان الذي يجمع مقاومة في وجهه. يصدر يوم 27 أبريل 2027 على PS5 وXbox Series X|S وSwitch 2 وPC، وتذكر صفحته على Steam دبلجة صوتية كاملة بالعربية.\n\nالمصدر: متجر Steam وموقع Injustice.com\n\n#ألعاب #أخبار_الألعاب #Injustice3 #DC",
+   "instagram_first_comment": "المصدر: متجر Steam وموقع Injustice.com",
+   "x": "دليل: لعبة القتال Injustice 3 تصدر يوم 27 أبريل 2027 على PS5 وXbox Series X|S وSwitch 2 وPC، وتذكر صفحتها على Steam دبلجة صوتية كاملة بالعربية.",
+   "reel_x": "دليل: لعبة القتال Injustice 3 تصدر يوم 27 أبريل 2027 على PS5 وXbox Series X|S وSwitch 2 وPC، وتذكر صفحتها على Steam دبلجة صوتية كاملة بالعربية.",
+   "threads": "دليل: لعبة القتال Injustice 3 تصدر يوم 27 أبريل 2027 على PS5 وXbox Series X|S وSwitch 2 وPC، وتذكر صفحتها على Steam دبلجة صوتية كاملة بالعربية.\n\nالمصدر: متجر Steam وموقع Injustice.com",
+   "reel_threads": "دليل: لعبة القتال Injustice 3 تصدر يوم 27 أبريل 2027 على PS5 وXbox Series X|S وSwitch 2 وPC، وتذكر صفحتها على Steam دبلجة صوتية كاملة بالعربية.\n\nالمصدر: متجر Steam وموقع Injustice.com"
+  },
+  "jingle": "rec_hard_rock",
+  "sound": "rec_hard_rock",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "art_skip": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/library_600x900_2x.jpg?t=1793829728"
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "inj-a.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "inj-b.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "inj-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.0
+  },
+  "stations": {
+   "assets": {
+    "result": "fixed",
+    "at": "2027-01-01T04:41:06Z",
+    "what": "1 kept key art of another game skipped"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2027-01-01T04:41:06Z",
+    "what": "1 kept key art of another game skipped",
+    "station": "assets"
+   }
+  ]
+ }
+}

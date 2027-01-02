@@ -1,0 +1,107 @@
+{
+ "story": "2026-12-29-sakaguchi-final-fantasy-40th-anniversary",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T13:13:33Z",
+   "by": "ac335c42e51bbd0e5",
+   "hash_read": "8c5900d3fbab6e1bea1cf51bda277b33a6df029df15b5b4543b010fb720a18f7",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "label",
+     "field": "label",
+     "text": "حوار",
+     "why": "«حوار» مخصص للمقابلات فقط، والمصدر تعليق قصير ضمن استطلاع نهاية العام الذي شارك فيه 182 صانع ألعاب، لا مقابلة. يلزم اختيار وسم يناسب نوع الخبر."
+    },
+    {
+     "kind": "label",
+     "field": "post_x",
+     "text": "حوار",
+     "why": "«حوار» مخصص للمقابلات فقط، والمصدر تعليق قصير ضمن استطلاع نهاية العام الذي شارك فيه 182 صانع ألعاب، لا مقابلة. يلزم اختيار وسم يناسب نوع الخبر."
+    },
+    {
+     "kind": "label",
+     "field": "post_threads",
+     "text": "حوار",
+     "why": "«حوار» مخصص للمقابلات فقط، والمصدر تعليق قصير ضمن استطلاع نهاية العام الذي شارك فيه 182 صانع ألعاب، لا مقابلة. يلزم اختيار وسم يناسب نوع الخبر."
+    },
+    {
+     "kind": "label",
+     "field": "post_quick_x",
+     "text": "حوار",
+     "why": "«حوار» مخصص للمقابلات فقط، والمصدر تعليق قصير ضمن استطلاع نهاية العام الذي شارك فيه 182 صانع ألعاب، لا مقابلة. يلزم اختيار وسم يناسب نوع الخبر."
+    },
+    {
+     "kind": "label",
+     "field": "post_quick_threads",
+     "text": "حوار",
+     "why": "«حوار» مخصص للمقابلات فقط، والمصدر تعليق قصير ضمن استطلاع نهاية العام الذي شارك فيه 182 صانع ألعاب، لا مقابلة. يلزم اختيار وسم يناسب نوع الخبر."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T13:14:13Z",
+   "by": "a5bd16612c1c86da0",
+   "hash_read": "6c67ce80821637ba0a24a65dc6bc17566292c287ae7da8e1096f11f7d3e0da03",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T19:25:05Z",
+   "by": "aa693ffa564a046a4",
+   "hash_read": "6ebc402c038081e36c0fdfd3708cb52bb7bd0ab2bf1e65e993550b74e7e45b72",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "ساكاغوتشي يشارك\nأربعينية Final Fantasy",
+     "to": "ساكاغوتشي يشارك\nفي أربعينية Final Fantasy"
+    },
+    {
+     "field": "hook_first_line",
+     "from": "أربعينية Final Fantasy",
+     "to": "في أربعينية Final Fantasy"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "hook",
+     "text": "ساكاغوتشي يشارك\nأربعينية Final Fantasy",
+     "why": "«يشارك» بمعنى الحضور أو الإسهام يتعدى بـ«في»؛ وبدونها تقرأ الجملة «يشارك الأربعينيةَ» كأنها شريك لها. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ساكاغوتشي يشارك\nفي أربعينية Final Fantasy"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_short",
+     "text": "ساكاغوتشي يشارك\nأربعينية Final Fantasy",
+     "why": "«يشارك» بمعنى الحضور أو الإسهام يتعدى بـ«في»؛ وبدونها تقرأ الجملة «يشارك الأربعينيةَ» كأنها شريك لها. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ساكاغوتشي يشارك\nفي أربعينية Final Fantasy"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T19:25:48Z",
+   "by": "a45f4cd24935fcee0",
+   "hash_read": "b1c38157f20797c0cc5ecacee6d698696f22189b7aea3a53a1bd9f9a241f6d70",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-b1c38157f207",
+  "hash": "b1c38157f20797c0cc5ecacee6d698696f22189b7aea3a53a1bd9f9a241f6d70",
+  "at": "2026-12-29T19:25:48Z",
+  "by": "a45f4cd24935fcee0",
+  "round": 4
+ }
+}

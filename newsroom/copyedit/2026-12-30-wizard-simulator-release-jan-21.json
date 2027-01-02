@@ -1,0 +1,54 @@
+{
+ "story": "2026-12-30-wizard-simulator-release-jan-21",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T15:12:29Z",
+   "by": "a7125bb00b1c01218",
+   "hash_read": "8a38d0d766bf1751b622e192e1035498ebef686ccbaded66e91a556174c2778f",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T13:23:40Z",
+   "by": "a9cf949fa51da31a4",
+   "hash_read": "08c02299917395d886eb8d72066a8ab627aa2d8ce540cb328892d122e4ccbeef",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_reel_x",
+     "text": "من يحضّر الجرعة المناسبة قبل أن يشتكي الزبون؟",
+     "why": "The question says the right potion is prepared before the customer complains. In the source the customer first says what hurts, and only then is the cure found and brewed."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_reel_threads",
+     "text": "من يحضّر الجرعة المناسبة قبل أن يشتكي الزبون؟",
+     "why": "Same as post_reel_x: the source has the complaint come first, then the diagnosis and brewing."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T13:24:13Z",
+   "by": "a06942216ad55c11e",
+   "hash_read": "17277772bf0a735fc1fda57f81e783c97de46ad1cbb33fc80c292f4b528b623d",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-17277772bf0a",
+  "hash": "17277772bf0a735fc1fda57f81e783c97de46ad1cbb33fc80c292f4b528b623d",
+  "at": "2026-12-31T13:24:13Z",
+  "by": "a06942216ad55c11e",
+  "round": 3
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "story": "2027-01-01-the-house-wants-more-saudi-coop-horror",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T18:10:18Z",
+   "by": "a876fb3fbccd949f5",
+   "hash_read": "9b64732b4f00fa5c7ace0167d72f1a02904040c2e7f327d9442ec53e48652feb",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T18:25:04Z",
+   "by": "ac3999ff0abf06a3d",
+   "hash_read": "13480ce5285b26a443be9c3175e44731c15b2db0f047902394568e686dd3ce93",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "رعب بدبلجة عربية",
+     "why": "The block and hook_first_line («على Steam في 2027»), read together as the opening screen and profile-grid picture, never name the game. A viewer cannot tell which game this is about. The writer should rewrite the pair so The House Wants More is identifiable."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T18:25:32Z",
+   "by": "a153f0399ce6cfd48",
+   "hash_read": "10b4372d99c078fc9ee72c0e5db403180a44ffd8df56a470fbb4006315dcba39",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T18:31:25Z",
+   "by": "ad96bc84a5b8293a6",
+   "hash_read": "ac1f95c5955023ead8dd3174084572b1a7e70b431db53c63dd480dbbaf8ea7fc",
+   "claims": 13,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-ac1f95c59550",
+  "hash": "ac1f95c5955023ead8dd3174084572b1a7e70b431db53c63dd480dbbaf8ea7fc",
+  "at": "2027-01-01T18:31:25Z",
+  "by": "ad96bc84a5b8293a6",
+  "round": 4
+ }
+}

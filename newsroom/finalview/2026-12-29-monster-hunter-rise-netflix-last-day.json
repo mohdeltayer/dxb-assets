@@ -1,0 +1,86 @@
+{
+ "story": "2026-12-29-monster-hunter-rise-netflix-last-day",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T18:43:06Z",
+   "by": "a4d6ea4996ad08e29",
+   "file": "cards/2026-12/mh-rise-netflix-last-day-direct-reel.mp4",
+   "sha": "085fba0dd30969153245eee4b23025eda91b393074ce8346ba152a72458dc346",
+   "cap_hash": "dc3dc615516ce72da1b83f5989021b97a68133504cb3b18e23f4b1883f20021a",
+   "believes": [
+    "Monster Hunter Rise is leaving Netflix; according to the game's Netflix page the last day to play is 30 December, or 29 in some time zones",
+    "The phone version arrived on the service in November, and neither Netflix nor Capcom has announced the removal yet",
+    "The game itself stays available on PC and home consoles"
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبة Monster Hunter / تغادر Netflix",
+     "why": "The headline drops 'Rise', so read alone it could mean Monster Hunter in general. The subtitle ('لنسخة Rise') and the Rise logo correct it.",
+     "owner": "picture"
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "آخر يوم لنسخة Rise هو 30 ديسمبر",
+     "why": "Thin grey subtitle over a busy, dark background. It is readable but faint and easy to miss on a phone.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "آخر يوم لنسخة Rise هو 30 ديسمبر",
+     "why": "The cover gives only 30 December, without the 29 December time-zone caveat in the source. The video and captions include it."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T18:58:47Z",
+   "by": "a7e5106ad167d880b",
+   "file": "cards/2026-12/mh-rise-netflix-last-day-direct-reel.mp4",
+   "sha": "085fba0dd30969153245eee4b23025eda91b393074ce8346ba152a72458dc346",
+   "cap_hash": "dc3dc615516ce72da1b83f5989021b97a68133504cb3b18e23f4b1883f20021a",
+   "believes": [
+    "Monster Hunter Rise is leaving Netflix Games; its page lists 30 December (29 in some time zones) as the last day to play",
+    "The phone version arrived on the service in November",
+    "Neither Netflix nor Capcom has announced the removal yet",
+    "The game stays available on PC and home consoles",
+    "This is an outlet report (RPG Site), not an official confirmation"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبة Monster Hunter تغادر Netflix",
+     "why": "The cover headline drops 'Rise' and could be read as about Monster Hunter in general. The hook line and the Rise logo under it correct this."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "آخر يوم لنسخة Rise هو 30 ديسمبر",
+     "why": "The hook line is thin grey text over the artwork, low in contrast and weak on a small phone, though still readable."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-085fba0dd3-dc3dc6",
+  "sha": "085fba0dd30969153245eee4b23025eda91b393074ce8346ba152a72458dc346",
+  "cap_hash": "dc3dc615516ce72da1b83f5989021b97a68133504cb3b18e23f4b1883f20021a",
+  "file": "cards/2026-12/mh-rise-netflix-last-day-direct-reel.mp4",
+  "at": "2026-12-29T18:58:47Z",
+  "by": "a7e5106ad167d880b"
+ }
+}

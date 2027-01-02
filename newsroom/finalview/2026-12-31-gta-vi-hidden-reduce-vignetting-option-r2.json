@@ -1,0 +1,51 @@
+{
+ "story": "2026-12-31-gta-vi-hidden-reduce-vignetting-option-r2",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T06:06:31Z",
+   "by": "a71ae61c76a720b0a",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/1d9975a0-de37-5ae3-84f4-53877e51b062/scratchpad/gi/gta.mp4",
+   "sha": "81d28c91783737a9996b419e2e08ae3730f002fc73787885d95c21f3a79ca076",
+   "cap_hash": "721b199a91519a892e58b50e8efb28dd818b9eb3004b88785e605633ed4f7762",
+   "believes": [
+    "A dataminer named Tex2 says a recent GTA VI update added a hidden option called Reduce Vignetting that softens the darkening at the screen edges.",
+    "The option is still hidden from the settings menu; Rockstar has not announced it or said when it will be available.",
+    "This is a leak / datamine, not a confirmed feature."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تعتيم أخف للحواف / خيار مخفي في GTA VI",
+     "why": "The cover headline does not name the dataminer, and on its own could read as a lighter vignette already being on offer. The تسريب chip and the words 'hidden option' keep it within the source, and the Reel attributes it to Tex2."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "ويقول المنقّب Tex2 إن روكستار تستطيع تفعيله من خوادمها، ولم تعلن الشركة ذلك",
+     "why": "The server-side activation detail is in the source (Tex2) but not in the Reel. 'ولم تعلن الشركة ذلك' is also slightly ambiguous about what was not announced. It does not contradict the Reel."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "ويقول المنقّب Tex2 إن روكستار تستطيع تفعيله من خوادمها، ولم تعلن الشركة ذلك",
+     "why": "Same as the X caption: an extra detail not shown in the Reel, supported by the source."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-81d28c9178-721b19",
+  "sha": "81d28c91783737a9996b419e2e08ae3730f002fc73787885d95c21f3a79ca076",
+  "cap_hash": "721b199a91519a892e58b50e8efb28dd818b9eb3004b88785e605633ed4f7762",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/1d9975a0-de37-5ae3-84f4-53877e51b062/scratchpad/gi/gta.mp4",
+  "at": "2027-01-01T06:06:31Z",
+  "by": "a71ae61c76a720b0a"
+ }
+}

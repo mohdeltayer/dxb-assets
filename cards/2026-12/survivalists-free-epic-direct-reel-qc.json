@@ -1,0 +1,365 @@
+{
+ "name": "survivalists-free-epic-direct",
+ "out": "cards/2026-12/survivalists-free-epic-direct-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-29-the-survivalists-free-epic-dec-30"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.5 s at 0.0, 4.4 s at 8.6, 4.3 s at 13.2, 5.7 s at 21.3 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «المصدر: Epic Games Store · اللقطات من عرض Team17» -> «المصدر: Epic Games Store · اللقطات: عرض Team17» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 43.4 (still_share 0.418, longest still 5.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "c",
+   "why": "blocked (end slate): the official still survivalists-cover.jpg with slow motion"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "c",
+   "why": "blocked (end slate): the official still survivalists-cover.jpg with slow motion"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "c",
+   "why": "blocked (end slate): the official still survivalists-cover.jpg with slow motion"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "5.9 s of 6.9 s: shot 1 lengthened by 1.06 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "4.1 s of 6.6 s: shot 5 lengthened by 2.62 s"
+  }
+ ],
+ "job_to_pass_min": 9.1,
+ "at": "2026-12-29T18:51:18Z",
+ "findings": [],
+ "notes": [
+  "length 27.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.5 s at 0.0, 4.4 s at 8.6, 4.3 s at 13.2, 5.7 s at 21.3 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 43.4, \"still_share\": 0.418, \"longest_still\": 5.1, \"cuts_per_10s\": 2.04, \"held_under_text\": 0.041, \"secs\": 29.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the"
+  }
+ ],
+ "job_sha": "8be4c9b43b1d3d5dfb57f08abd3c8aa8a08b3a17",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 2.13,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/survivalists-free-epic-direct-reel-look-1.jpg",
+  "cards/2026-12/survivalists-free-epic-direct-reel-look-2.jpg",
+  "cards/2026-12/survivalists-free-epic-direct-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_light (a free-game notice over gameplay clips: our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/survivalists-free-epic-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.06,
+  "shots": 3.13,
+  "checks": 0.87,
+  "render": 3.08,
+  "after": 0.49,
+  "upload": 0.07,
+  "job": 7.65
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "تقدّمها Epic Games Store دون مقابل حتى\nالساعة 8:00 من مساء الأربعاء 30 ديسمبر بتوقيت دبي.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    3,
+    [
+     [
+      "وهي لعبة بقاء وبناء من Team17\nفي عالم The Escapists، تدرّبون فيها\nالقرود على مساعدتكم في مهامكم اليومية.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "وتتسع للعب مع ما يصل إلى ثلاثة أصدقاء،\nوتدعم اللغة العربية كما تذكر\nصفحتها على Steam.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "game_footage": false,
+  "name": "survivalists-free-epic-direct",
+  "story": "2026-12-29-the-survivalists-free-epic-dec-30",
+  "game": "The Survivalists",
+  "game_short": "Survivalists",
+  "game_key": "the survivalists",
+  "game_aliases": [
+   "The Survivalists",
+   "Survivalists"
+  ],
+  "genre": [
+   "adventure",
+   "indie"
+  ],
+  "label": "السعر",
+  "chip": "السعر",
+  "certainty": "confirmed",
+  "kind_news": "news",
+  "headline": "لعبة The Survivalists\nمجانية على Epic",
+  "source": "المصدر: Epic Games Store",
+  "date": "2026-12-29",
+  "footage": [
+   {
+    "file": "survivalists-clip.mp4",
+    "repo": "live/2026-12-29/survivalists-clip.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/d883e44970ee8ab716e8100087598eaa9bca4a14/live/2026-12-29/survivalists-clip.mp4",
+    "game": "The Survivalists",
+    "exact_game_ok": true,
+    "seconds": 22.1,
+    "start": 0,
+    "note": "six clean stretches of the official Team17 Steam launch trailer, no on-screen text",
+    "own_trailer": true
+   },
+   {
+    "file": "survivalists-cover.jpg",
+    "repo": "live/2026-12-29/survivalists-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/d883e44970ee8ab716e8100087598eaa9bca4a14/live/2026-12-29/survivalists-cover.jpg",
+    "game": "The Survivalists",
+    "exact_game_ok": true,
+    "kind": "keyart",
+    "subject": true,
+    "note": "official Steam portrait key art, whole"
+   }
+  ],
+  "shots": [
+   [
+    "survivalists-clip.mp4",
+    0.1,
+    3.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "survivalists-clip.mp4",
+    3.9,
+    3.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "survivalists-clip.mp4",
+    7.4,
+    4.7,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "survivalists-clip.mp4",
+    12.4,
+    4.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "survivalists-clip.mp4",
+    17.0,
+    1.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "survivalists-clip.mp4",
+    18.6,
+    3.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "spoken": "تقدّمها Epic Games Store دون مقابل حتى الساعة 8:00 من مساء الأربعاء 30 ديسمبر بتوقيت دبي. وهي لعبة بقاء وبناء من Team17 في عالم The Escapists، تدرّبون فيها القرود على مساعدتكم في مهامكم اليومية. وتتسع للعب مع ما يصل إلى ثلاثة أصدقاء، وتدعم اللغة العربية كما تذكر صفحتها على Steam.",
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: Epic Games Store · اللقطات من عرض Team17",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "survivalists-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "survivalists-cover.jpg",
+    0
+   ]
+  ],
+  "hook": "لعبة The Survivalists\nمجانية حتى الأربعاء",
+  "opener_hook": "لعبة The Survivalists\nمجانية حتى الأربعاء",
+  "hook_short": "لعبة The Survivalists\nمجانية حتى الأربعاء",
+  "hook_first": {
+   "block": "لعبة The Survivalists\nمجانية الآن",
+   "line": "على Epic حتى مساء الأربعاء"
+  },
+  "bed_reason": "a free-game notice over gameplay clips: our bed",
+  "out": "cards/2026-12/survivalists-free-epic-direct-reel.mp4",
+  "decision_log": {
+   "new": "The Survivalists is free on Epic until Wednesday 8pm Dubai",
+   "cover": "(d) the game's own Steam portrait key art, whole; the giveaway has no art of its own",
+   "music": "our bed"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Epic feed and Steam page",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes: free until Wednesday",
+   "footage first, official": "yes: Team17 Steam trailer",
+   "credit on every clip": "yes",
+   "sound": "yes: our bed",
+   "release verbs and house rules": "yes: no em dash, Western digits",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes: The Survivalists gameplay",
+   "no graphic content in any shot": "yes: frames viewed"
+  },
+  "texts": {
+   "instagram": "السعر: لعبة The Survivalists مجانية على Epic Games Store حتى مساء الأربعاء\n\nتقدّم Epic Games Store لعبة The Survivalists دون مقابل حتى الساعة 8:00 من مساء الأربعاء 30 ديسمبر بتوقيت دبي. وهي لعبة بقاء وبناء من Team17 في عالم The Escapists، تتسع للعب مع ما يصل إلى ثلاثة أصدقاء، وتدرّبون فيها القرود على مساعدتكم. وتدعم اللغة العربية بحسب صفحتها على Steam.\n\nمن سيلعب معكم على الجزيرة؟\n\nالمصدر: Epic Games Store\n\n#ألعاب #أخبار_الألعاب #TheSurvivalists #EpicGamesStore",
+   "x": "السعر: هل تدرّبون القرود على مساعدتكم؟ لعبة البقاء The Survivalists مجانية على Epic Games Store حتى الساعة 8:00 من مساء الأربعاء 30 ديسمبر بتوقيت دبي.",
+   "threads": "السعر: هل تدرّبون القرود على مساعدتكم؟ لعبة البقاء The Survivalists مجانية على Epic Games Store حتى الساعة 8:00 من مساء الأربعاء 30 ديسمبر بتوقيت دبي.\n\nالمصدر: Epic Games Store",
+   "reel_x": "السعر: هل تدرّبون القرود على مساعدتكم؟ لعبة البقاء The Survivalists مجانية على Epic Games Store حتى الساعة 8:00 من مساء الأربعاء 30 ديسمبر بتوقيت دبي.",
+   "reel_threads": "السعر: هل تدرّبون القرود على مساعدتكم؟ لعبة البقاء The Survivalists مجانية على Epic Games Store حتى الساعة 8:00 من مساء الأربعاء 30 ديسمبر بتوقيت دبي.\n\nالمصدر: Epic Games Store"
+  },
+  "angle": {
+   "why_now": "العرض ينتهي مساء الأربعاء 30 ديسمبر بتوقيت دبي.",
+   "what_it_means_here": "يمكن إضافة اللعبة دون دفع خلال يوم واحد."
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-29T18:43:29Z",
+    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-29T18:43:29Z",
+    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

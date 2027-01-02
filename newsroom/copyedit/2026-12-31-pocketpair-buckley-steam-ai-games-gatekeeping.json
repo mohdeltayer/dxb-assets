@@ -1,0 +1,93 @@
+{
+ "story": "2026-12-31-pocketpair-buckley-steam-ai-games-gatekeeping",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-31T07:02:48Z",
+   "by": "sonnet-helper",
+   "hash_read": "a12e03893e53cd654baf12a4e08b31b0b7b51eced8d44b26bace6244022ca422",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T07:06:24Z",
+   "by": "sonnet-helper-2",
+   "hash_read": "540637ade4d1dde7087a932978c29c1ba3b181c32effc16db8f53b58bde4fed9",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T07:09:01Z",
+   "by": "sonnet-helper-3",
+   "hash_read": "042d9a49beaaa407b14fc45d6d8ea2719eea86f4bd63b38ce1ba85bbe1c6f4c8",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T07:11:55Z",
+   "by": "sonnet-helper-4",
+   "hash_read": "fe3c268465e2a803e919fc7c66287027c58b789b2fe2e211231b69e5c921c9f4",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T07:22:09Z",
+   "by": "adf945eb2456cb832",
+   "hash_read": "10d9b9308f9e7e2f514bfc5eaf58334aaf40cb9137dbd1b020c03e438d3848e7",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T07:26:42Z",
+   "by": "ad961eb5ccf1e8705",
+   "hash_read": "a3ff04123fb8408806b3c281e61984f09cc5813d9e5668a9cccf32154a5a9c74",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "يقول مسؤول في Pocketpair",
+     "why": "Read after the block (وسم لألعاب AI يتوقعه مسؤول Palworld), the line gives no fact: it is a dangling 'says an official at Pocketpair' with nothing said. It repeats the attribution and can read as a second person. The line must give the block's one fact (for example the timing or Steam, both in the source) or be left empty."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T07:27:10Z",
+   "by": "a2adc731c8e9c55ea",
+   "hash_read": "a3ff04123fb8408806b3c281e61984f09cc5813d9e5668a9cccf32154a5a9c74",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-31T07:39:17Z",
+   "by": "ac7c1c781ad0dffe1",
+   "hash_read": "4c3ec9ebfc94bcb345f7babd4ffb34d6ba67dda75b945ca08d12753ea28b6c71",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-4c3ec9ebfc94",
+  "hash": "4c3ec9ebfc94bcb345f7babd4ffb34d6ba67dda75b945ca08d12753ea28b6c71",
+  "at": "2026-12-31T07:39:17Z",
+  "by": "ac7c1c781ad0dffe1",
+  "round": 8
+ }
+}

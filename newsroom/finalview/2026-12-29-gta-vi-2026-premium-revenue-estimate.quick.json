@@ -1,0 +1,66 @@
+{
+ "story": "2026-12-29-gta-vi-2026-premium-revenue-estimate.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T16:13:34Z",
+   "by": "sonnet-viewer-1",
+   "file": "cards/quick/2026-12/2026-12-29-gta-vi-2026-premium-revenue-estimate.jpg",
+   "sha": "2b1068e312c9d8a64327558fdc7d9d8b322f97985d543beeff0e5c65d8232ae5",
+   "cap_hash": "df51c421471cc6223dc530e6d6969dacbb5635bba4f7cf01bb0bbb254fb18527",
+   "believes": [
+    "A report estimates GTA VI earned $4.84 billion in 2026, about a sixth of paid-game revenue on PC and consoles, per GamesIndustry.biz data."
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "x",
+     "text": "ما يقارب سدس إيرادات الألعاب المدفوعة",
+     "why": "The source's headline and one passage say total premium revenue, but its subtitle, lead and another passage say premium AAA titles. The caption drops the AAA qualifier (same in threads).",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "cover",
+     "text": "المصدر: GamesIndustry.biz",
+     "why": "The figures were read via Tech4Gamers; only the threads caption says so."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T16:14:44Z",
+   "by": "sonnet-viewer-2",
+   "file": "cards/quick/2026-12/2026-12-29-gta-vi-2026-premium-revenue-estimate.jpg",
+   "sha": "2b1068e312c9d8a64327558fdc7d9d8b322f97985d543beeff0e5c65d8232ae5",
+   "cap_hash": "dfd055229e8cec496ec47e0f421ecf1fa354170d9678e4251d8f14a52974572a",
+   "believes": [
+    "This is news about GTA VI, shown with its key art, dated 29 December 2026 and sourced to GamesIndustry.biz.",
+    "From the captions: a report estimates GTA VI made $4.84 billion in 2026, nearly one sixth of premium AAA game revenue on PC and consoles."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "The image has no chip or headline; it shows only the GTA VI art, the outlet's brand, the source and the date.",
+     "why": "The image alone does not say what the news is or how sure it is. The captions open with «تقرير», so nothing false is conveyed."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-2b1068e312-dfd055",
+  "sha": "2b1068e312c9d8a64327558fdc7d9d8b322f97985d543beeff0e5c65d8232ae5",
+  "cap_hash": "dfd055229e8cec496ec47e0f421ecf1fa354170d9678e4251d8f14a52974572a",
+  "file": "cards/quick/2026-12/2026-12-29-gta-vi-2026-premium-revenue-estimate.jpg",
+  "at": "2026-12-29T16:14:44Z",
+  "by": "sonnet-viewer-2"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "story": "2026-12-30-tarkov-2027-roadmap-new-location-new-ai-seasons",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T23:00:32Z",
+   "by": "sonnet-viewer-tarkov",
+   "file": "cards/2026-12/tarkov-2027-roadmap-direct-reel.mp4",
+   "sha": "e1eab7107feeb24e7058fa8465f6ef16d5e4f45525a5907ac924cde6b3046759",
+   "cap_hash": "19d18ed56b6936fe5d7e29b8737cec919570df9f29f3e3f08113d82a18f9a7d5",
+   "believes": [
+    "Destructoid reports Escape from Tarkov's tentative 2027 roadmap",
+    "Q2 brings a new location and the first version of a new bot AI",
+    "Q3 brings Season 3 and a clan system",
+    "Q4 brings Season 4"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 8s-15.5s",
+     "text": "Two-line subtitles start right at the bottom edge of the image panel",
+     "why": "The layout is tight, but the text is still fully readable.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s-15.5s",
+     "text": "لقطات الموسم الثاني من Battlestate Games (under a still key art of a blue-helmeted soldier)",
+     "why": "The on-screen credit says Season 2 footage, but this shot is still artwork, not footage. It is consistent with Tarkov, so it does not mislead about the news."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T23:01:29Z",
+   "by": "sonnet-viewer-tarkov-2",
+   "file": "cards/2026-12/tarkov-2027-roadmap-direct-reel.mp4",
+   "sha": "e1eab7107feeb24e7058fa8465f6ef16d5e4f45525a5907ac924cde6b3046759",
+   "cap_hash": "19d18ed56b6936fe5d7e29b8737cec919570df9f29f3e3f08113d82a18f9a7d5",
+   "believes": [
+    "Destructoid reports Escape from Tarkov's tentative 2027 plan.",
+    "Q2 brings a new location and the first version of a new AI for opponents.",
+    "Q3 brings Season 3 and the clan system.",
+    "Q4 brings Season 4.",
+    "The gameplay shown is Season 2 footage from Battlestate Games."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "cover",
+     "text": "خطة Tarkov 2027 تضيف موقعًا جديدًا",
+     "why": "The cover states the addition as settled. The source says the roadmap is tentative and may change. The later frames («الخطة الأولية») and the captions do say it is preliminary."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover, frames 3-5.5s, x, threads",
+     "text": "موقعًا جديدًا",
+     "why": "The source describes the Q2 location (MVD) as PvE. The Reel and captions leave that out, so a viewer may assume it is a map for every mode."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-e1eab7107f-19d18e",
+  "sha": "e1eab7107feeb24e7058fa8465f6ef16d5e4f45525a5907ac924cde6b3046759",
+  "cap_hash": "19d18ed56b6936fe5d7e29b8737cec919570df9f29f3e3f08113d82a18f9a7d5",
+  "file": "cards/2026-12/tarkov-2027-roadmap-direct-reel.mp4",
+  "at": "2026-12-29T23:01:29Z",
+  "by": "sonnet-viewer-tarkov-2"
+ }
+}

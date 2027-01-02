@@ -1,0 +1,134 @@
+{
+ "story": "2027-01-01-sly-cooper-dev-madan-sony-contact",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T12:36:22Z",
+   "by": "a4f277aa486f4c4b3",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/3cb5ab7d-5a45-543d-b5ff-2dfe8f8c20a9/scratchpad/sly-reel-v1.mp4",
+   "sha": "46aef6ef2856dcc512fb0045e602a7aad154b0c1496d99f5432825e75f98e28d",
+   "cap_hash": "3863ff8f07eda07a9bf589e0499ca299edf9f794103da677b979eba88b580872",
+   "believes": [
+    "Dev Madan, one of the people behind Sly Cooper, says Sony contacted him recently about the series",
+    "He says Sony told him Sly Cooper is the title players most ask to see return",
+    "This is an outlet report (True Gaming), and no new game has been announced"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 20.5s",
+     "text": "Logo 'SLY COOPER and the Thievius Raccoonus'",
+     "why": "The top of the large 'SLY COOPER' lettering is cut off by the picture window. The subtitle is whole and the headline spells the name, so nothing is misread.",
+     "owner": "assets"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "empty ground 50% at 0.1 s (more than 40%)",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "empty ground 50% at 0.9 s (more than 40%)",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.9 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "cover",
+     "text": "سوني تتواصل بشأن Sly Cooper / سوني تتواصل مع مبتكر Sly Cooper",
+     "why": "The headline states the contact as fact, in the present tense, while the source reports Madan saying it happened recently. The amber تقرير chip and the body text's 'يقول' carry the attribution."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Cover art sits in a middle band with large dark areas above and below",
+     "why": "Headline, chip and character are clear and readable, but the picture is not full screen, and the character's lower body is darkened behind the headline."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T12:43:28Z",
+   "by": "ab5527545b5cc6e5a",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/3cb5ab7d-5a45-543d-b5ff-2dfe8f8c20a9/scratchpad/sly2-reel-v2.mp4",
+   "sha": "ad7715b57bbc898b8e62f946c5dbd37ffbc761c124a240c0fa78414409ed7868",
+   "cap_hash": "3863ff8f07eda07a9bf589e0499ca299edf9f794103da677b979eba88b580872",
+   "believes": [
+    "True Gaming reports that Sony recently contacted Dev Madan, one of the makers of Sly Cooper",
+    "According to Madan, Sony told him Sly Cooper is the series players most want back, and he would not say more",
+    "The report mentions no announcement of a new game"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 10.5s-13.0s",
+     "text": "ورفض أن يقول المزيد عن الأمر.",
+     "why": "The source says he does not want to talk about it further; «رفض» (refused) is slightly stronger. The Instagram caption's «لم يرد قول المزيد» is closer."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "Portrait Sly shot shown as a small narrow inset",
+     "why": "Much smaller than the other footage, though the subject is still recognisable."
+    }
+   ],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T12:49:16Z",
+   "by": "ac7ad535f4da75924",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/3cb5ab7d-5a45-543d-b5ff-2dfe8f8c20a9/scratchpad/s3/sly-cooper-sony-madan-direct-reel-v3.mp4",
+   "sha": "f0d6f4ece45ed3eb6c52fca2af247d5ef25d88d7c28c6d7c0915b59d9442d290",
+   "cap_hash": "3863ff8f07eda07a9bf589e0499ca299edf9f794103da677b979eba88b580872",
+   "believes": [
+    "A report says Sony recently contacted one of the Sly Cooper creators, Dev Madan.",
+    "Sony told him Sly Cooper is the series players most ask to have back.",
+    "Dev Madan did not want to say more, and the report mentions no new game."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s-10.5s",
+     "text": "سوني تتواصل مع أحد صانعي Sly Cooper / وقالت له إن Sly Cooper أكثر ما يطلب اللاعبون عودته.",
+     "why": "On screen this is stated directly; that it is Dev Madan's own account from an interview is said only in the captions. The تقرير chip and the True Gaming source line limit the effect."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "سوني تتواصل بشأن Sly Cooper",
+     "why": "The present tense suggests contact still going on, while the source says Sony contacted him recently. The cover also does not say whom Sony contacted."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-f0d6f4ece4-3863ff",
+  "sha": "f0d6f4ece45ed3eb6c52fca2af247d5ef25d88d7c28c6d7c0915b59d9442d290",
+  "cap_hash": "3863ff8f07eda07a9bf589e0499ca299edf9f794103da677b979eba88b580872",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/3cb5ab7d-5a45-543d-b5ff-2dfe8f8c20a9/scratchpad/s3/sly-cooper-sony-madan-direct-reel-v3.mp4",
+  "at": "2027-01-01T12:49:16Z",
+  "by": "ac7ad535f4da75924"
+ }
+}

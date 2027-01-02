@@ -1,0 +1,131 @@
+{
+ "story": "2026-12-29-uk-christmas-week-physical-chart-gta-vi",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-29T13:13:33Z",
+   "by": "a608215abb2ed9688",
+   "hash_read": "9fe05a4bd3b9990f169cee4e47c4a11e7aa678323a8b089e03278767791242d3",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "وتصعد The Legend of Zelda: Ocarina of Time من المركز السادس إلى الرابع",
+     "why": "The source gives no previous position of sixth for Ocarina of Time. Its row has no last-week or this-week numbers in the text, and the article only says it 'is sticking around'. The game is fourth in the list, but the climb from sixth is not stated."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "وتصعد The Legend of Zelda: Ocarina of Time من المركز السادس إلى الرابع",
+     "why": "Same: the source does not state a previous sixth place or a rise."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "وتصعد The Legend of Zelda: Ocarina of Time من المركز السادس إلى الرابع",
+     "why": "Same: the source does not state a previous sixth place or a rise."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "وتصعد The Legend of Zelda: Ocarina of Time من المركز السادس إلى الرابع",
+     "why": "Same: the source does not state a previous sixth place or a rise."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T13:14:13Z",
+   "by": "ac97f3e9db2be04c7",
+   "hash_read": "d354eb918965f0d3e6e50827ab8eae0b5c158d5b4bd3e2a6b2f813ecef7bb950",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T14:22:17Z",
+   "by": "copy-helper-gta",
+   "hash_read": "0cc37109aa6bbb998c669e0a051d963072efa9caf5ef58dcc3ca8a843b1f9d25",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T14:25:51Z",
+   "by": "copy-helper-gta3",
+   "hash_read": "6b4a5e28f1df0280a81b120eeae0c6484e20e39b80588a081a89d445707b19a5",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "بقيت لعبة GTA VI أولى النسخ المطبوعة، وتليها لعبة EA Sports FC 27.",
+     "why": "the first line repeats the headline (لعبة GTA نسخ): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "لعبة GTA VI أولى النسخ المطبوعة",
+     "why": "Reads as 'GTA VI is the first of the printed copies', not first place in the physical sales chart. With the block it names neither sales, a chart nor Britain."
+    },
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "بقيت لعبة GTA VI أولى النسخ المطبوعة",
+     "why": "Says GTA VI 'remained the first of the printed copies'. The source says it stayed number one in the physical sales chart; the words for sales/chart are missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "بقيت لعبة GTA VI أولى النسخ المطبوعة",
+     "why": "Same fault as line1."
+    },
+    {
+     "kind": "unsupported",
+     "field": "opener_hook",
+     "text": "تتصدر GTA VI\nمبيعات بريطانيا",
+     "why": "Claims GTA VI tops UK sales overall. The source covers physical sales only."
+    },
+    {
+     "kind": "unsupported",
+     "field": "hook",
+     "text": "تتصدر GTA VI\nمبيعات بريطانيا",
+     "why": "Claims GTA VI tops UK sales overall. The source covers physical sales only."
+    },
+    {
+     "kind": "unsupported",
+     "field": "hook_short",
+     "text": "تتصدر GTA VI\nمبيعات بريطانيا",
+     "why": "Claims GTA VI tops UK sales overall. The source covers physical sales only."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T14:26:14Z",
+   "by": "copy-helper-gta4",
+   "hash_read": "ce471a535fdd973e6833c02aa2970e1039f4ccbb665cabe18dfda772d42ee87e",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "بقيت لعبة GTA VI الأولى في مبيعات النسخ المطبوعة، وتليها لعبة EA Sports FC 27.",
+     "why": "the first line repeats the headline (لعبة GTA مبيعات نسخ): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "other",
+ "held": {
+  "at": "2026-12-29T14:26:14Z",
+  "reason": "repeat: بقيت لعبة GTA VI الأولى في مبيعات النسخ المطبوعة، وتليها لعبة EA Sports FC 27. (the first line repeats the headline (لعبة GTA مبيعات نسخ): it gives the next fact (who said it, what changes, what is not confirmed))"
+ }
+}

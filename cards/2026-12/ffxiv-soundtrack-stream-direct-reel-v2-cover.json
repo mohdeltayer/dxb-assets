@@ -1,0 +1,22 @@
+{
+ "name": "ffxiv-soundtrack-stream-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: ffxiv-soundtrack-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/1fd626590b9b0fdb701a3d9a0758168615fae02a/live/2026-12-30/ffxiv-soundtrack-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/1fd626590b9b0fdb701a3d9a0758168615fae02a/live/2026-12-30/ffxiv-soundtrack-cover.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 20.77 s (was 20.80 s, old cover 2.57 s)"
+  }
+ }
+}

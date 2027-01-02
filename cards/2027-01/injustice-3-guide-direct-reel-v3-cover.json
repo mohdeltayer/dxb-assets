@@ -1,0 +1,22 @@
+{
+ "name": "injustice-3-guide-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: inj-cover-hero.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: inj-cover-hero.jpg",
+  "cover_rule4": "hook-first checks: whole face, a face in the shade of the text"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture named by the job: inj-cover-hero.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 25.30 s (was 25.30 s, old cover 2.53 s)"
+  }
+ }
+}

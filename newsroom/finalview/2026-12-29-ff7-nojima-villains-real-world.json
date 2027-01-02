@@ -1,0 +1,77 @@
+{
+ "story": "2026-12-29-ff7-nojima-villains-real-world",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T11:50:11Z",
+   "by": "sonnet-viewer-3",
+   "file": "cards/2026-12/ff7-nojima-villains-direct-reel-v1.mp4",
+   "sha": "db120f9f6ce68633bb13c29e759b33ec37af37255783d7c181debb77baf39ed8",
+   "cap_hash": "e3121be1c5f8c74b894a65da035717b53473dd5912cfa27d7661e1e46ac4e71a",
+   "believes": [
+    "In an interview with Game Informer, FINAL FANTASY VII story writer Kazushige Nojima said the team was young when it made the original game",
+    "He said seeing ideas from the game turn into reality makes him a little afraid",
+    "He feels its cartoonish villains seem, in some way, to have started appearing in the world",
+    "The gameplay shown is from Revelation"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.9 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 23s",
+     "text": "المصدر: Game Informer · 29 ديسمبر 2026",
+     "why": "The footage credit «اللقطات من Revelation» is replaced by the date for the last part, while the same Revelation footage continues."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T11:57:16Z",
+   "by": "sonnet-viewer-4",
+   "file": "cards/2026-12/ff7-nojima-villains-direct-reel-v2.mp4",
+   "sha": "adf88e0ac9795b6b331d657a51b67511aea2e6befa79da565d59ea8f3db12d4b",
+   "cap_hash": "e3121be1c5f8c74b894a65da035717b53473dd5912cfa27d7661e1e46ac4e71a",
+   "believes": [
+    "In an interview with Game Informer, Kazushige Nojima, story writer of Final Fantasy VII, said that seeing some of the original game's ideas become reality frightens him a little",
+    "He feels its cartoonish villains seem to have started appearing in the world in some way",
+    "He recalls the team was young when it made the original game",
+    "The gameplay footage is from FF7 Revelation"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "frame 3.0s (headline, all body frames)",
+     "text": "أشرارها يشبهون الواقع",
+     "why": "The headline states flatly what Nojima hedged ('almost seems ... in some ways'). The cover (كأنهم) and the body text (يبدو) keep the hedge."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frames 23.0s-28.0s",
+     "text": "المصدر: Game Informer · 29 ديسمبر 2026",
+     "why": "The 'footage from Revelation' note is replaced by the date while the same gameplay footage keeps playing. The viewer was already told earlier."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-adf88e0ac9-e3121b",
+  "sha": "adf88e0ac9795b6b331d657a51b67511aea2e6befa79da565d59ea8f3db12d4b",
+  "cap_hash": "e3121be1c5f8c74b894a65da035717b53473dd5912cfa27d7661e1e46ac4e71a",
+  "file": "cards/2026-12/ff7-nojima-villains-direct-reel-v2.mp4",
+  "at": "2026-12-29T11:57:16Z",
+  "by": "sonnet-viewer-4"
+ }
+}

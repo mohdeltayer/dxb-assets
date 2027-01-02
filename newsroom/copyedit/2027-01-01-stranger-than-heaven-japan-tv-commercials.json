@@ -1,0 +1,63 @@
+{
+ "story": "2027-01-01-stranger-than-heaven-japan-tv-commercials",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T08:13:27Z",
+   "by": "helper-ce-st1",
+   "hash_read": "3859d680aa7799ee955a9963944aa7178f154bbcc9a4bf8c38349586cc4be08d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_threads",
+     "text": "إعلان أسلوب اللعب",
+     "why": "The source calls it 「ゲーム」編, the 'Game' version: a montage of five eras and cities, fights and shows. «أسلوب اللعب» means gameplay, so a reader would take it to be a gameplay ad, which the source does not say. It should be named as the 'Game' ad."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_threads",
+     "text": "إعلان أسلوب اللعب",
+     "why": "Same as in post_threads: the source's 「ゲーム」編 is the 'Game' version, not a gameplay ad."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T08:13:51Z",
+   "by": "helper-ce-st2",
+   "hash_read": "a39c59183f533c0748481852b688fa15a7de8f6f5bbfd03a5a85821e50edc0e5",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T08:22:33Z",
+   "by": "a9b40267f571925e0",
+   "hash_read": "3c34a0bc12a1c2eece6321fbc9b44a760e32ba168bd843bdee6ecb3e50a16121",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-01T08:28:09Z",
+   "by": "aa5308a5eb054b164",
+   "hash_read": "121e046cdfc3eb2a85346685caa84e8d9b7bcf5bb62b1b350faf0cecc4c31e76",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-121e046cdfc3",
+  "hash": "121e046cdfc3eb2a85346685caa84e8d9b7bcf5bb62b1b350faf0cecc4c31e76",
+  "at": "2027-01-01T08:28:09Z",
+  "by": "aa5308a5eb054b164",
+  "round": 4
+ }
+}

@@ -27,6 +27,7 @@ Status: **Approved** (Mohammad, in the glossary or on a card) · **In use** (con
 | Facepunch | فيس بنش (Facepunch) | Proposed 9 Dec 2026 (s&box free-to-play Reel; two Arabic words for one Latin word) |
 | Kalypso Media | كاليبسو ميديا (Kalypso Media) | Proposed 9 Dec 2026 (Imperium Romanum II announcement) |
 | Game File | غيم فايل (Game File) | Proposed 9 Dec 2026 (Stephen Totilo's newsletter; PS disc deadline report) |
+| Kazushige Nojima (Final Fantasy VII story writer) | كازوشيغي نوجيما (Kazushige Nojima) | Proposed 29 Dec 2026 (p2 quick desk) |
 | Matt Karch (chief executive of Saber Interactive) | مات كارش (Matt Karch) | In use 23 Dec 2026 (Jurassic Park: Survival and Mass Effect quick posts and Reels) |
 | Jupiter (Picross developer and publisher, Kyoto) | جوبيتر | In use 28 Nov 2026 (Picross 1 million downloads sale Reel: «شركة جوبيتر (Jupiter)» at first mention, credit «المصدر: جوبيتر (Jupiter)») |
 | Team Cherry (Hollow Knight, Silksong developer, Australia) | تيم تشيري | In use 28 Nov 2026 (Silksong Sea of Sorrow trailer Reel: «فريق تيم تشيري (Team Cherry)» at first mention, credit «المصدر: تيم تشيري (Team Cherry)»; the 27 Nov post kept the Latin «فريق Team Cherry») |

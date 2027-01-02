@@ -1,0 +1,63 @@
+{
+ "story": "2026-12-31-undertale-toby-fox-asgore-early-animation",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-30T21:12:01Z",
+   "by": "ab907afbe26054e7f",
+   "hash_read": "cab1c62203a2cbdfe36ad01b16185533229246b529eeaec65cdcef1d12bb7fc3",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T21:22:19Z",
+   "by": "a6dccc89e3af6e609",
+   "hash_read": "160611cc7d035267b4039e2bbc2177c54db325aaf14dcc576a9317d25c7ed9f9",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T21:27:50Z",
+   "by": "a03816641910bc6c0",
+   "hash_read": "48b19d8f6eed1e2e32da75f83140af93efb3adf4bacb2e19cce2acac10b91d8f",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line4",
+     "text": "كانت صوره تغطي موضع القلب",
+     "why": "The source says the swing had afterimages (trailing copies) that overlapped the heart's area. «صوره» reads as 'his pictures', so the afterimage effect, which is the point of the line, is lost. The pronoun is also unclear: it could mean Asgore or the spear."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "محاولة قديمة\nلرمح Asgore",
+     "why": "Reads as 'an old attempt of/for Asgore's spear' and does not say what was attempted. The source says it was an attempt to animate the spear swing. With «من UNDERTALE» under it, a viewer cannot tell that this is about animation."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T21:28:15Z",
+   "by": "a50fddcee54c807d7",
+   "hash_read": "9e155ef5c45308e42d212563207489e23d7e4570866681fe6ef9db4a5ecbba97",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line4",
+     "text": "تغطي صور الرمح المتتابعة موضع القلب",
+     "why": "The source describes the old programmed attempt in the past ('it would have afterimages and overlap'). The present tense, with nothing tying the line to the attempt, reads as how the orange and blue attacks work in the released UNDERTALE. The line needs to be in the past and clearly about that attempt."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ],
+ "event": "other"
+}

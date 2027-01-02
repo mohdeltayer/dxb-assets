@@ -1,0 +1,73 @@
+{
+ "story": "2026-12-29-arknights-endfield-version-2-0-jan-7-trailer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T15:15:03Z",
+   "by": "a0c107336d3888425",
+   "hash_read": "74f78e06e208e317f8f4519e2398166061775d48c0f1cd90fce4568fc6d06903",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "هما Warfarin وNamtch",
+     "why": "The source says there are two new playable Operators but never names them as such. Warfarin is described as playable; Namtch only appears in 'Alongside Warfarin and Namtch', and the source text is cut off before saying Namtch is one of the two."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "هما Warfarin وNamtch",
+     "why": "Same as post_x: the source does not state that Namtch is one of the two new playable Operators."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "هما Warfarin وNamtch",
+     "why": "Same as post_x: the source does not state that Namtch is one of the two new playable Operators."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "هما Warfarin وNamtch",
+     "why": "Same as post_x: the source does not state that Namtch is one of the two new playable Operators."
+    },
+    {
+     "kind": "grammar",
+     "field": "story_headline",
+     "text": "لعبة Arknights: Endfield الإصدار 2.0",
+     "why": "Broken construction: the game name and the version are placed side by side with no link. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الإصدار 2.0 من لعبة Arknights: Endfield"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T15:15:18Z",
+   "by": "adab82792ea5b0e00",
+   "hash_read": "a78f73aa09959c1787aec4bd9e7880234bfdbc23f3217a82bcef5972d8d5fdb1",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-30T12:28:43Z",
+   "by": "ce-reader-ac08",
+   "hash_read": "dfbfc6cab206fa96e267f92144603f6a40b1b8f29a7818b86d3af32b986ee6b9",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-dfbfc6cab206",
+  "hash": "dfbfc6cab206fa96e267f92144603f6a40b1b8f29a7818b86d3af32b986ee6b9",
+  "at": "2026-12-30T12:28:43Z",
+  "by": "ce-reader-ac08",
+  "round": 3
+ }
+}

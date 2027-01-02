@@ -1,0 +1,76 @@
+{
+ "story": "2026-12-30-ps-plus-january-2027-monthly-games",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T17:51:23Z",
+   "by": "helper-fv-psp",
+   "file": "cards/2026-12/ps-plus-january-2027-games-direct-reel-v2.mp4",
+   "sha": "acf3f7b2a7447bd263a91caa5bc44bd35d8b53f82b986c95198fe17c5977797a",
+   "cap_hash": "fe3140d2d01136a2d2c9e173e5323e06e0e09974c3ad490d2866ed8c9eca7c52",
+   "believes": [
+    "PlayStation officially announced the January PS Plus monthly games.",
+    "The games are Ghost of Yōtei Legends (a standalone version), Kena: Bridge of Spirits, Party Animals and Whiskers of Winter.",
+    "All four are available to PS Plus members from 5 January 2027 until 1 February."
+   ],
+   "faults": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "frame 10.5s-13.0s",
+     "text": "«إضافة إلى Whiskers of Winter»",
+     "why": "The source title is Tails of Iron 2: Whiskers of Winter. The Reel shows only the subtitle, so viewers may not recognise the game. Both captions give the full title.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "Kena footage under «تضم القائمة Ghost of Yōtei Legends المستقلة،»",
+     "why": "The picture changes to Kena before the text does, so for a moment a viewer could take Kena for Ghost of Yōtei Legends. The next line names Kena over the same shot, and Kena is one of the announced games."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T18:28:02Z",
+   "by": "sonnet-viewer-add94",
+   "file": "cards/2026-12/ps-plus-january-2027-games-direct-reel-v3.mp4",
+   "sha": "7c518f15179c6605fd81acf0d96a9ac123570d0658b328ee8330eaf46c728a6b",
+   "cap_hash": "fe3140d2d01136a2d2c9e173e5323e06e0e09974c3ad490d2866ed8c9eca7c52",
+   "believes": [
+    "PlayStation has officially announced the PS Plus monthly games for January 2027",
+    "The games are Ghost of Yōtei Legends (standalone), Kena: Bridge of Spirits, Party Animals and Tails of Iron 2",
+    "PS Plus members can get them from 5 January to 1 February"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "Kena footage under «تضم القائمة Ghost of Yōtei Legends المستقلة»",
+     "why": "The picture changes to Kena before the text does, so for a moment Kena appears under the Ghost line. Kena is in the same list and is named on the next card."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s-8.0s",
+     "text": "«تضم / القائمة Ghost of Yōtei Legends / المستقلة،»",
+     "why": "Awkward line break leaves «تضم» alone on the first line. It is still readable."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-7c518f1517-fe3140",
+  "sha": "7c518f15179c6605fd81acf0d96a9ac123570d0658b328ee8330eaf46c728a6b",
+  "cap_hash": "fe3140d2d01136a2d2c9e173e5323e06e0e09974c3ad490d2866ed8c9eca7c52",
+  "file": "cards/2026-12/ps-plus-january-2027-games-direct-reel-v3.mp4",
+  "at": "2026-12-30T18:28:02Z",
+  "by": "sonnet-viewer-add94"
+ }
+}

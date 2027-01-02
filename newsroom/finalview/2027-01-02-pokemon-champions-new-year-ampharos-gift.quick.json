@@ -1,0 +1,58 @@
+{
+ "story": "2027-01-02-pokemon-champions-new-year-ampharos-gift.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T23:17:18Z",
+   "by": "fresh-viewer",
+   "file": "cards/quick/2027-01/2027-01-02-pokemon-champions-new-year-ampharos-gift.jpg",
+   "sha": "46189f81b3f13e3e9ff3a8c4dd8babffcec18e8636a979ee44dc21e4e9732ade",
+   "cap_hash": "dc63e36ce87aae077f645ca8dc7b70a39b0c8666deebe8abe6ee46209fd3cc4b",
+   "believes": [
+    "This is about Pokémon Champions, sourced to Nintendo (card footer).",
+    "A New Year gift (Ampharos, Ampharosite, 2027 VP) is available to anyone logging in before 14 January (captions)."
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "المصدر: نينتيندو (Nintendo)",
+     "why": "No Nintendo statement or page is in the SOURCE TEXT; the facts come from Serebii and GoNintendo (a fan news site, not Nintendo). A viewer would believe Nintendo is the source of this news, and it clashes with the amber (outlet-reported) chip. The x and threads captions credit Serebii/GoNintendo, so card and captions disagree.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T23:19:28Z",
+   "by": "fresh-viewer2",
+   "file": "cards/quick/2027-01/2027-01-02-pokemon-champions-new-year-ampharos-gift.jpg",
+   "sha": "097b8f5e345bdbca07b914fc26b78e80cdfe2bc6e6d40fbf50f15ca3af24ecf8",
+   "cap_hash": "dc63e36ce87aae077f645ca8dc7b70a39b0c8666deebe8abe6ee46209fd3cc4b",
+   "believes": [
+    "Pokémon Champions is giving a New Year gift now: Ampharos, Ampharosite and 2027 VP to players who log in before 14 January 2027, as reported by Serebii"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "لمن يسجّل الدخول قبل 14 يناير",
+     "why": "The real cutoff is 05:59 Dubai time on 14 January; the short wording drops those hours. It errs early, so nobody misses the gift."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-097b8f5e34-dc63e3",
+  "sha": "097b8f5e345bdbca07b914fc26b78e80cdfe2bc6e6d40fbf50f15ca3af24ecf8",
+  "cap_hash": "dc63e36ce87aae077f645ca8dc7b70a39b0c8666deebe8abe6ee46209fd3cc4b",
+  "file": "cards/quick/2027-01/2027-01-02-pokemon-champions-new-year-ampharos-gift.jpg",
+  "at": "2027-01-01T23:19:28Z",
+  "by": "fresh-viewer2"
+ }
+}
