@@ -24433,13 +24433,23 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T17:15:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2027-01-02T17:15:00+04:00 (was: building)",
-  "since": "2027-01-02T12:46:09Z",
+  "note": "quick live 2027-01-02T13:15:18Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-02T13:15:18Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T13:15:18Z",
+  "quick_at": "2027-01-02T13:15:18Z",
+  "since": "2027-01-02T13:15:18Z",
   "slot": "2027-01-02T17:15:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-02-pokemon-champions-new-year-ampharos-gift": {
   "commission": "quick",
