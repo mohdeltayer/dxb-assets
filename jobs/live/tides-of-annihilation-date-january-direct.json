@@ -16,7 +16,7 @@
  "story_class": "news",
  "game_footage": false,
  "person_photo": "none",
- "subject_person": null,
+ "subject_person": false,
  "render_lane": "server",
  "name": "tides-of-annihilation-date-january-direct",
  "story": "2027-01-02-tides-of-annihilation-release-date-reveal-january",
@@ -205,7 +205,18 @@
   }
  ],
  "rerender": {
-  "reason": "text check refused a glued prefix",
-  "note": "the server cuts the screen lines from spoken; spoken now matches the corrected lines"
+  "reason": "person-story rule read «ممثلًا» (a representative) as an actor",
+  "note": "subject_person false: no person is the subject; fourth dispatch, next run"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: VGA4A, 2 Jan 09:59Z",
+  "not already posted (ledger find)": "not run this run",
+  "angle before lines": "yes: the January date announcement",
+  "footage first, official": "yes: the developer's Steam trailer",
+  "credit on every clip": "yes",
+  "sound": "bed: the trailer is cut into pieces",
+  "release verbs and house rules": "yes",
+  "names match names-ar": "yes: Latin names as printed",
+  "picture matches the lines": "yes"
  }
 }

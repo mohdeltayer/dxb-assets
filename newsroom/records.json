@@ -24488,13 +24488,22 @@
   "forms": {
    "reel": {
     "slot": "2027-01-02T11:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-02T11:30:00Z",
-  "since": "2027-01-02T10:59:18Z",
+  "note": "reel live 2027-01-02T11:31:04Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T11:44:28Z"
+   }
+  ],
+  "published_at": "2027-01-02T11:44:28Z",
+  "reel_at": "2027-01-02T11:44:28Z",
+  "since": "2027-01-02T11:31:04Z",
   "slot": "2027-01-02T11:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-02-vrchat-200k-users-new-year": {
   "commission": "reel",
