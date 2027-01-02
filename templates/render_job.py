@@ -3929,6 +3929,7 @@ def cover_only_run(job):
     import softgate as SG_
     co = job['cover_only']
     src, out = co['from'], co['out']
+    src_name = src
     if str(src).startswith('http'):             # the finished Reel by its public URL
         local = os.path.join(C.U, 'cover-only-src.mp4')
         os.makedirs(C.U, exist_ok=True)
@@ -3990,6 +3991,9 @@ def cover_only_run(job):
     if fault:
         raise SystemExit(f'render_job: cover only: {fault}; the old Reel stands')
     new_rung = ('picture' if kept or not OP.name_on_ground(job) else 'name')
+    if not kept:
+        import newsmusic as NM                  # a Reel on a news piece keeps it: no jingle comes back with the new cover
+        NM.relay(src_name, body, _probe_dur(body) - before)
     shutil.move(body, out)
     fr = re.sub(r'\.mp4$', '', out) + '-cover.jpg'
     subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', '0.3', '-i', out, '-frames:v', '1', '-q:v', '3', fr])
@@ -4218,6 +4222,7 @@ def run(job, draft=False):
                                                       ensure_ascii=False), flush=True)
     if job.get('intro') is not None and not draft:
         intro(job, video)                       # after the sound is final, before the checks read the file
+    cover_s = 0.0
     if job.get('opener') and not draft:         # the opening card of the new default layout (Mohammad, 1 Dec 2026)
         import opener as OP
         import softgate as SG_
@@ -4250,7 +4255,7 @@ def run(job, draft=False):
         if video != reel_:
             cover_aside(reel_, video)
             video = reel_
-        added_ = round(max(0.0, _probe_dur(video) - before_), 3)
+        added_ = cover_s = round(max(0.0, _probe_dur(video) - before_), 3)
         if job.get('voice_open') and isinstance(job['voice_open'], dict) and added_ > 0.05:
             job['voice_open']['offset'] = round(float(job['voice_open'].get('offset', 0.0)) + added_, 3)   # the cover sits
             if isinstance(job.get('voice_master'), dict):   # ahead of the body: the voice moves with the captions
@@ -4275,7 +4280,13 @@ def run(job, draft=False):
         if job.get('voice_master'):             # the four voice checks on the file that ships (Mohammad, 7 Dec 2026):
             voice_checks(job, video, VO.spec(job, C.U, ROOT))   # a failure fails qc, so the Reel never posts
     if not draft:
-        sound_station(job, 'loudness', video)   # station F3: one loudness, the end card untouched (off: nothing)
+        import newsmusic as NM                  # one music piece by kind of news, cover to end card (switch "news_music")
+        laid = NM.lay(job, video, cover_s)
+        if laid:                                # it carries its own two levels, so F3's one gain does not apply
+            _times_note(job, 'loudness', {'rule': 'F3', 'result': 'pass', 'card_untouched_from': laid['card_from'],
+                                          'what': 'news music: cover -14, lines -17 LUFS', 'news_music': laid})
+        else:
+            sound_station(job, 'loudness', video)   # station F3: one loudness, the end card untouched (off: nothing)
         first_frame_block(job, video)
     stem = os.path.splitext(out)[0]
     base = re.sub(r'-reel-v\d+$', '', stem)   # matches the workflow's ${stem%-reel-v*}, so v2 and later commit too

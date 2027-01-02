@@ -97,8 +97,6 @@ LABEL says the kind of news, the most specific that fits: متوفر الآن، 
 - Never delete a published post and never change one, unless Mohammad asks. Never post to YouTube.
 - Never take footage from YouTube, never use a downloader, never sign in anywhere for footage.
 
-END OF FILE
-
 ## Music: our bed and jingle by kind of news [28 Dec, card prod-20261228-energetic-samples]
 
 The footage's own sound comes first. This table is only for a Reel with no usable sound of its own. The server chooses;
@@ -126,3 +124,5 @@ the desk writes the right label, `kind_news` and `genre`.
 - ENERGETIC is for an exciting game: horror, thriller, action, shooter, fighting, racing. A calm game takes the other mood.
 - When both fit, the one rested longest plays. ENERGETIC has two takes, hard rock and rock anthem, in turn.
 - ENERGETIC never plays under bad news, a rumour or a leak. A report that is not confirmed never takes LAUNCH: it takes CALM.
+
+END OF FILE

@@ -24,6 +24,10 @@ on:
         default: 'done'
         type: choice
         options: [done, live, render]
+      news_music:
+        description: 'News music (templates/newsmusic.py): empty as in ops/cadence.json, 1 on, 0 off'
+        required: false
+        default: ''
 
 jobs:
   replay:
@@ -37,6 +41,7 @@ jobs:
         job: ${{ fromJSON(inputs.jobs) }}
     env:
       JOB: jobs/${{ inputs.dir || 'done' }}/${{ matrix.job }}.json
+      NEWS_MUSIC: ${{ inputs.news_music }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -133,6 +138,13 @@ jobs:
           python -m pip install -q --timeout 60 --retries 3 pyloudnorm==0.1.1
           python -c "import sys, torch; sys.path.insert(0, '$d'); import mrx; m = mrx.MRX(); m.load_state_dict(torch.load('$w', map_location='cpu', weights_only=True)); print('cocktail fork ready')"
           echo "COCKTAIL_DIR=$d" >> "$GITHUB_ENV"
+
+      - name: News music (the pieces from the private desk repository; switch "news_music")
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          QUEUE_READ_TOKEN: ${{ secrets.QUEUE_READ_TOKEN }}
+        run: python templates/newsmusic.py fetch
 
       - name: Render (15 minutes, as live)
         id: render

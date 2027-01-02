@@ -9,6 +9,8 @@ row at its own smaller size and the news row stays large.
 
 The desk writes it in the story file:
     "bundle_card": {"headline": "لعبة <name>\\n<the news>", "fact": "<about 40 letters>", "focus": [0.5, 0.5], "zoom": 1}
+"maker": "<name>" adds «من تطوير <name>» under the game's name (version C, Mohammad, 31 Dec 2026): the developer as the store page or
+its own page writes it, never a guess. Without it, with a fact on two rows, or with a name no size fits, the card is the one of before.
 "focus" (where the subject sits, 0 to 1 across and down) and "zoom" are optional. "image" and "source" too: without them the
 picture and source are the Story card's.
 
@@ -36,6 +38,8 @@ NAME, NEWS = tuple(range(56, 39, -2)), (80, 76, 72)        # a long name: its ow
 FACT, FACT2 = (54, 52, 50, 48), (44, 42)               # the fact on one row; a longer one on two smaller rows
 PIC = 899                                              # one picture height for every card: in the row X and Threads show, the
                                                        # chip, title and fact of all cards sit on one line (Mohammad, 28 Dec 2026)
+ROWS = (114, 218)                                          # the name and news baselines below the picture, no maker row
+MAKER, MAKER_ROWS = (44, 42, 40), (98, 154, 242, 323)      # the maker's sizes; the name, maker, news and fact baselines
 FOOT = 96
 MAX_ENLARGE = 2.5                                          # past this the picture is mush at full width
 SPOT = 90                                               # the blurred panel's brightest spot under white text (0 to 255)
@@ -57,6 +61,26 @@ def panel(root=QM.REPO):
             return json.load(f).get('bundle_panel') or 'plain'
     except (OSError, ValueError):
         return 'plain'
+
+
+def maker_on(root=QM.REPO):
+    try:
+        with open(os.path.join(root, 'ops', 'cadence.json'), encoding='utf-8') as f:
+            return json.load(f).get('bundle_maker') is True
+    except (OSError, ValueError):
+        return False
+
+
+def maker_row(d, name, facts):
+    """(size, row, why not) for «من تطوير <name>»: no size when the name is missing, too long for one row, or the fact has two."""
+    name = re.sub(r'^من تطوير\s+', '', ' '.join(str(name or '').split()))
+    if not name:
+        return None, None, 'no maker given'
+    if facts != 1:
+        return None, None, 'the fact takes two rows'
+    row = 'من تطوير ' + name + ('\u200e' if re.search(r'[A-Za-z0-9.!?)][.!?)]$', name) else '')
+    s = next((s for s in MAKER if width(d, row, 'Medium', s) <= COL), None)
+    return (s, row, None) if s else (None, None, 'the name is too long for one row')
 
 
 def width(d, t, weight, size):
@@ -93,24 +117,6 @@ def fact_rows(d, text):
             if len(rows) == want and not (want == 2 and lone) and all(width(d, r, 'Medium', s) <= COL for r in rows):
                 return s, rows
     return None, []
-
-
-# The line for who made the game (samples, card adv-20261229-to-p1-bundle-card-developer-line-samples): the picture's height,
-# the name, news and description rows below it, the maker's row, and its sizes. No maker, or one that fits no size:
-# today's card; in B its three rows share the taller text part, so the pictures of one post keep one height.
-MAKER = {'A': (PIC, (98, 194), (273,), None, 329, (44, 42, 40)),              # last row, the picture untouched, rows closer
-         'B': (PIC - 56, (114, 218), (306,), (284, 338), (372, 394), (48, 46, 44)),   # last row, larger, the picture 56 px shorter
-         'C': (PIC, (98, 242), (323,), None, 154, (44, 42, 40))}              # right under the game's name
-
-
-def maker_row(d, c, facts):
-    """(style, size, text) for «من تطوير <name>», or None: unknown, too long for one row, or no room beside a two-row fact."""
-    name, st = ' '.join(str(c.get('maker') or '').split()), MAKER.get(c.get('maker_style') or '')
-    if not name or not st or (facts == 2 and not st[3]):
-        return None
-    t = 'من تطوير ' + name + ('\u200e' if re.search(r'[.!?)]$', name) else '')
-    s = next((s for s in st[5] if width(d, t, 'Medium', s) <= COL), None)
-    return (st, s, t) if s else None
 
 
 def cover(im, w, h, fx=0.5, fy=0.5, zoom=1):
@@ -173,10 +179,9 @@ def build(c, out):
     for r in [r for _, r in hrows] + frows:
         if not SC.ARABIC_START.match(r):
             bad.append(f'row opens on Latin: {r}')
-    mk = maker_row(d, c, len(frows))
-    ph = mk[0][0] if mk else MAKER.get(c.get('maker_style') or '', (PIC,))[0]
-    heads, one, two = (mk[0][1], mk[0][2], mk[0][3]) if mk else ((114, 218), (306,), (284, 338)) if ph == PIC else \
-        ((126, 236), (334,), (312, 368))
+    ph = PIC
+    ms, mrow, why = maker_row(d, c.get('maker'), len(frows)) if c.get('maker_on', maker_on()) else (None, None, 'switched off')
+    heads, ones = (MAKER_ROWS[::2], MAKER_ROWS[3:]) if ms else (ROWS, (306,))
     fx, fy = c.get('focus') or (0.5, 0.5)
     whole = no_bars(QM.fetch(c['image']).convert('RGB'))
     pic, scale = cover(whole, W, ph, fx, fy, c.get('zoom') or 1)
@@ -193,12 +198,10 @@ def build(c, out):
     d.text((x1 - cw / 2, y1 - ch / 2), c['label'], font=f, anchor='mm', fill=QM.GROUND, **AR)
     for (hs, r), base in zip(hrows, (ph + y for y in heads)):
         flush(d, base, r, QM.font('Bold', hs), ink)
-    for r, base in zip(frows, (ph + y for y in (one if len(frows) == 1 else two))):
+    for r, base in zip(frows, (ph + y for y in (ones if len(frows) == 1 else (284, 338)))):
         flush(d, base, r, QM.font('Medium', fs), soft)
-    if mk:
-        at = mk[0][4]
-        flush(d, ph + (at if isinstance(at, int) else at[len(frows) - 1]), mk[2], QM.font('Medium', mk[1]), soft)
-        info.update(maker=mk[2], maker_px=mk[1])
+    if ms:
+        flush(d, ph + MAKER_ROWS[1], mrow, QM.font('Medium', ms), soft)
     top = H - FOOT
     if blur:
         line = Image.new('RGB', (W - 2 * M, 2), (255, 255, 255))
@@ -214,6 +217,7 @@ def build(c, out):
     if width(d, src, 'Medium', 34) + width(d, QM.NAME, 'Bold', 34) + 110 > COL:
         bad.append('source: too long for one footer line')
     info.update(headline=[r for _, r in hrows], headline_px=[s for s, _ in hrows], fact=frows, fact_px=fs, picture=[W, ph],
+                maker=mrow, maker_px=ms, maker_left_out=why,
                 picture_scale=round(scale, 2), source=c['source'], from_image=c['image'], problems=bad)
     if not bad:
         os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
@@ -249,7 +253,7 @@ def main():
         with open(a.json, 'w', encoding='utf-8') as f:
             json.dump(dict(info, problems=bad), f, ensure_ascii=False, indent=1)
     print('bundlecard:', 'not written: ' + '; '.join(bad) if bad else f"{a.out} headline {info['headline_px']} px, fact "
-          f"{info['fact_px']} px, picture {info['picture'][0]}x{info['picture'][1]}")
+          f"{info['fact_px']} px, developer {str(info['maker_px']) + ' px' if info['maker_px'] else 'left out: ' + info['maker_left_out']}, picture {info['picture'][0]}x{info['picture'][1]}")
     return 2 if bad else 0
 
 

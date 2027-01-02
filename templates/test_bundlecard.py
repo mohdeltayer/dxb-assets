@@ -82,6 +82,46 @@ class Card(unittest.TestCase):
         self.assertLessEqual(max(edges) - min(edges), 4, edges)
         self.assertLessEqual(abs(max(edges) - (B.W - B.M)), 3, edges)
 
+    def test_the_maker_row_sits_between_the_name_and_the_news(self):
+        info, bad = self.go(panel='plain', maker_on=True, maker='Colter Grant Robinson')
+        self.assertEqual(bad, [])
+        self.assertEqual((info['maker'], info['maker_px']), ('من تطوير Colter Grant Robinson', 44))
+        self.assertEqual(info['picture'], [1080, B.PIC])
+        im = Image.open(self.out).convert('L').point(lambda v: 255 if v > 120 else 0)
+        bands, y = [], B.PIC + 2
+        while y < 1250:                                     # four rows of text, none touching the next
+            if im.crop((0, y, 1080, y + 1)).getbbox():
+                y0 = y
+                while im.crop((0, y, 1080, y + 1)).getbbox():
+                    y += 1
+                if y - y0 > 20:
+                    bands.append((y0, y))
+            y += 1
+        self.assertEqual(len(bands), 4, bands)
+        edges = [im.crop((0, a, 1080, b)).getbbox()[2] for a, b in bands]
+        self.assertLessEqual(max(edges) - min(edges), 4, edges)
+
+    def test_without_a_maker_the_card_is_the_one_of_before(self):
+        self.go(maker_on=False)
+        old = Image.open(self.out).tobytes()
+        two = 'لعبة تعاونية عن الحفر والبناء حتى أربعة لاعبين معًا على الشبكة'
+        for k in ({}, {'maker': ' '}, {'maker': 'W' * 60}):
+            info, bad = self.go(maker_on=True, **k)
+            self.assertEqual((bad, info['maker']), ([], None))
+            self.assertTrue(info['maker_left_out'])
+            self.assertEqual(Image.open(self.out).tobytes(), old, k)
+        info, bad = self.go(maker_on=True, maker='Alfamonk', fact=two)
+        self.assertEqual((bad, info['maker'], len(info['fact'])), ([], None, 2))
+
+    def test_the_words_before_the_name_are_not_written_twice(self):
+        self.assertEqual(self.go(maker_on=True, maker='من تطوير Alfamonk')[0]['maker'], 'من تطوير Alfamonk')
+
+    def test_the_maker_switch(self):
+        os.makedirs(os.path.join(self.d, 'ops'))
+        for v, want in ((True, True), (False, False), (None, False)):
+            json.dump({} if v is None else {'bundle_maker': v}, open(os.path.join(self.d, 'ops', 'cadence.json'), 'w'))
+            self.assertEqual(B.maker_on(self.d), want)
+
     def test_the_panel_setting(self):
         os.makedirs(os.path.join(self.d, 'ops'))
         for v, want in (('blur', 'blur'), ('plain', 'plain'), (None, 'plain')):
