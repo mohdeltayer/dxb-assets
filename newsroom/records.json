@@ -24277,13 +24277,23 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T18:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2027-01-02T18:50:00+04:00 (was: building)",
-  "since": "2027-01-02T14:14:00Z",
+  "note": "quick live 2027-01-02T14:50:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-02T14:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T14:50:00Z",
+  "quick_at": "2027-01-02T14:50:00Z",
+  "since": "2027-01-02T14:50:00Z",
   "slot": "2027-01-02T18:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-02-final-fantasy-vii-toriyama-worried-original-sales": {
   "commission": "quick",
@@ -24438,13 +24448,23 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T18:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2027-01-02T18:50:00+04:00 (was: building)",
-  "since": "2027-01-02T14:14:00Z",
+  "note": "quick live 2027-01-02T14:50:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-02T14:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T14:50:00Z",
+  "quick_at": "2027-01-02T14:50:00Z",
+  "since": "2027-01-02T14:50:00Z",
   "slot": "2027-01-02T18:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-02-kitchen-wars-xbox-january-4": {
   "commission": "quick",
@@ -24551,6 +24571,11 @@
   "state": "published",
   "story_at": "2027-01-01T23:55:00Z"
  },
+ "2027-01-02-silent-hill-remake-february-reveal-rumour": {
+  "commission": "quick",
+  "since": "2027-01-02T15:11:03Z",
+  "state": "building"
+ },
  "2027-01-02-spt-tushonka-sites-close-january-14-bsg-notice": {
   "commission": "quick",
   "forms": {
@@ -24610,13 +24635,23 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T18:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2027-01-02T18:50:00+04:00 (was: building)",
-  "since": "2027-01-02T14:14:00Z",
+  "note": "quick live 2027-01-02T14:50:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-02T14:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T14:50:00Z",
+  "quick_at": "2027-01-02T14:50:00Z",
+  "since": "2027-01-02T14:50:00Z",
   "slot": "2027-01-02T18:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-02-stranger-than-heaven-spotlight-january-6": {
   "commission": "reel",
@@ -24656,17 +24691,27 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T18:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-02T15:00:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2027-01-02T15:00:00Z",
-  "since": "2027-01-02T14:31:14Z",
+  "note": "quick live 2027-01-02T14:25:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-02T14:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T14:25:00Z",
+  "quick_at": "2027-01-02T14:25:00Z",
+  "since": "2027-01-02T14:25:00Z",
   "slot": "2027-01-02T15:00:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2027-01-02-tides-of-annihilation-release-date-reveal-january": {
   "commission": "reel",
