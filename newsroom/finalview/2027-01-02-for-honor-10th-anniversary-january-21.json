@@ -1,6 +1,6 @@
 {
  "story": "2027-01-02-for-honor-10th-anniversary-january-21",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2027-01-02T14:03:31Z",
@@ -26,14 +26,39 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-02T14:18:11Z",
+   "by": "sonnet-view-fh3",
+   "file": "cards/2027-01/for-honor-10th-anniversary-jan-21-direct-reel-v3.mp4",
+   "sha": "3c5e863ba0084d2fac0fe45e84e986cc0a74658d69d5380340fb4dfea6162970",
+   "cap_hash": "58ba6d7db68142ecb627db9b32f64515b83a8462ab47a3837eba5dbe55c403a9",
+   "believes": [
+    "Ubisoft's For Honor is marking its tenth year with an in-game celebration running from 21 January to 18 February (2027).",
+    "A Throwback Festival brings back earlier in-game events.",
+    "All heroes can be played for free from 11 to 18 February.",
+    "The footage comes from an earlier Ubisoft trailer, not from new material."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "احتفالات من 21 يناير",
+     "why": "The subtitle is dim grey on a dark background in the 0.4s frame (possibly mid fade-in). It is still legible but much weaker than the headline.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "HERESY OF THE RELICS shown over the free-heroes line",
+     "why": "The on-screen title names a returning event while the Arabic text talks about free heroes. It is the same game and the event appears in the official trailer, so nothing false is conveyed."
+    }
+   ],
+   "result": "sent_back"
   }
- ],
- "approval": {
-  "id": "fv-08948264da-58ba6d",
-  "sha": "08948264dabd202be1087bfd1f2ec22d0606df89281d2c6c1f8c604338bf42ea",
-  "cap_hash": "58ba6d7db68142ecb627db9b32f64515b83a8462ab47a3837eba5dbe55c403a9",
-  "file": "cards/2027-01/for-honor-10th-anniversary-jan-21-direct-reel-v2.mp4",
-  "at": "2027-01-02T14:03:31Z",
-  "by": "sonnet-view-fh"
- }
+ ]
 }
