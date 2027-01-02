@@ -487585,5 +487585,180 @@
   "sound": "bed:rec_calm (a report about a legal step over game footage: our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "for-honor-10th-anniversary-jan-21-direct-reel-v4.mp4",
+  "profile": "standard",
+  "at": "2027-01-02T14:48Z",
+  "stages": {
+   "checks": 2.7,
+   "montage": 15.6,
+   "text": 20.2,
+   "audio": 0.5,
+   "outro": 11.8
+  },
+  "total": 51.0,
+  "lane": "selfhosted",
+  "queued_at": "2027-01-02T14:47Z",
+  "finished_at": "2027-01-02T14:48Z",
+  "render_min": 0.85,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "fh-y10s4.mp4",
+    "start": 35.82,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "fh-y10s4.mp4",
+    "start": 14.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "fh-y10s4.mp4",
+    "start": 62.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "fh-y10s4.mp4",
+    "start": 67.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "fh-y10s4.mp4",
+    "start": 56.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: for-honor-10th-art.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: for-honor-10th-art.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.19,
+   "input_tp": -5.25,
+   "gain_db": 4.25,
+   "target": -14.0,
+   "card_untouched_from": 18.533,
+   "result": "fixed",
+   "what": "body -19.2 LUFS, -5.2 dBTP: one gain of +4.25 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 2.1,
+   "still_share": 0.005,
+   "longest_still": 0.1,
+   "cuts_per_10s": 9.78,
+   "held_under_text": 0.098,
+   "secs": 18.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 8.4,
+   "shots": 182.6,
+   "checks": 49.5,
+   "render": 157.4,
+   "after": 29.8
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "moved to fh-y10s4.mp4 at 35.82 s (source text: FOR ANNIVERSARY ANNIVERSARY [text]; source text: IONOR ANNIVERSARY IONOR ANNIVERSARY)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: UNLOCK ALL HEROES HEROES; source text: UNLOCK ALL OCK ALL"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "3.9 s of 4.7 s: shot 1 lengthened by 0.96 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "6.2 s of 8.4 s: shot 4 lengthened by 2.26 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 428,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 891,
+  "peak_mem_mb": 2087,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 76084,
+  "peak_disk_mb": 77368,
+  "min_disk_free_mb": 168738,
+  "setup_min": 0.1,
+  "story": "for-honor-10th-anniversary-jan-21-direct",
+  "job_sha": "36748cbf56925f728d85303a3d29417fc141960f",
+  "dispatches": 4,
+  "sound": "bed:rec_hard_rock (the trailer is cut into pieces)",
+  "footage": true
  }
 ]
