@@ -138,7 +138,7 @@
    ]
   ]
  ],
- "spoken": "نقل موقع VGA4A عن Polygon أن ممثلًا للاستوديو حدد يناير لإعلان الموعد، دون تحديد يوم. واللعبة أكشن ومغامرة مستوحاة من أساطير الملك آرثر، يضرب فيها غزو مدينة لندن. وتخرج Gwendolyn، الناجية الوحيدة، لمقاومته، وتصدر اللعبة على PS5 وXbox Series X|S وPC.",
+ "spoken": "نقل موقع VGA4A عن Polygon أن ممثلًا للاستوديو حدد يناير لإعلان الموعد، دون تحديد يوم. واللعبة أكشن ومغامرة مستوحاة من أساطير الملك آرثر، يضرب فيها غزو مدينة لندن. وتخرج Gwendolyn، الناجية الوحيدة، لمقاومته. وتصدر على PS5 وعلى Xbox Series X|S وعلى PC.",
  "credits": [
   [
    0,
@@ -203,5 +203,9 @@
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "text check refused a glued prefix",
+  "note": "the server cuts the screen lines from spoken; spoken now matches the corrected lines"
+ }
 }
