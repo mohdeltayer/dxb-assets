@@ -1,29 +1,30 @@
 {
  "name": "games-turn-fifteen-2027-direct",
- "out": "cards/2027-01/games-turn-fifteen-2027-direct-reel-v2.mp4",
+ "out": "cards/2027-01/games-turn-fifteen-2027-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
-   "stage": "assets station",
-   "detail": "4 list shot(s) moved onto the game their line names; still y15-bl-3.jpg shown twice: the second shot on y15-cover-tl2.jpg; still y15-bl-3.jpg shown twice: the second shot on y15-tl-1.jpg; still y15-dh-0.jpg shown twice: the second shot on y15-tl-5.jpg; still y15-dh-0.jpg shown twice: the second shot on y15-xc-6.jpg"
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.5 s at 7.6 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 49.3 (still_share 0.86, longest still 2.4 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 62.8 (still_share 0.806, longest still 5.3 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [],
- "job_to_pass_min": 3.1,
- "at": "2027-01-02T09:32:18Z",
+ "job_to_pass_min": 3.2,
+ "at": "2027-01-02T09:40:41Z",
  "findings": [],
  "notes": [
-  "length 19.7 s before the end card (target 12 to 20 s)",
+  "length 22.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.5 s at 7.6 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 49.3, \"still_share\": 0.86, \"longest_still\": 2.4, \"cuts_per_10s\": 3.6, \"held_under_text\": 0.041, \"secs\": 22.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 62.8, \"still_share\": 0.806, \"longest_still\": 5.3, \"cuts_per_10s\": 1.98, \"held_under_text\": 0.087, \"secs\": 25.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [],
- "job_sha": "9e81876182d6878c79dae618ffde6b124036ab63",
- "dispatches": 3,
+ "job_sha": "1e9ee0310aa38f8f256a29124919552bd210467f",
+ "dispatches": 4,
  "source_summary": {
   "min_height": null,
   "max_zoom": 2.67,
@@ -43,20 +44,19 @@
  "shot_read": null,
  "stations": {
   "assets": {
-   "result": "fixed",
-   "what": "4 list shot(s) moved onto the game their line names; still y15-bl-3.jpg shown twice: the second shot on y15-cover-tl2.jpg; still y15-bl-3.jpg shown twice: the second shot on y15-tl-1.jpg; still y15-dh-0.jpg shown twice: the second shot on y15-tl-5.jpg; still y15-dh-0.jpg shown twice: the second shot on y15-xc-6.jpg"
+   "result": "pass",
+   "what": ""
   }
  },
  "job_path": "jobs/done/games-turn-fifteen-2027-direct.json",
  "stage_minutes": {
-  "queue": 0.02,
+  "queue": 0.03,
   "setup": 0.12,
-  "fetch": 0.07,
+  "fetch": 0.06,
   "shots": 0.01,
-  "checks": 0.2,
-  "render": 1.53,
-  "after": 0.17,
-  "upload": 0.07,
-  "job": 1.98
+  "checks": 0.21,
+  "render": 1.73,
+  "after": 0.18,
+  "job": 2.2
  }
 }
