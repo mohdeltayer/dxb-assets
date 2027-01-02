@@ -1,0 +1,438 @@
+{
+ "name": "riyadh-arc-2026-valorant-finals-direct-r2",
+ "out": "cards/2027-01/riyadh-arc-2026-valorant-finals-direct-r2-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (300 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: val-a.mp4 at 0.0 s: soft or blurred (3.8); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: val-a.mp4 at 5.4 s: soft or blurred (3.5); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 3: 5.4 -> 5.17 s (file 7.40 s); shot 4: 0.0 -> 0.0 s (file 3.40 s)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: الشرق الأوسط · اللقطات الرسمية من Riot Games» -> «المصدر: الشرق الأوسط / اللقطات الرسمية من Riot Games» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.8)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.5)"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "c",
+   "why": "no official still or key art with motion listed for this game; next step"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "none",
+   "why": "no step passed (opener 0.0 s was used by riyadh-arc-2026-valorant-finals-direct at 0.0 s within 14 days); the hook stays"
+  }
+ ],
+ "job_to_pass_min": 4.6,
+ "at": "2027-01-02T04:24:34Z",
+ "findings": [],
+ "notes": [
+  "length 15.8 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 16.3, \"still_share\": 0.192, \"longest_still\": 1.8, \"cuts_per_10s\": 6.59, \"held_under_text\": 0.011, \"secs\": 18.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: reading time: two whole clauses share one line"
+  }
+ ],
+ "job_sha": "dfbad1df0af95d02d87ccf8b6f867e42ca4d5eec",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/riyadh-arc-2026-valorant-finals-direct-r2-reel-look-1.jpg",
+  "cards/2027-01/riyadh-arc-2026-valorant-finals-direct-r2-reel-look-2.jpg",
+  "cards/2027-01/riyadh-arc-2026-valorant-finals-direct-r2-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (short cuts from several official clips: our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/riyadh-arc-2026-valorant-finals-direct-r2.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.1,
+  "fetch": 0.03,
+  "shots": 0.68,
+  "checks": 0.58,
+  "render": 1.86,
+  "after": 0.49,
+  "job": 3.65
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "game_footage": false,
+  "name": "riyadh-arc-2026-valorant-finals-direct-r2",
+  "story": "2027-01-01-riyadh-arab-regional-championship-finals-january-r2",
+  "game": "VALORANT",
+  "game_short": "VALORANT",
+  "game_key": "valorant",
+  "genre": [
+   "shooter",
+   "action"
+  ],
+  "label": "فعالية",
+  "chip": "فعالية",
+  "certainty": "reported",
+  "kind_news": "event",
+  "headline": "نهائيات عربية\nللعبة VALORANT",
+  "source": "المصدر: الشرق الأوسط",
+  "date": "2027-01-02",
+  "spoken": "تقام من 14 إلى 17 يناير 2027 في SEF Arena، بحسب الشرق الأوسط. وتستهدف النهائيات اللاعبين غير المحترفين. وتُعد VALORANT لعبة تصويب تكتيكية من Riot Games.",
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: الشرق الأوسط · اللقطات الرسمية من Riot Games",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "val-cover-916.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "val-cover-916.jpg",
+    0
+   ]
+  ],
+  "hook": "نهائيات عربية\nللعبة VALORANT",
+  "opener_hook": "نهائيات عربية\nللعبة VALORANT",
+  "hook_short": "نهائيات عربية\nللعبة VALORANT",
+  "hook_first": {
+   "block": "نهائيات عربية\nللعبة VALORANT",
+   "line": "في الرياض من 14 إلى 17 يناير"
+  },
+  "bed_reason": "short cuts from several official clips: our bed",
+  "game_aliases": [
+   "VALORANT",
+   "League of Legends"
+  ],
+  "out": "cards/2027-01/riyadh-arc-2026-valorant-finals-direct-r2-reel.mp4",
+  "footage": [
+   {
+    "file": "val-a.mp4",
+    "repo": "live/2027-01-02/val-a.mp4",
+    "seconds": 7.35,
+    "start": 0,
+    "own_trailer": true,
+    "game": "VALORANT",
+    "exact_game_ok": true,
+    "note": "official clip from Riot's playvalorant.com"
+   },
+   {
+    "file": "val-b.mp4",
+    "repo": "live/2027-01-02/val-b.mp4",
+    "seconds": 3.4,
+    "start": 0,
+    "own_trailer": true,
+    "game": "VALORANT",
+    "exact_game_ok": true,
+    "note": "official clip from Riot's playvalorant.com"
+   },
+   {
+    "file": "val-c.mp4",
+    "repo": "live/2027-01-02/val-c.mp4",
+    "seconds": 5.0,
+    "start": 0,
+    "own_trailer": true,
+    "game": "VALORANT",
+    "exact_game_ok": true,
+    "note": "official clip from Riot's playvalorant.com"
+   },
+   {
+    "file": "val-cover-916.jpg",
+    "repo": "live/2027-01-02/val-cover-916.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "game": "VALORANT",
+    "exact_game_ok": true,
+    "note": "frame of an official clip from playvalorant.com"
+   }
+  ],
+  "shots": [
+   [
+    "val-a.mp4",
+    0.0,
+    1.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "val-a.mp4",
+    1.55,
+    1.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "val-a.mp4",
+    3.0,
+    2.1,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "val-a.mp4",
+    5.4,
+    1.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "val-b.mp4",
+    0.0,
+    3.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "val-c.mp4",
+    0.0,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "val-c.mp4",
+    2.5,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    3,
+    [
+     [
+      "تقام من 14 إلى 17 يناير 2027\nفي SEF Arena، بحسب الشرق الأوسط.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    6,
+    [
+     [
+      "وتستهدف النهائيات اللاعبين غير المحترفين.\nوتُعد VALORANT لعبة تصويب\nتكتيكية من Riot Games.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "texts": {
+   "instagram": "نهائيات VALORANT ولعبة League of Legends العربية في الرياض\n\nتستضيف SEF Arena نهائيات البطولة العربية الإقليمية 2026 من 14 إلى 17 يناير 2027، بتنظيم الاتحاد السعودي للرياضات الإلكترونية مع Riot Games، بحسب الشرق الأوسط و Arab News.\n\nتضم البطولة لاعبين وفرقًا من 16 دولة في الشرق الأوسط وشمال أفريقيا، وتركّز على المواهب غير المحترفة التي تتأهل عبر تصفيات وطنية وإقليمية. ومجموع جوائز كل لعبة 15 ألف دولار.\n\nوتُعد VALORANT لعبة تصويب تكتيكية بنظام 5 ضد 5 من Riot Games، لكل شخصية فيها قدرات خاصة.\n\nالمصدر: الشرق الأوسط و Arab News\n\n#ألعاب #أخبار_الألعاب #VALORANT #الرياض",
+   "x": "من 14 إلى 17 يناير، تستضيف الرياض نهائيات البطولة العربية الإقليمية 2026 في VALORANT ولعبة League of Legends، بمشاركة 16 دولة، بحسب الشرق الأوسط.",
+   "threads": "من 14 إلى 17 يناير، تستضيف الرياض نهائيات البطولة العربية الإقليمية 2026 في VALORANT ولعبة League of Legends، بمشاركة لاعبين وفرق من 16 دولة في الشرق الأوسط وشمال أفريقيا.\n\nالمصدر: الشرق الأوسط و Arab News",
+   "reel_x": "من 14 إلى 17 يناير، تستضيف الرياض نهائيات البطولة العربية الإقليمية 2026 في VALORANT ولعبة League of Legends، بمشاركة 16 دولة، بحسب الشرق الأوسط.",
+   "reel_threads": "من 14 إلى 17 يناير، تستضيف الرياض نهائيات البطولة العربية الإقليمية 2026 في VALORANT ولعبة League of Legends، بمشاركة لاعبين وفرق من 16 دولة في الشرق الأوسط وشمال أفريقيا.\n\nالمصدر: الشرق الأوسط و Arab News"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2027-01-02T04:20:48Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2027-01-02T03:27:39Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2027-01-02T03:27:39Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2027-01-02T02:27:33Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: source «Nintendo Everything» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; ",
+    "station": "text_fit"
+   },
+   {
+    "result": "fixed",
+    "at": "2027-01-02T03:24:33Z",
+    "what": "lines 1-3: reading time: source «الشرق الأوسط» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: source «الشرق الأوسط»: already in the credit",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2027-01-02T03:27:39Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2027-01-02T03:27:39Z",
+    "station": "assets"
+   },
+   {
+    "result": "fixed",
+    "at": "2027-01-02T03:38:55Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   },
+   {
+    "result": "fixed",
+    "at": "2027-01-02T04:20:48Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line",
+    "station": "text_fit"
+   }
+  ],
+  "subject_person": false,
+  "person_photo": "none",
+  "source_type": "outlet",
+  "decision_log": {
+   "new": "the Arab regional finals come to Riyadh, 14 to 17 January",
+   "cover": "(d) a frame of an official VALORANT clip from playvalorant.com, an agent facing the camera; no official event art could be used",
+   "job": "direct job",
+   "sound": "cut footage: our bed"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: الشرق الأوسط and Arab News, 30 Dec",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes",
+   "footage first, official": "yes: clips on playvalorant.com",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "release verbs and house rules": "yes: no em dash",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: frames viewed"
+  },
+  "jingle": "rec_calm",
+  "sound": "rec_calm",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "val-clean.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "val-cover-916.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.0
+  }
+ }
+}
