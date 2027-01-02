@@ -16,15 +16,14 @@
  "built_by": "production-2",
  "footage": [
   {
-   "file": "fh-y10s4.mp4",
-   "url": "https://video.akamai.steamstatic.com/store_trailers/304390/132779979/cb9aa0cc2ae0b122caf18defc4a9b08c7a189c08/1796808090/hls_264_master.m3u8?t=1796922289",
-   "stream": true,
-   "seconds": 76,
+   "file": "fh-calm.mp4",
+   "repo": "live/2027-01-02/fh-calm.mp4",
+   "seconds": 17.2,
    "start": 0,
    "own_trailer": false,
-   "note": "official Steam store trailer (Y10S4 Gameplay Trailer)",
+   "game": "For Honor",
    "exact_game_ok": true,
-   "game": "For Honor"
+   "note": "clean cut of calm stretches only from the official Y10S4 Steam trailer: anniversary art, feast, fire dancers, dragon, hero line-ups; no combat, no blood (viewed 2 Jan)"
   },
   {
    "file": "for-honor-10th-art.jpg",
@@ -67,9 +66,9 @@
  ],
  "shots": [
   [
-   "fh-y10s4.mp4",
-   30.5,
-   3.3,
+   "fh-calm.mp4",
+   0.0,
+   3.4,
    [
     [
      0.0,
@@ -78,9 +77,9 @@
    ]
   ],
   [
-   "fh-y10s4.mp4",
-   14.5,
-   1.35,
+   "fh-calm.mp4",
+   3.4,
+   1.5,
    [
     [
      0.0,
@@ -89,8 +88,8 @@
    ]
   ],
   [
-   "fh-y10s4.mp4",
-   62.1,
+   "fh-calm.mp4",
+   4.9,
    2.8,
    [
     [
@@ -100,9 +99,9 @@
    ]
   ],
   [
-   "fh-y10s4.mp4",
-   67.0,
-   1.85,
+   "fh-calm.mp4",
+   7.7,
+   1.8,
    [
     [
      0.0,
@@ -111,9 +110,9 @@
    ]
   ],
   [
-   "fh-y10s4.mp4",
-   56.2,
-   2.6,
+   "fh-calm.mp4",
+   10.77,
+   1.23,
    [
     [
      0.0,
@@ -209,47 +208,59 @@
   "Steam store page: launch art of 2017"
  ],
  "bed_reason": "the trailer is cut into pieces",
- "out": "cards/2027-01/for-honor-10th-anniversary-jan-21-direct-reel-v4.mp4",
- "blocked_add": [
-  [
-   "fh-y10s4.mp4",
-   0,
-   14.4,
-   "rating badge, logo card and combat"
-  ],
-  [
-   "fh-y10s4.mp4",
-   15.9,
-   30.0,
-   "mask art with a red smear, and blood in combat"
-  ],
-  [
-   "fh-y10s4.mp4",
-   34.0,
-   56.0,
-   "combat, grapple with red marks, card with a different end date"
-  ],
-  [
-   "fh-y10s4.mp4",
-   59.0,
-   61.9,
-   "not reviewed as calm"
-  ],
-  [
-   "fh-y10s4.mp4",
-   65.0,
-   66.9,
-   "combat"
-  ],
-  [
-   "fh-y10s4.mp4",
-   69.0,
-   76,
-   "end card"
-  ]
- ],
+ "out": "cards/2027-01/for-honor-10th-anniversary-jan-21-direct-reel-v5.mp4",
  "rerender": {
-  "reason": "graphic: red smear on mask art and red marks on a fighter's arm in v3",
-  "note": "only calm stretches: anniversary art, feast, fire dancers, hero line-ups"
+  "reason": "graphic: v3 and v4 showed a red smear on mask art and red marks on a fighter's arm",
+  "note": "v4: the server lengthened shots past the calm stretches, so the footage is now one pre-cut calm file"
+ },
+ "jingle": "rec_hard_rock",
+ "sound": "rec_hard_rock",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2027-01-02T15:20:53Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2027-01-02T15:20:53Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2027-01-02T15:20:53Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2027-01-02T15:20:53Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "fh-calm.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "for-honor-10th-art.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2017-02-13",
+  "actions": [],
+  "secs": 0.3
  }
 }
