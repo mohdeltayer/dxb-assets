@@ -42,8 +42,8 @@
    "seconds": 66
   },
   {
-   "file": "gi-matrix-cover.jpg",
-   "repo": "live/2027-01-02/gi-matrix-cover.jpg",
+   "file": "gi-matrix-cover3.jpg",
+   "repo": "live/2027-01-02/gi-matrix-cover3.jpg",
    "kind": "keyart",
    "subject": true,
    "published": "2027-01-02"
@@ -107,14 +107,15 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "gi-matrix-cover.jpg",
+    "gi-matrix-cover3.jpg",
     0
    ]
-  ]
+  ],
+  "focus": 0.5
  },
  "cover_at": [
   [
-   "gi-matrix-cover.jpg",
+   "gi-matrix-cover3.jpg",
    0
   ]
  ],
@@ -172,7 +173,12 @@
   ]
  ],
  "note": "Trailer hand-over from the quick desk, 2 Jan 05:09Z. Video from HoYoverse's official X post 2139210323030598108.",
- "out": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v3.mp4",
+ "out": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v4.mp4",
+ "render_lane": "server",
+ "rerender": {
+  "reason": "server booking needs a full render",
+  "note": "same job and cover as v3; v3 was a cover-only file the server sweep cannot see, so the director pass could not clear the duplicate hold"
+ },
  "text_fit": {
   "fitted": true,
   "result": "fallback"
@@ -180,20 +186,14 @@
  "stations": {
   "text_fit": {
    "result": "fallback",
-   "at": "2027-01-02T05:38:16Z",
+   "at": "2027-01-02T06:29:37Z",
    "what": "fallback: the fit left a line empty; the lines kept as written"
   }
  },
  "stations_log": [
   {
    "result": "fallback",
-   "at": "2027-01-02T05:27:31Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written",
-   "station": "text_fit"
-  },
-  {
-   "result": "fallback",
-   "at": "2027-01-02T05:38:16Z",
+   "at": "2027-01-02T06:29:37Z",
    "what": "fallback: the fit left a line empty; the lines kept as written",
    "station": "text_fit"
   }

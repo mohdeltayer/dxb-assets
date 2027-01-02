@@ -1,12 +1,8 @@
 {
  "name": "genshin-matrix-cutscene-direct",
- "out": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v1.mp4",
+ "out": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v4.mp4",
  "verdict": "pass",
  "warnings": [
-  {
-   "stage": "build gate",
-   "detail": "render_lane missing: set \"render_lane\": \"server\" (default; jobs/live/ and render-live.yml) or \"hosted\" with \"lane_reason\""
-  },
   {
    "stage": "build gate",
    "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
@@ -27,7 +23,7 @@
   }
  ],
  "job_to_pass_min": 6.0,
- "at": "2027-01-02T05:43:04Z",
+ "at": "2027-01-02T06:34:28Z",
  "findings": [],
  "notes": [
   "length 54.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -42,8 +38,8 @@
    "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
   }
  ],
- "job_sha": "f24bee2334621d28209946de32027484b82887a3",
- "dispatches": 2,
+ "job_sha": "4408cc686530d872fbec98932fbe8dfba89c99d5",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -69,15 +65,14 @@
  },
  "job_path": "jobs/done/genshin-matrix-cutscene-direct.json",
  "stage_minutes": {
-  "queue": 0.02,
-  "setup": 0.1,
-  "fetch": 0.09,
+  "queue": 0.03,
+  "setup": 0.08,
+  "fetch": 0.12,
   "shots": 0.08,
-  "checks": 0.38,
-  "render": 3.57,
+  "checks": 0.45,
+  "render": 3.54,
   "after": 0.45,
-  "upload": 0.08,
-  "job": 4.58
+  "job": 4.65
  },
  "job_after_autofix": {
   "name": "genshin-matrix-cutscene-direct",
@@ -123,8 +118,8 @@
     "seconds": 66
    },
    {
-    "file": "gi-matrix-cover.jpg",
-    "repo": "live/2027-01-02/gi-matrix-cover.jpg",
+    "file": "gi-matrix-cover3.jpg",
+    "repo": "live/2027-01-02/gi-matrix-cover3.jpg",
     "kind": "keyart",
     "subject": true,
     "published": "2027-01-02"
@@ -188,14 +183,15 @@
    "cover_fixed": true,
    "cover_at": [
     [
-     "gi-matrix-cover.jpg",
+     "gi-matrix-cover3.jpg",
      0
     ]
-   ]
+   ],
+   "focus": 0.5
   },
   "cover_at": [
    [
-    "gi-matrix-cover.jpg",
+    "gi-matrix-cover3.jpg",
     0
    ]
   ],
@@ -253,7 +249,12 @@
    ]
   ],
   "note": "Trailer hand-over from the quick desk, 2 Jan 05:09Z. Video from HoYoverse's official X post 2139210323030598108.",
-  "out": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v1.mp4",
+  "out": "cards/2027-01/genshin-matrix-cutscene-direct-reel-v4.mp4",
+  "render_lane": "server",
+  "rerender": {
+   "reason": "server booking needs a full render",
+   "note": "same job and cover as v3; v3 was a cover-only file the server sweep cannot see, so the director pass could not clear the duplicate hold"
+  },
   "text_fit": {
    "fitted": true,
    "result": "fallback"
@@ -261,20 +262,14 @@
   "stations": {
    "text_fit": {
     "result": "fallback",
-    "at": "2027-01-02T05:38:16Z",
+    "at": "2027-01-02T06:29:37Z",
     "what": "fallback: the fit left a line empty; the lines kept as written"
    }
   },
   "stations_log": [
    {
     "result": "fallback",
-    "at": "2027-01-02T05:27:31Z",
-    "what": "fallback: the fit left a line empty; the lines kept as written",
-    "station": "text_fit"
-   },
-   {
-    "result": "fallback",
-    "at": "2027-01-02T05:38:16Z",
+    "at": "2027-01-02T06:29:37Z",
     "what": "fallback: the fit left a line empty; the lines kept as written",
     "station": "text_fit"
    }
