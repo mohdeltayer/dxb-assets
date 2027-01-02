@@ -24103,8 +24103,16 @@
  },
  "2027-01-02-ananta-launch-showcase-january-9": {
   "commission": "reel",
-  "since": "2027-01-02T12:11:05Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2027-01-02T16:50:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2027-01-02T16:50:00+04:00 (was: building)",
+  "since": "2027-01-02T12:18:20Z",
+  "slot": "2027-01-02T16:50:00+04:00",
+  "state": "scheduled"
  },
  "2027-01-02-annas-quest-free-gog-until-january-2": {
   "commission": "quick",
@@ -24479,25 +24487,50 @@
  },
  "2027-01-02-stranger-than-heaven-spotlight-january-6": {
   "commission": "reel",
-  "since": "2027-01-02T12:11:05Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2027-01-02T16:30:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2027-01-02T16:30:00+04:00 (was: building)",
+  "since": "2027-01-02T12:18:20Z",
+  "slot": "2027-01-02T16:30:00+04:00",
+  "state": "scheduled"
  },
  "2027-01-02-tides-of-annihilation-release-date-reveal-january": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2027-01-02T15:28:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-02T15:28:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2027-01-02T15:28:00+04:00",
-  "since": "2027-01-02T11:18:44Z",
+  "note": "quick live 2027-01-02T11:28:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-02T11:28:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-02T11:28:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T11:28:00Z",
+  "quick_at": "2027-01-02T11:28:00Z",
+  "since": "2027-01-02T11:28:00Z",
   "slot": "2027-01-02T15:28:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2027-01-02T11:28:00Z"
  },
  "2027-01-02-tiny-bookshop-guide": {
   "forms": {
