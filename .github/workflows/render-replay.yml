@@ -28,6 +28,10 @@ on:
         description: 'News music (templates/newsmusic.py): empty as in ops/cadence.json, 1 on, 0 off'
         required: false
         default: ''
+      subtitles:
+        description: 'Arabic subtitles (templates/subtitles.py): empty as in ops/cadence.json, 1 on, 0 off'
+        required: false
+        default: ''
 
 jobs:
   replay:
@@ -42,6 +46,7 @@ jobs:
     env:
       JOB: jobs/${{ inputs.dir || 'done' }}/${{ matrix.job }}.json
       NEWS_MUSIC: ${{ inputs.news_music }}
+      SUBTITLES: ${{ inputs.subtitles }}
     steps:
       - uses: actions/checkout@v5
         with:

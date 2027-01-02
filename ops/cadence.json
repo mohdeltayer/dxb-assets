@@ -84,6 +84,8 @@
  "bundle_panel_note": "28 Dec 2026 (Mohammad, in chat): blur fills the bundle card behind its text with the game's own picture, blurred and dimmed as on the 16:9 Reels. plain: the undo, the dark panel of before.",
  "theme_recorded": true,
  "theme_table": true,
+ "subtitles": false,
+ "subtitles_note": "Arabic subtitles under an English trailer (templates/subtitles.py, card prod-20261231-arabic-subtitle-samples). true needs his yes. Only trailer Reels that keep their speech and carry \"subtitles\" in the job; breaking never. \"subtitles\": \"off\" in a job: that Reel has none. false: nothing anywhere.",
  "news_music": false,
  "news_music_ref": "claude/dxb-assets-flex-update-9la968",
  "news_music_note": "Mohammad's own music pieces by kind of news (templates/newsmusic.py, card prod-20261231-elevenlabs-music-samples). true needs his yes: one piece from the first frame to the end card, no opening jingle. Only Reels on our own music. false: the sound of before. news_music_ref is the branch of the desk repository that holds music/news/.",

@@ -154,6 +154,9 @@ def texts(job, story):
             t[f'hook_first_{k}'] = hf[k]
     for i, line in enumerate(_lines(job or {})):
         t[f'line{i + 1}'] = line
+    import subtitles as SUB
+    for i, line in enumerate(SUB.words(job or {})):   # the Arabic under an English trailer (switch "subtitles")
+        t[f'subtitle{i + 1}'] = line
     for k in ('spoken', 'source'):                 # the Reel's lines are cut from spoken at render, and the source line
         v = (job or {}).get(k)                     # is on screen: both are read (advisor review, 15 Dec 2026, KOTOR)
         if isinstance(v, str) and v.strip():

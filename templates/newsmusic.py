@@ -59,7 +59,7 @@ def folder():
 
 def _get(path, raw=False):
     r = urllib.request.Request(f'https://api.github.com/repos/{REPO}/contents/{path}?ref={_cadence().get("news_music_ref") or "desk"}',
-                               headers={'Authorization': 'Bearer ' + os.environ['QUEUE_READ_TOKEN'],
+                               headers={'Authorization': 'Bearer ' + os.environ['QUEUE_READ_TOKEN'].strip(),
                                         'Accept': f'application/vnd.github{".raw" if raw else ""}+json'})
     with urllib.request.urlopen(r, timeout=30) as f:
         return f.read() if raw else json.load(f)

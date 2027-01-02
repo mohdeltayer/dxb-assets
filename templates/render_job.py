@@ -22,6 +22,7 @@ unreleased material.
       "strip": [["الموعد", "22 أكتوبر"]], "credits": [[0, 9, "..."]],
       "track": ["cp-er-trailer.mp4", 12.0], "cut": true,                 # or "bed"; a stretch is checked for speech
       "speech_ok": [[3.0, 7.5, "director's statement, subtitled"]],      # only for a quote or interview Reel (Reel time)
+      "subtitles": [[7.95, 10.65, "نص", "English as heard"]],        # seconds of the track file; "off": none (subtitles.py)
       "speech_keep": true,                                           # speech is the news without speech_ok: no audio split
       "audio_split": false,                                          # opt out of the trailer audio split (tracksplit.py)
       "profile": "breaking",                                         # reel.PROFILES (T0, 27 Oct 2026): no picture finish, no demucs,
@@ -3195,6 +3196,10 @@ def textcheck(job, collect=None):
                         lift = reel.showcase_box(head_end, bool(job.get('strip')))[4]
                     except ValueError:
                         lift = 0
+        import subtitles as SUB_                 # the Arabic under an English trailer (switch "subtitles", off: nothing)
+        if not SUB_.skips(job):
+            for p in SUB_.check(job, _starts(job)[1], place(job)(*_starts(job)), reel.read_secs):
+                errs.append({'where': 'subtitles', 'rule': 'subtitles', 'text': '', 'fix': '', 'detail': p})
         n, drawn = 0, []
         for a, b, texts in job['lines']:
             for x in texts:
@@ -4186,6 +4191,18 @@ def run(job, draft=False):
         SG_.guarded('backdrop dim', backdrop_dim, job, shot_list)   # white text holds on the blurred backdrop (15 Dec)
         if not draft:
             backdrop_stop(job)                  # and the clip is seen behind it, or nothing is rendered (28 Dec)
+    import subtitles as SUB_                    # the Arabic under an English trailer (switch "subtitles", off: nothing)
+    reel.SUBTITLES, why_ = None, SUB_.skips(job)
+    if not why_:
+        end_ = _starts(job)[1]
+        bad_ = SUB_.check(job, end_, place(job)(*_starts(job)), reel.read_secs)
+        if bad_:                                # the text check said it first; a render never stops for a subtitle
+            SG_.warn('subtitles', '; '.join(bad_) + '; the Reel goes out without them')
+        else:
+            reel.SUBTITLES = SUB_.times(job, end_)
+            print(f'render_job: subtitles: {len(reel.SUBTITLES)} under the trailer', flush=True)
+    elif job.get('subtitles') and why_ != 'switch off':
+        print(f'render_job: subtitles: none ({why_})', flush=True)
     try:
       done = reel.reel(shot_list, job['headline'], job['label'], place(job), job['source'], job['date'], out,
                      theme=job['theme'], style=style, sound=snd, sound_fixed=bool(job.get('jingle')), country=job.get('country'),
@@ -4203,6 +4220,7 @@ def run(job, draft=False):
                                if VM and job['voice_master'].get('fact_at') else None),
                      timed=VM)   # voiced Reels: every caption at its own word, the first one too   # 3: whole-sentence story blocks (1 Dec 2026)
     finally:
+        reel.SUBTITLES = None
         if new_layout:
             reel.HEAD_TOP = keep_top
     video = done[0] if isinstance(done, (list, tuple)) else done

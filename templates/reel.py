@@ -864,6 +864,7 @@ def _credit_layer(text, path, low=False, size=36, y=None, band=False, room=None,
 #: platforms) and the credit are text in the bottom band, never over the picture. No band is ever empty: the lines run
 #: back to back from SHOW_FIRST to the end card, and the credit row holds the clip's credit or source and date.
 #: reel(..., showcase=<reason>) or "layout": "showcase" with "showcase_reason" in a job file; a bare True stops.
+SUBTITLES = None                         # [(from, to, Arabic)] under the trailer for this cut (subtitles.py); None: nothing
 SHOWCASE = None                          # the picture box (x, y, w, h) while reel() builds a showcase cut
 SHOW_LINE = (56, 72)                     # story line size and step in the bottom band; locked (Mohammad, 4 Dec 2026)
 SHOW_HEAD = 76                           # the header above the trailer in the new layout; locked (4 Dec 2026)
@@ -2798,6 +2799,11 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                        'step': round((kw.get('show_size') or SHOW_LINE[0]) * SHOW_LINE[1] / SHOW_LINE[0]), 'lift': lift,
                        **shade_kw})
                      for k, (t, a, z, kw) in enumerate(lines)]
+        if SUBTITLES:                          # our lines go into the pauses, never on screen with a subtitle
+            import subtitles as SUB
+            lines = SUB.clear_lines(lines, SUBTITLES, end, read_secs)
+            for k, (a, z, text) in enumerate(SUBTITLES):   # drawn now, so a fault stops before the encode
+                SUB.layer(text, f'{tmp}/sub{k}.png', by + bh)
         if read_check and not voice:
             check_reading(lines, end)
         pn = pace_note(starts, end, lines, head_secs if strip else None)
@@ -2903,6 +2909,8 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
     pos_of = page_positions(groups, page) if page else {}
     for g in groups:
         layers.extend(g)
+    for k, (a, z, _) in enumerate(SUBTITLES or []):
+        layers.append((f'{tmp}/sub{k}.png', a, z))
     if strip and not show:                 # after the trim: the strip stays for the rest of the clip, fading in over 0.4 s
         if comp is None:                   # it hides under a card (advisor review, 14 Oct 2026): never card, frame line and strip stacked
             a0, segs = head_secs, []
