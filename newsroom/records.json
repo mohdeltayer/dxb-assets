@@ -24174,17 +24174,27 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T06:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-02T04:15:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2027-01-02T04:15:00Z",
-  "since": "2027-01-02T02:53:10Z",
+  "note": "quick live 2027-01-02T02:55:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-02T02:55:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T02:55:00Z",
+  "quick_at": "2027-01-02T02:55:00Z",
+  "since": "2027-01-02T02:55:00Z",
   "slot": "2027-01-02T04:15:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2027-01-02-pokemon-champions-new-year-ampharos-gift": {
   "commission": "quick",
@@ -24330,17 +24340,34 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T06:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-02T06:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2027-01-02T06:30:00+04:00",
-  "since": "2027-01-02T02:16:12Z",
+  "note": "quick live 2027-01-02T02:30:19Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "story",
+    "published_at": "2027-01-02T02:30:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2027-01-02T02:30:19Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-02T02:30:00Z",
+  "quick_at": "2027-01-02T02:30:19Z",
+  "since": "2027-01-02T02:30:19Z",
   "slot": "2027-01-02T06:30:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2027-01-02T02:30:00Z"
  },
  "2027-01-03-weekly-releases-jan4-jan10": {
   "forms": {
