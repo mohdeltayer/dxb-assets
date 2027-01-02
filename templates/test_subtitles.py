@@ -41,6 +41,12 @@ class Subtitles(unittest.TestCase):
         self.assertEqual([x[:2] for x in S.times(job(), 20)], [(1.92, 4.25), (9.92, 13.25)])
         self.assertEqual(S.times(job(track=['a.mp4', 11.0]), 20)[0][0], 0.92)
 
+    def test_a_moved_start_leaves_out_only_what_is_gone(self):
+        j = job(track=['a.mp4', 15.0])
+        with self.assertRaises(ValueError):
+            S.times(j, 20)
+        self.assertEqual([x[2] for x in S.times(j, 20, strict=False)], [ROWS[1][2]])
+
     def test_two_are_never_up_together(self):
         t = S.times(job(subtitles=[[12, 14, 'نص أول'], [14, 16, 'نص ثان']]), 20)
         self.assertLess(t[0][1], t[1][0])

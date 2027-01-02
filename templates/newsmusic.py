@@ -207,7 +207,7 @@ def arrange(x, n, cover, how=None):
 
 
 def level(y, cover):
-    """Cover at COVER_LUFS, the rest at BODY_LUFS, a short ramp on the cut, a fade into the end card, peaks under -1 dB."""
+    """Cover at COVER_LUFS, the rest at BODY_LUFS, a short ramp on the cut, a fade into the end card, peaks under -1 dB once encoded."""
     n, c, r = len(y), int(cover * SR), int(RAMP * SR)
     g2 = BODY_LUFS - lufs(y[c:])
     g1 = COVER_LUFS - lufs(y[:c]) if cover >= 0.5 else g2        # ebur128 needs 0.4 s
@@ -218,8 +218,8 @@ def level(y, cover):
     y = y * (10 ** (g / 20))[:, None]
     f = int(FADE * SR)
     y[-f:] *= np.cos(np.linspace(0, np.pi / 2, f))[:, None]
-    if np.abs(y).max() > 0.89:
-        y = np.where(np.abs(y) > 0.7, np.sign(y) * (0.7 + 0.18 * np.tanh((np.abs(y) - 0.7) / 0.18)), y)
+    if np.abs(y).max() > 0.79:                     # leaves about 1 dB for the AAC encoder
+        y = np.where(np.abs(y) > 0.62, np.sign(y) * (0.62 + 0.17 * np.tanh((np.abs(y) - 0.62) / 0.17)), y)
     return y, round(float(g1), 1), round(float(g2), 1)
 
 

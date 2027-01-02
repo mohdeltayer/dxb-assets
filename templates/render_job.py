@@ -4195,11 +4195,11 @@ def run(job, draft=False):
     reel.SUBTITLES, why_ = None, SUB_.skips(job)
     if not why_:
         end_ = _starts(job)[1]
-        bad_ = SUB_.check(job, end_, place(job)(*_starts(job)), reel.read_secs)
+        bad_ = SUB_.check(job, end_, place(job)(*_starts(job)), reel.read_secs, strict=False)
         if bad_:                                # the text check said it first; a render never stops for a subtitle
             SG_.warn('subtitles', '; '.join(bad_) + '; the Reel goes out without them')
         else:
-            reel.SUBTITLES = SUB_.times(job, end_)
+            reel.SUBTITLES = SUB_.times(job, end_, strict=False)
             print(f'render_job: subtitles: {len(reel.SUBTITLES)} under the trailer', flush=True)
     elif job.get('subtitles') and why_ != 'switch off':
         print(f'render_job: subtitles: none ({why_})', flush=True)

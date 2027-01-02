@@ -99,8 +99,9 @@ def rows(text, wide=None):
     return list(min(good, key=lambda c: max(map(wide, c))))
 
 
-def times(job, end):
-    """[(from, to, Arabic)] in seconds of the Reel's body, as shown on screen. Raises ValueError on a faulty row."""
+def times(job, end, strict=True):
+    """[(from, to, Arabic)] in seconds of the Reel's body, as shown on screen. Raises ValueError on a faulty row. Not
+    `strict` (the render, after the server may have moved the trailer's start): a row outside the stretch is left out."""
     t0, bad, raw = float(job['track'][1]), [], []
     for i, r in enumerate(job['subtitles'], 1):
         if not (isinstance(r, (list, tuple)) and len(r) in (3, 4) and isinstance(r[2], str)):
@@ -115,6 +116,11 @@ def times(job, end):
             bad.append(f'subtitle {i}: it ends before it starts')
         elif raw and a < raw[-1][1] - 0.05:
             bad.append(f'subtitle {i}: it starts before subtitle {i - 1} ends')
+        elif (a < -0.05 or b > end + 0.05) and not strict:
+            if -0.3 <= a and b <= end + 0.3:
+                raw.append((max(a, 0), min(b, end), t))
+            else:
+                print(f'subtitles: {r[0]} to {r[1]} s is no longer in the Reel; left out', flush=True)
         elif a < -0.05 or b > end + 0.05:
             bad.append(f'subtitle {i}: {r[0]} to {r[1]} s is outside the stretch this Reel plays ({t0:g} to {t0 + end:.1f} s)')
         else:
@@ -178,13 +184,13 @@ def layer(text, path, under):
     return path
 
 
-def check(job, end, lines=(), need=None):
+def check(job, end, lines=(), need=None, strict=True):
     """Every fault in one list, before the render (the text check)."""
     if skips(job):
         return []
     out = []
     try:
-        subs = times(job, end)
+        subs = times(job, end, strict)
         for _, _, t in subs:
             try:
                 rows(t)
