@@ -24111,22 +24111,28 @@
    },
    "reel": {
     "slot": "2027-01-02T14:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-02T14:00:00Z (was: quick_out)",
+  "note": "reel live 2027-01-02T14:00:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2027-01-02T12:50:14Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T14:43:28Z"
    }
   ],
   "published_at": "2027-01-02T12:50:14Z",
   "quick_at": "2027-01-02T12:50:14Z",
-  "since": "2027-01-02T13:39:27Z",
+  "reel_at": "2027-01-02T14:43:28Z",
+  "since": "2027-01-02T14:00:00Z",
   "slot": "2027-01-02T14:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-02-annas-quest-free-gog-until-january-2": {
   "commission": "quick",
@@ -24622,22 +24628,28 @@
    },
    "reel": {
     "slot": "2027-01-02T14:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-02T14:30:00Z (was: quick_out)",
+  "note": "reel live 2027-01-02T14:30:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2027-01-02T12:30:33Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-02T14:43:28Z"
    }
   ],
   "published_at": "2027-01-02T12:30:33Z",
   "quick_at": "2027-01-02T12:30:33Z",
-  "since": "2027-01-02T12:53:09Z",
+  "reel_at": "2027-01-02T14:43:28Z",
+  "since": "2027-01-02T14:30:00Z",
   "slot": "2027-01-02T14:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-02-tarkov-bsg-postpones-actions-against-spt": {
   "commission": "reel",
@@ -24689,12 +24701,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2027-01-02T13:39:28Z"
+    "published_at": "2027-01-02T14:43:28Z"
    }
   ],
   "published_at": "2027-01-02T11:28:00Z",
   "quick_at": "2027-01-02T11:28:00Z",
-  "reel_at": "2027-01-02T13:39:28Z",
+  "reel_at": "2027-01-02T14:43:28Z",
   "since": "2027-01-02T13:32:00Z",
   "slot": "2027-01-02T13:30:00Z",
   "state": "published",
