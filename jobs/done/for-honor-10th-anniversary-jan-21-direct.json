@@ -69,7 +69,7 @@
   [
    "fh-y10s4.mp4",
    30.1,
-   3.04,
+   3.6,
    [
     [
      0.0,
@@ -80,7 +80,18 @@
   [
    "fh-y10s4.mp4",
    14.45,
-   3.06,
+   4.2,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "fh-y10s4.mp4",
+   33.9,
+   2.1,
    [
     [
      0.0,
@@ -101,19 +112,8 @@
   ],
   [
    "fh-y10s4.mp4",
-   36.4,
-   2.1,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
-   "fh-y10s4.mp4",
    44.15,
-   1.56,
+   2.2,
    [
     [
      0.0,
@@ -134,19 +134,8 @@
   ],
   [
    "fh-y10s4.mp4",
-   56.55,
+   56.3,
    1.1,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
-   "fh-y10s4.mp4",
-   12.45,
-   1.15,
    [
     [
      0.0,
@@ -169,7 +158,7 @@
  "lines": [
   [
    0,
-   2,
+   1,
    [
     [
      "احتفالات لعبة القتال من Ubisoft:\nمن 21 يناير حتى 18 فبراير.",
@@ -180,11 +169,11 @@
    ]
   ],
   [
-   3,
-   7,
+   2,
+   6,
    [
     [
-     "وفي مهرجان Throwback Festival\nتعود أحداث سابقة من اللعبة.",
+     "وفي مهرجان Throwback Festival تعود\nأحداث سابقة من اللعبة. ويُتاح اللعب بكل\nالأبطال مجانًا من 11 إلى 18 فبراير.",
      {
       "size": 40
      }
@@ -196,7 +185,7 @@
  "credits": [
   [
    0,
-   7,
+   6,
    "المصدر: Ubisoft · اللقطات من عرض سابق",
    {
     "size": 40,
@@ -242,25 +231,37 @@
   "Steam store page: launch art of 2017"
  ],
  "bed_reason": "the trailer is cut into pieces",
- "out": "cards/2027-01/for-honor-10th-anniversary-jan-21-direct-reel-v2.mp4",
+ "out": "cards/2027-01/for-honor-10th-anniversary-jan-21-direct-reel-v3.mp4",
  "blocked_add": [
   [
    "fh-y10s4.mp4",
    0,
-   4.5,
-   "rating badge and logo card"
+   14.3,
+   "rating badge, logo card and combat"
+  ],
+  [
+   "fh-y10s4.mp4",
+   18.8,
+   29.9,
+   "heavy blood in combat shots"
   ],
   [
    "fh-y10s4.mp4",
    38.9,
    43.9,
-   "card prints an end date that differs from the January roadmap"
+   "card prints a different end date"
   ],
   [
    "fh-y10s4.mp4",
-   65.6,
+   46.4,
+   53.0,
+   "combat"
+  ],
+  [
+   "fh-y10s4.mp4",
+   57.5,
    76,
-   "blood speck and end card"
+   "combat, blood and end card"
   ]
  ],
  "jingle": "rec_hard_rock",
@@ -292,7 +293,26 @@
   "secs": 0.2
  },
  "rerender": {
-  "reason": "two sentences were split across screens",
-  "note": "shorter lines"
- }
+  "reason": "graphic: heavy blood at 10.5 s",
+  "note": "only clean stretches: art, feast, toast, castle, hero trial"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2027-01-02T14:05:51Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2027-01-02T14:05:51Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
