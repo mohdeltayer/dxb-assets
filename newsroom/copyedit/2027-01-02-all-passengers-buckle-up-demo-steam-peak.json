@@ -1,0 +1,59 @@
+{
+ "story": "2027-01-02-all-passengers-buckle-up-demo-steam-peak",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-02T07:21:50Z",
+   "by": "a7d3d60359d225f96",
+   "hash_read": "65a327fc76d78352ffd612b18cd19dbcc20fa3a0c399bf965fd2fc0da5150348",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "240 ألف",
+     "to": "240 ألفًا"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "hook",
+     "text": "240 ألف",
+     "why": "لا يأتي بعد العدد معدود في هذا النص، فـ«ألف» تمييز منصوب ويجب تنوينه: «240 ألفًا». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "240 ألفًا"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_short",
+     "text": "240 ألف",
+     "why": "لا يأتي بعد العدد معدود في هذا النص، فـ«ألف» تمييز منصوب ويجب تنوينه: «240 ألفًا». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "240 ألفًا"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T07:21:50Z",
+   "by": "a16e47ef9cba50342",
+   "hash_read": "ff539286a8008980c6e5ae81e2656238d0b9d0023d1162e9d4666e2a09abe728",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "hook_first_block",
+     "from": "تجاوز 240 ألفًا",
+     "to": "تجاوز 240 ألف"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-ff539286a800",
+  "hash": "ff539286a8008980c6e5ae81e2656238d0b9d0023d1162e9d4666e2a09abe728",
+  "at": "2027-01-02T07:21:50Z",
+  "by": "a16e47ef9cba50342",
+  "round": 2
+ }
+}
