@@ -19,14 +19,103 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-02T00:25:58Z",
+   "by": "fresh-sonnet-cd1",
+   "hash_read": "7e9b1b933dc3e725529c6065a47f75e90ad4a44a4b0bad857ec0a7229a844dfb",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line3",
+     "text": "وهي لعبة أكشن ومغامرة في عالم مفتوح",
+     "why": "It directly follows line2, whose game is Forza Horizon 6, so «وهي» reads as Forza: an open-world action-adventure developed by Pearl Abyss. Name Crimson Desert or make clear the leading game is meant."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "وهي لعبة أكشن ومغامرة في عالم مفتوح من تطوير Pearl Abyss",
+     "why": "Same as line3: the pronoun follows Forza Horizon 6. The spoken text also never names Crimson Desert."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "الأولى على Steam",
+     "why": "With hook_first_line it says the game is number one on Steam, with no 2026 or new-release limit (and no word for revenue beyond a bare sum). The source says top by revenue among games released in 2026."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "تتصدر إيرادات Steam",
+     "why": "Says it tops all Steam revenue. The source limits this to games released in 2026."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "تتصدر إيرادات Steam",
+     "why": "Says it tops all Steam revenue. The source limits this to games released in 2026."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "تتصدر إيرادات Steam",
+     "why": "Says it tops all Steam revenue. The source limits this to games released in 2026."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T00:26:33Z",
+   "by": "fresh-sonnet-cd2",
+   "hash_read": "1189a43626c713c411eac0a6cee3ccf6caed2a996b0f2931261a2e9850155a2d",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "بحسب تقديرات شركة GameSensor، حققت لعبة Crimson Desert قرابة 210 ملايين دولار من نحو 4.4 ملايين نسخة على Steam.",
+     "why": "the first line repeats the headline (لعبة Crimson Desert على Steam): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "تتصدر ألعاب 2026",
+     "why": "Read alone, this says Crimson Desert leads the games of 2026 outright: it drops both 'on Steam' and 'by revenue'. The source says only that it was Steam's top 2026 release by estimated revenue (per GameSensor); by units Meccha Chameleon sold far more, and GTA VI tops PlayStation."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "تتصدر ألعاب 2026",
+     "why": "Read alone, this says Crimson Desert leads the games of 2026 outright: it drops both 'on Steam' and 'by revenue'. The source says only that it was Steam's top 2026 release by estimated revenue (per GameSensor); by units Meccha Chameleon sold far more, and GTA VI tops PlayStation."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "تتصدر ألعاب 2026",
+     "why": "Read alone, this says Crimson Desert leads the games of 2026 outright: it drops both 'on Steam' and 'by revenue'. The source says only that it was Steam's top 2026 release by estimated revenue (per GameSensor); by units Meccha Chameleon sold far more, and GTA VI tops PlayStation."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T00:27:19Z",
+   "by": "fresh-sonnet-cd3",
+   "hash_read": "e1f0f520119055cd2794742105b1159c1ad724cebfb7045b9d4140329045f88f",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-5aafd8786bc3",
-  "hash": "5aafd8786bc306d812457819aa1c2dcbdfa7a18b7e9d7b4a956c11cf745bd594",
-  "at": "2027-01-02T00:14:12Z",
-  "by": "a1ba92349d8b30061",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-e1f0f5201190",
+  "hash": "e1f0f520119055cd2794742105b1159c1ad724cebfb7045b9d4140329045f88f",
+  "at": "2027-01-02T00:27:19Z",
+  "by": "fresh-sonnet-cd3",
+  "round": 5
+ }
 }
