@@ -2251,6 +2251,21 @@ def _src_size(p):
     return int(w), int(h)
 
 
+def show_bottom(shots, box):
+    """The lowest edge the trailer's picture reaches in the showcase box: a wide (cinema) trailer does not fill it, and
+    its subtitles sit under the picture, not under the box."""
+    _, y, bw, bh = box
+    low = y
+    for f, s, d, _ in shots:
+        try:
+            crop = re.match(r'crop=(\d+):(\d+)', _bars(C.U + f, s, d)[0])
+            w, h = (int(crop[1]), int(crop[2])) if crop else _src_size(C.U + f)
+            low = max(low, y + (bh + min(bh, bw * h / w)) / 2)
+        except (OSError, ValueError, ZeroDivisionError):
+            return y + bh
+    return round(low)
+
+
 def _window(bars, srcw, srch, focus):
     """The 9:16 window a shot takes from its source, in source pixels
     (left, top, right, bottom), given the letterbox crop and the focus."""
@@ -2802,8 +2817,9 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
         if SUBTITLES:                          # our lines go into the pauses, never on screen with a subtitle
             import subtitles as SUB
             lines = SUB.clear_lines(lines, SUBTITLES, end, read_secs)
+            edge = show_bottom(shots, (bx, by, bw, bh))
             for k, (a, z, text) in enumerate(SUBTITLES):   # drawn now, so a fault stops before the encode
-                SUB.layer(text, f'{tmp}/sub{k}.png', by + bh)
+                SUB.layer(text, f'{tmp}/sub{k}.png', edge)
         if read_check and not voice:
             check_reading(lines, end)
         pn = pace_note(starts, end, lines, head_secs if strip else None)
